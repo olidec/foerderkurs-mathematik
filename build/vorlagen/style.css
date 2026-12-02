@@ -1,0 +1,147 @@
+/* Kursmaterialien – eine Schrift (Atkinson Hyperlegible), Häuschenpapier als Akzent. */
+
+:root {
+  color-scheme: light;
+  --papier: #fbfcfe;
+  --flaeche: #ffffff;
+  --karo: #dde6f1;
+  --tinte: #0b3d6b;
+  --text: #1c2733;
+  --leise: #586878;
+  --linie: #c3d0df;
+  --akzent: #a8701a;
+  --fokus: #1f6fd1;
+  --test: #fdf6e8;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --papier: #121a24;
+    --flaeche: #18222e;
+    --karo: #1e2b3a;
+    --tinte: #9cc3ef;
+    --text: #e3e9f0;
+    --leise: #9aa8b8;
+    --linie: #33465c;
+    --akzent: #e0a94f;
+    --fokus: #7fb4ff;
+    --test: #2a2418;
+  }
+}
+
+* { box-sizing: border-box; }
+html {
+  font-family: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  font-size: 106.25%;
+  line-height: 1.55;
+  color: var(--text);
+  background: var(--papier);
+}
+body { margin: 0; }
+
+a { color: var(--tinte); text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--fokus); outline-offset: 2px; }
+code { font-size: 0.92em; background: var(--flaeche); border: 1px solid var(--linie);
+  border-radius: 3px; padding: 0.05em 0.3em; }
+pre { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 6px;
+  padding: 0.9rem 1rem; overflow-x: auto; font-size: 0.85rem; line-height: 1.45; }
+
+/* ----------------------------------------------------------------- Kopf */
+.kopf {
+  background-color: var(--flaeche);
+  background-image:
+    linear-gradient(var(--karo) 1px, transparent 1px),
+    linear-gradient(90deg, var(--karo) 1px, transparent 1px);
+  background-size: 20px 20px;
+  border-bottom: 1px solid var(--linie);
+}
+.kopf-inhalt, main, .fuss { max-width: 64rem; margin: 0 auto; padding-left: 1.5rem; padding-right: 1.5rem; }
+.kopf-inhalt { padding-top: 2rem; padding-bottom: 1.1rem; }
+.kurs { margin: 0; color: var(--leise); }
+h1 { color: var(--tinte); font-size: 2.1rem; line-height: 1.15; margin: 0.15rem 0 1rem; }
+nav { display: flex; flex-wrap: wrap; gap: 0.35rem 1.25rem; }
+nav a { font-weight: 700; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+nav .nebenlink { margin-left: auto; font-weight: 400; color: var(--leise); }
+
+/* --------------------------------------------------------------- Inhalt */
+main { padding-top: 2rem; padding-bottom: 2rem; }
+section { margin-bottom: 2.75rem; }
+h2 { color: var(--tinte); font-size: 1.45rem; margin: 0 0 0.75rem; }
+h3 { color: var(--tinte); font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
+h4 { font-size: 1rem; margin: 1.1rem 0 0.4rem; color: var(--leise); }
+.einleitung { max-width: 42rem; }
+.einleitung p { margin: 0 0 0.75rem; }
+.schritte { padding-left: 1.2rem; margin: 0; }
+.schritte li { margin: 0.3rem 0; }
+.hinweis { color: var(--leise); max-width: 42rem; margin: 0 0 1rem; }
+.text { max-width: 46rem; }
+.stand { color: var(--leise); font-size: 0.9rem; }
+
+.karten { display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1rem; }
+.karte {
+  background: var(--flaeche); border: 1px solid var(--linie); border-radius: 6px;
+  padding: 1rem 1.1rem 0.9rem;
+}
+.karte h3 { margin: 0 0 0.6rem; font-size: 1.05rem; }
+.nr {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 1.6rem; height: 1.6rem; border-radius: 4px; margin-right: 0.2rem;
+  background: var(--tinte); color: var(--flaeche); font-size: 0.9rem;
+}
+.modulliste { list-style: none; margin: 0 0 0.7rem; padding: 0; }
+.modulliste li { padding: 0.25rem 0; display: grid; grid-template-columns: 2.2rem 1fr; align-items: baseline; }
+.modulliste .titel .marke { margin-left: 0.3rem; }
+.id { font-weight: 700; color: var(--tinte); font-variant-numeric: tabular-nums; min-width: 1.9rem; display: inline-block; }
+.fehlt { color: var(--leise); }
+.marke {
+  font-size: 0.75rem; color: var(--leise); border: 1px solid var(--linie);
+  border-radius: 999px; padding: 0 0.5rem; white-space: nowrap;
+}
+.marke.basis { color: var(--akzent); border-color: var(--akzent); }
+.niveaus { margin: 0; display: flex; gap: 0.4rem; align-items: center; }
+.beschriftung { color: var(--leise); font-size: 0.9rem; margin-right: 0.2rem; }
+.chip {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 2rem; height: 2rem; padding: 0 0.5rem; border-radius: 4px;
+  border: 1px solid var(--tinte); font-weight: 700; text-decoration: none;
+}
+.chip:hover { background: var(--tinte); color: var(--flaeche); }
+.chip.leer { border-color: var(--linie); color: var(--leise); font-weight: 400; }
+
+.wochen { list-style: none; padding: 0; margin: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 0.5rem 1rem; }
+.wochen li { display: flex; gap: 0.4rem; align-items: center; }
+.woche { min-width: 5rem; }
+
+/* -------------------------------------------------------------- Tabellen */
+.scroll { overflow-x: auto; }
+.tabelle { border-collapse: collapse; width: 100%; margin-bottom: 0.5rem; }
+.tabelle th, .tabelle td {
+  text-align: left; vertical-align: top; padding: 0.5rem 0.6rem;
+  border-bottom: 1px solid var(--linie);
+}
+.tabelle thead th { font-size: 0.85rem; color: var(--leise); border-bottom-width: 2px; }
+.tabelle tbody th { font-weight: 400; }
+.tabelle .links { white-space: nowrap; }
+.tabelle .links a { margin-right: 0.75rem; }
+.tabelle .links .gruppe { margin-right: 1rem; }
+.tabelle .niveau, .tabelle .zahl { color: var(--leise); white-space: nowrap; }
+.tabelle.module th { width: 60%; }
+.plan th[scope="row"] { white-space: nowrap; width: 5.5rem; font-weight: 700; }
+.plan tr.test { background: var(--test); }
+.monat { display: block; font-weight: 400; font-size: 0.8rem; color: var(--leise); }
+.klein { font-size: 0.85rem; color: var(--leise); }
+.block { display: block; }
+
+/* ----------------------------------------------------------------- Fuss */
+.fuss { color: var(--leise); font-size: 0.9rem; padding-top: 1rem; padding-bottom: 2.5rem;
+  border-top: 1px solid var(--linie); }
+
+@media (max-width: 40rem) {
+  .kopf-inhalt, main, .fuss { padding-left: 1rem; padding-right: 1rem; }
+  h1 { font-size: 1.7rem; }
+  nav .nebenlink { margin-left: 0; }
+  .tabelle .links { white-space: normal; }
+}

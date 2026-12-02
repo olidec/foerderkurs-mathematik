@@ -1,0 +1,73 @@
+# Modulkatalog: alle Module des Pools, auch solche, die noch nicht
+# geschrieben sind. Die Website zeigt fehlende Module als «in Vorbereitung».
+#
+# Die zugehörige LaTeX-Datei nennt in ihrem Kopf die ID:  % @id: 3.2
+
+straenge:
+  1: Zahlen und Stellenwert
+  2: Operationen und Rechenreihenfolge
+  3: Brüche
+  4: Proportionalität und Prozent
+  5: Terme
+  6: Gleichungen
+  7: Funktionen und Graphen
+  8: Geometrie und Grössen
+  9: Sprache und Mathematik
+
+niveaus:
+  A: Grundlagen
+  B: Rechnen mit Zahlen
+  C: Rechnen mit Variablen
+  D: Vertiefung
+
+werkzeuggruppen:
+  E: Einstieg
+  L: Lernen
+  D: Darstellung
+  S: Sprache
+  P: Problemlösen
+
+module:
+  # ---------------------------------------------------------- Stränge ----
+  - { id: "1.1", titel: Dezimalzahlen verstehen, niveau: A, basis: true }
+  - { id: "1.2", titel: Runden und Überschlagen, niveau: B, basis: true }
+  - { id: "1.3", titel: Zehnerpotenzen, niveau: C }
+  - { id: "2.1", titel: Rechenreihenfolge und Klammern, niveau: B, basis: true }
+  - { id: "2.2", titel: Negative Zahlen, niveau: A/B, basis: true }
+  - { id: "2.3", titel: Was Operationen bedeuten, niveau: A }
+  - { id: "2.4", titel: Quadrate und Wurzeln, niveau: B/C, basis: true }
+  - { id: "3.1", titel: Brüche als Zahlen, niveau: A, basis: true }
+  - { id: "3.2", titel: Rechnen mit Brüchen, niveau: B, basis: true }
+  - { id: "3.3", titel: "Bruch, Dezimalzahl, Prozent", niveau: B }
+  - { id: "3.4", titel: Brüche mit Variablen, niveau: C }
+  - { id: "4.1", titel: Multiplikativ denken, niveau: A/B, basis: true }
+  - { id: "4.2", titel: Prozentrechnen, niveau: B, basis: true }
+  - { id: "4.3", titel: Wachstumsfaktor und umgekehrt proportional, niveau: C }
+  - { id: "5.1", titel: "Was ist eine Variable?", niveau: A/C, basis: true }
+  - { id: "5.2", titel: Terme umformen, niveau: B/C, basis: true }
+  - { id: "5.3", titel: Binomische Formeln, niveau: C, basis: true }
+  - { id: "6.1", titel: Gleichungen lösen, niveau: B, basis: true }
+  - { id: "6.2", titel: Klammern und Brüche, niveau: C, basis: true }
+  - { id: "6.3", titel: Formeln umstellen, niveau: C }
+  - { id: "7.1", titel: Graphen lesen, niveau: A/B, basis: true }
+  - { id: "7.2", titel: "Tabelle, Graph, Gleichung", niveau: C, basis: true }
+  - { id: "8.1", titel: Einheiten umrechnen, niveau: A/B }
+  - { id: "8.2", titel: "Umfang, Fläche, Volumen", niveau: B }
+  - { id: "8.3", titel: Pythagoras, niveau: C }
+  - { id: "8.4", titel: Ähnlichkeit und Massstab, niveau: C }
+  - { id: "9.1", titel: Sachaufgaben mit Grössen, niveau: B, basis: true }
+  - { id: "9.2", titel: Sachaufgaben mit Gleichungen, niveau: C, basis: true }
+
+  # ---------------------------------------------------- Werkzeugkasten ----
+  - { id: E1, titel: "Warum dieser Kurs?", basis: true }
+  - { id: L1, titel: Lücke statt Talent, basis: true }
+  - { id: L2, titel: Wirksam lernen, basis: true }
+  - { id: L3, titel: Sich realistisch einschätzen, basis: true }
+  - { id: L4, titel: "Fehler einordnen, Prüfungen vorbereiten", basis: true }
+  - { id: D1, titel: Sauber schreiben, basis: true }
+  - { id: D2, titel: Das Gleichheitszeichen, basis: true }
+  - { id: S1, titel: Wörter und Übersetzungsfallen, basis: true }
+  - { id: S2, titel: Vom Text zur Gleichung }
+  - { id: S3, titel: Von der Mathematik zurück zum Text }
+  - { id: P1, titel: Einfache Heuristiken, basis: true }
+  - { id: P2, titel: Fortgeschrittene Heuristiken }

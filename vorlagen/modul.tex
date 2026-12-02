@@ -1,0 +1,85 @@
+% @id: X.Y
+% @kurz: Eine Zeile, die auf der Website erscheint
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Vorlage für ein Modul. Kopieren nach module/strang/ oder module/werkzeug/.
+% Die ID (erste Zeile) muss in kurs/module.yaml stehen.
+% Für ein Werkzeugkasten-Modul \modul durch \werkzeug ersetzen und
+% «ausblick» durch «transfer».
+%
+% Die Schülerversion muss ohne Lehrperson verständlich sein.
+% \begin{lehrperson} und \end{lehrperson} müssen allein auf einer Zeile stehen.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\modul{X.Y}{Titel des Moduls}
+  {… (Ziel als «Ich kann …»-Satz, ohne «Ich kann»)}
+
+\begin{wann}
+Ein bis zwei Sätze: In welcher Situation hilft dieses Modul?
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 10 Minuten]
+\begin{tabular}{@{}ll@{}}
+  3 min & Einstieg \\
+  4 min & Merkkasten \\
+  3 min & Beispiele, Auftrag für die Übungen
+\end{tabular}
+
+\textbf{Verknüpfung:} Standortbestimmung …; Übungsfelder …
+\end{lehrperson}
+
+\begin{einstieg}
+Eine Vorhersage oder ein kognitiver Konflikt.
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+Erwartete Antworten und typische Fehlvorstellungen.
+\end{lehrperson}
+
+\begin{merke}
+Die Kernidee.
+\end{merke}
+
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: …]
+\richtig\quad …
+
+\falsch\quad …
+\end{beispiel}
+
+\begin{schreibweisen}
+\begin{itemize}
+  \item Schreibweisen aus anderen Lehrmitteln, Videos, KI-Programmen, Taschenrechnern.
+\end{itemize}
+\end{schreibweisen}
+
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Aufgabentext.
+\begin{solution}
+  Ausführliche Lösung (nur Lehrpersonenversion).
+\end{solution}
+\kurz{Kurzlösung (erscheint am Schluss der Schülerversion).}
+\raum{3cm}
+
+\end{questions}
+
+\begin{ausblick}
+Wozu braucht man das später?
+\end{ausblick}
+
+\begin{exitfrage}
+Eine kurze Frage zum Abschluss.
+\ifprintanswers\par\medskip\textbf{Lösung:} …\else\par\vspace{2cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

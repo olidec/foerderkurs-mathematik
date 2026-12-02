@@ -1,0 +1,165 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% foerderkurs.sty – gemeinsames Layout aller Kursmaterialien
+%
+% Verwendung:
+%   \documentclass[11pt]{exam}
+%   % \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+%   \usepackage{foerderkurs}
+%
+% Der Kurstitel steht in kurs/config.yaml. Der Build schreibt ihn in die
+% Datei kurstitel.tex; fehlt sie, gilt der Arbeitstitel unten.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foerderkurs}[2026/12/02 Kursmaterialien]
+
+\RequirePackage[T1]{fontenc}
+\RequirePackage{lmodern}
+\RequirePackage[nswissgerman]{babel}
+\RequirePackage[hidelinks]{hyperref}
+\RequirePackage{amssymb, amsmath, multicol, array, needspace, comment, etoolbox}
+\RequirePackage{tikz}
+\RequirePackage[margin=2cm]{geometry}
+\RequirePackage[most]{tcolorbox}
+
+\colorgrids
+\definecolor{GridColor}{gray}{0.7}
+\setlength{\gridsize}{4mm}
+\setlength{\linefillheight}{8mm}
+\parindent 0ex
+\setlength{\parskip}{0.5ex}
+
+% ---------------------------------------------------------------------------
+% Kurstitel
+% ---------------------------------------------------------------------------
+\InputIfFileExists{kurstitel.tex}{}{\providecommand{\kurs}{Förderkurs Mathematik}}
+
+% ---------------------------------------------------------------------------
+% Notation
+% ---------------------------------------------------------------------------
+\newcommand{\geteilt}{\mathbin{:}}
+\newcommand{\pkt}[2]{(#1\,|\,#2)}
+\newcommand{\kaestchen}{\fbox{\rule{0pt}{1.1em}\hspace{1.6em}}}
+\newcommand{\umf}[1]{\qquad\big|\;#1}
+\newcommand{\bruchabstand}{\setlength{\itemsep}{2.5ex}}
+
+% Parallele Versionen (Standortbestimmung):
+%   \version{2}                       in der Präambel
+%   \nachVersion{0.45}{0.36}{…}{…}    wählt den Inhalt der aktiven Version
+\newcommand{\fk@version}{1}
+\newcommand{\version}[1]{\renewcommand{\fk@version}{#1}}
+\newcommand{\nachVersion}[4]{\ifcase\fk@version\relax\or#1\or#2\or#3\or#4\fi}
+
+% Antwortraum: Raster bzw. Linien, nur in der Schülerversion
+\newcommand{\raum}[1]{\ifprintanswers\else\fillwithgrid{#1}\fi}
+\newcommand{\zeilen}[1]{\ifprintanswers\else\fillwithlines{#1}\fi}
+
+% Ankreuzfelder: \wahl = falsche, \wahlr = richtige Option
+\newcommand{\wahl}[1]{\mbox{$\Box$\,#1}}
+\newcommand{\wahlr}[1]{\mbox{\ifprintanswers$\blacksquare$\,\textbf{#1}\else$\Box$\,#1\fi}}
+
+% ---------------------------------------------------------------------------
+% Farben und Kästen
+% ---------------------------------------------------------------------------
+\definecolor{fkblau}{RGB}{0,84,147}
+\definecolor{fkgruen}{RGB}{0,120,70}
+\definecolor{fkorange}{RGB}{200,100,0}
+\definecolor{fkgrau}{RGB}{90,90,90}
+\definecolor{fkrot}{RGB}{150,30,30}
+
+\tcbset{fkbasis/.style={enhanced, breakable, boxrule=0.6pt, arc=2pt,
+  left=6pt, right=6pt, top=4pt, bottom=4pt, fonttitle=\bfseries}}
+
+\newtcolorbox{wann}{fkbasis, colframe=fkgrau, colback=white,
+  title={Wann hilft mir dieses Modul?}}
+\newtcolorbox{einstieg}{fkbasis, colframe=fkblau, colback=white,
+  title={Zum Einstieg}}
+\newtcolorbox{merke}{fkbasis, colframe=fkblau, colback=fkblau!5,
+  title={Merke}}
+\newtcolorbox{beispiel}[1][]{fkbasis, colframe=fkgruen, colback=white,
+  title={Beispiel #1}}
+\newtcolorbox{schreibweisen}{fkbasis, colframe=fkgrau, colback=fkgrau!5,
+  title={Andere Schreibweisen}}
+\newtcolorbox{ausblick}{fkbasis, colframe=fkorange, colback=fkorange!5,
+  title={Wozu brauche ich das?}}
+\newtcolorbox{transfer}{fkbasis, colframe=fkgruen, colback=fkgruen!5,
+  title={Auch in anderen Fächern}}
+\newtcolorbox{exitfrage}{fkbasis, colframe=fkblau, colback=white,
+  title={Exit-Frage}}
+
+% Hinweise für die Lehrperson: nur sichtbar mit \printanswers.
+% \printanswers muss VOR \usepackage{foerderkurs} stehen.
+% Die Zeilen \begin{lehrperson} und \end{lehrperson} müssen allein stehen.
+\ifprintanswers
+  \newtcolorbox{lehrperson}[1][]{fkbasis, colframe=fkrot, colback=fkrot!4,
+    title={Für die Lehrperson\ifx\relax#1\relax\else: #1\fi}}
+\else
+  \excludecomment{lehrperson}
+\fi
+
+\newcommand{\richtig}{\textcolor{fkgruen}{\textbf{richtig:}}}
+\newcommand{\falsch}{\textcolor{fkrot}{\textbf{falsch:}}}
+
+% ---------------------------------------------------------------------------
+% Kurzlösungen: \kurz{...} in einer Aufgabe sammelt die Antwort,
+% \kurzloesungen druckt alle am Schluss (nur Schülerversion).
+% ---------------------------------------------------------------------------
+\newcommand{\fk@kurz}{}
+\newcommand{\kurz}[1]{%
+  \begingroup\edef\x{\endgroup
+    \noexpand\gappto\noexpand\fk@kurz{\noexpand\item[\thequestion.]}}\x
+  \gappto\fk@kurz{#1}}
+\newcommand{\kurzloesungen}{%
+  \ifprintanswers\else\ifdefempty{\fk@kurz}{}{%
+    \par\needspace{6\baselineskip}\bigskip
+    {\large\bfseries\color{fkblau}Kurzlösungen}\par\smallskip
+    {\small Kontrollieren Sie erst, wenn Sie eine Aufgabe fertig gelöst und
+     eingeschätzt haben, wie sicher Sie sind.}
+    \begin{itemize}\fk@kurz\end{itemize}}\fi}
+
+% ---------------------------------------------------------------------------
+% Dokumentköpfe
+% \modul{ID}{Titel}{Ziel}      Modul aus einem Strang
+% \werkzeug{ID}{Titel}{Ziel}   Modul aus dem Werkzeugkasten
+% \uebungsblatt{Titel}{Untertitel}
+% ---------------------------------------------------------------------------
+\newcommand{\fk@kopf}[3]{% #1 Typ, #2 ID, #3 Titel
+  \pagestyle{headandfoot}
+  \firstpageheader{\kurs}{}{\ifprintanswers\textcolor{fkrot}{\textbf{Lehrpersonenversion}}\fi}
+  \runningheader{\kurs}{#1 #2}{\ifprintanswers\textcolor{fkrot}{Lehrperson}\fi}
+  \firstpageheadrule\runningheadrule
+  \footer{}{Seite \thepage\ von \numpages}{}
+  \begin{center}
+    {\large\color{fkblau}#1 #2}\\[0.5ex]
+    {\LARGE\bfseries #3}
+  \end{center}
+  \ifprintanswers\else\noindent\textbf{Name:} \makebox[6cm]{\hrulefill}\par\medskip\fi}
+
+\newcommand{\fk@ziel}[1]{%
+  \begin{tcolorbox}[fkbasis, colframe=fkblau, colback=fkblau!10, title={Ziel}]
+    $\Box$\enspace Ich kann #1
+  \end{tcolorbox}}
+
+\newcommand{\modul}[3]{\fk@kopf{Modul}{#1}{#2}\fk@ziel{#3}}
+\newcommand{\werkzeug}[3]{\fk@kopf{Werkzeugkasten}{#1}{#2}\fk@ziel{#3}}
+\newcommand{\uebungsblatt}[2]{%
+  \fk@kopf{Übungsblatt}{}{#1}%
+  \ifx\relax#2\relax\else\vspace{-1ex}\begin{center}\small\color{fkgrau}#2\end{center}\fi}
+
+% Abschnittsüberschrift
+\newcommand{\abschnitt}[1]{\par\needspace{5\baselineskip}\medskip
+  {\large\bfseries\color{fkblau}#1}\par\smallskip}
+
+% Kopfzeile einer Aufgabe aus der Übungsdatenbank (nur Lehrperson bei Mischserien)
+\newcommand{\sterne}[1]{\ensuremath{%
+  \ifcase#1\or\scriptstyle\bigstar\or\scriptstyle\bigstar\bigstar
+  \or\scriptstyle\bigstar\bigstar\bigstar\fi}}
+\newcommand{\aufgabenkopf}[4]{% ID, Stufe, Typ, Modul
+  {\footnotesize\color{fkgrau}\textsf{\textbf{#1}}\enspace\sterne{#2}%
+   \enspace\textsf{#3}\hfill\ifx\relax#4\relax\else\textsf{Modul #4}\fi}\par\smallskip}
+
+% exam-Klasse: deutsche Bezeichnungen
+\renewcommand{\solutiontitle}{\noindent\textbf{Lösung:}\enspace}
+\checkboxchar{$\Box$}
+\checkedchar{$\blacksquare$}
+
+\endinput

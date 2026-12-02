@@ -1,0 +1,16 @@
+# Zentrale Einstellungen. Nach einer Änderung baut die GitHub Action alles neu.
+
+# Kurstitel: erscheint auf der Website und in allen Dokumenten.
+kurstitel: Förderkurs Mathematik
+
+# Untertitel auf der Website
+untertitel: Grundlagen für das Gymnasium
+
+# Gemischte Übungen
+mischserien:
+  ab_woche: 6          # erste Woche mit gemischten Übungen
+  aufgaben: 7          # Aufgaben pro Serie
+  versionen: [A, B]
+  anteil_neu: 0.5      # Anteil aus den drei zuletzt behandelten Modulen
+  zuletzt: 3           # wie viele Module als «zuletzt behandelt» gelten
+  niveaus: [A, B, C]

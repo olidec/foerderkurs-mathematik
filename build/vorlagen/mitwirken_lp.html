@@ -1,0 +1,133 @@
+{% extends "basis.html" %}
+{% block titel %}{{ kurstitel }}: Mitwirken{% endblock %}
+{% block ueberschrift %}Mitwirken{% endblock %}
+{% block nav %}
+  <a href="index.html">Lehrpersonen</a>
+  <a href="#aufbau">Aufbau</a>
+  <a href="#kompilieren">Kompilieren</a>
+  <a href="#aufgaben">Aufgaben erfassen</a>
+  <a href="#vorschlagen">Änderungen vorschlagen</a>
+{% endblock %}
+
+{% block inhalt %}
+<section class="einleitung text">
+  <p>Alle Materialien liegen in einem GitHub-Repository. Bei jeder Änderung baut GitHub
+    die PDFs und diese Website automatisch neu. Sie können Fehler melden, Aufgaben
+    ergänzen oder neue Module beitragen.</p>
+  <p>Wer nicht mit Git arbeiten möchte, kann Material oder Korrekturen auch direkt an die
+    Kursverantwortlichen schicken.</p>
+</section>
+
+<section id="aufbau" class="text">
+  <h2>Aufbau des Repositorys</h2>
+<pre>foerderkurs-mathematik/
+├── foerderkurs.sty          gemeinsames Layout aller Dokumente
+├── kurs/
+│   ├── config.yaml          Kurstitel und Einstellungen
+│   ├── module.yaml          Katalog aller Module
+│   └── kursplan.yaml        Beispielkurs: Woche → Modul
+├── standortbestimmung/      Standortbestimmung (eine Quelle, vier Versionen)
+├── module/
+│   ├── strang/              Module der Stränge 1–9
+│   └── werkzeug/            Werkzeugkasten
+├── vorlagen/                Vorlage für neue Module
+├── uebungen/db/             Aufgaben, eine YAML-Datei pro Strang
+└── build/                   Build-Skripte und Website-Vorlagen</pre>
+  <p>Der <strong>Kursplan</strong> bestimmt den Beispielkurs auf dieser Website und den
+    Inhalt der gemischten Übungen. Wer die Reihenfolge ändert, ändert nur
+    <code>kurs/kursplan.yaml</code>.</p>
+</section>
+
+<section id="kompilieren" class="text">
+  <h2>Lokal kompilieren</h2>
+  <h3>Ein einzelnes Dokument</h3>
+  <p>Am einfachsten: die eigenständige .tex-Datei von der Lehrpersonenseite
+    herunterladen. Sie enthält das Layout und braucht keine weiteren Dateien.</p>
+  <p>Wer direkt im Repository arbeitet, braucht <code>foerderkurs.sty</code> im
+    Suchpfad, zum Beispiel so:</p>
+<pre>cd module/strang
+TEXINPUTS=../..: pdflatex 2-1_Rechenreihenfolge.tex</pre>
+  <p>Lösungen und Hinweise für Lehrpersonen erscheinen, wenn die Zeile
+    <code>% \printanswers</code> am Anfang der Datei aktiviert ist.</p>
+
+  <h3>Alles, wie auf GitHub</h3>
+<pre>pip install pyyaml jinja2
+python3 build/build.py --pruefen     # nur prüfen (schnell)
+python3 build/build.py               # alles bauen, Ergebnis in _site/
+python3 -m http.server -d _site      # Website unter http://localhost:8000</pre>
+  <p>Lokal ist die Lehrpersonenseite nicht verschlüsselt; das geschieht nur beim
+    Veröffentlichen auf GitHub.</p>
+</section>
+
+<section id="module-schreiben" class="text">
+  <h2>Ein Modul schreiben</h2>
+  <ol>
+    <li>Das Modul in <code>kurs/module.yaml</code> eintragen (falls noch nicht vorhanden).</li>
+    <li><code>vorlagen/modul.tex</code> nach <code>module/strang/</code> oder
+      <code>module/werkzeug/</code> kopieren, z.&nbsp;B. als <code>3-2_Brueche_rechnen.tex</code>.</li>
+    <li>In der ersten Zeile die ID eintragen: <code>% @id: 3.2</code>.</li>
+    <li>Den Aufbau der Vorlage beibehalten. Die Schülerversion muss ohne Lehrperson
+      verständlich sein: Module werden auch zum Selbststudium verwendet.</li>
+  </ol>
+</section>
+
+<section id="aufgaben" class="text">
+  <h2>Aufgaben erfassen</h2>
+  <p>Aufgaben stehen in <code>uebungen/db/</code>, eine Datei pro Strang. Jede Aufgabe
+    gehört zu einem <strong>Feld</strong> (Strang und Niveau, z.&nbsp;B. 3B) und zu einem
+    <strong>Modul</strong>.</p>
+<pre>- id: 3B-10          # Feld + laufende Nummer, nie wiederverwenden
+  modul: "3.2"       # Modul, das die Aufgabe übt
+  stufe: 2           # Schwierigkeit 1–3
+  typ: Routine       # Routine | Verständnis | Fehlersuche | Umkehrung | Text | Check
+  quelle: eigene     # Herkunft und Rechte bei übernommenem Material
+  raum: 3            # Platz für die Antwort in cm
+  aufgabe: |
+    Berechnen Sie ...
+  loesung: |
+    a) ...
+  weg: |             # optional: ausführlicher Lösungsweg
+    ...
+  fehler:            # optional: typische Fehler mit Hinweis
+    - antwort: '$\frac{3}{7}$ bei a)'
+      hinweis: 'Zähler und Nenner wurden getrennt addiert. Modul 3.2.'</pre>
+  <p>Niveaus: <strong>A</strong> Grundlagen, <strong>B</strong> Rechnen mit Zahlen,
+    <strong>C</strong> Rechnen mit Variablen. Die Niveaus beschreiben die Abstraktion,
+    nicht die Schwierigkeit; die Schwierigkeit steht in <code>stufe</code>.</p>
+  <p>Nach jeder Änderung: <code>python3 build/build.py --pruefen</code>.</p>
+</section>
+
+<section id="konventionen" class="text">
+  <h2>Konventionen</h2>
+  <ul>
+    <li>Deutsch mit Schweizer Rechtschreibung (ss statt ß), Anrede <em>Sie</em>,
+      Paarformen («Schülerinnen und Schüler»).</li>
+    <li>Dezimalpunkt statt Dezimalkomma; Uhrzeiten mit Doppelpunkt (8:15 Uhr).</li>
+    <li>Malpunkt zwischen Zahl und Klammer: <code>3 \cdot (x + 4)</code>.</li>
+    <li>Negative Zahl am Anfang eines Produkts in Klammern: <code>(-2) \cdot (a - 5)</code>.</li>
+    <li>Division mit <code>\geteilt</code>, Punkte mit <code>\pkt{3}{-2}</code>.</li>
+    <li>Eine Standardschreibweise; Alternativen in «Andere Schreibweisen» zeigen.</li>
+  </ul>
+</section>
+
+<section id="vorschlagen" class="text">
+  <h2>Änderungen vorschlagen</h2>
+  <ol>
+    <li>Das Repository auf GitHub forken (oder, mit Schreibrechten, einen Branch anlegen).</li>
+    <li>Änderungen machen und lokal mit <code>python3 build/build.py --pruefen</code> prüfen.</li>
+    <li>Einen <strong>Pull Request</strong> gegen <code>main</code> eröffnen und kurz
+      beschreiben, was sich ändert und warum.</li>
+  </ol>
+  <p>Nach dem Zusammenführen baut GitHub die Website automatisch neu (einige Minuten).</p>
+
+  <h3>Für die Verwaltung des Repositorys</h3>
+  <ul>
+    <li>GitHub Pages: <em>Settings → Pages → Source: GitHub Actions</em>.</li>
+    <li>Passwort der Lehrpersonenseite: <em>Settings → Secrets and variables → Actions →
+      New repository secret</em>, Name <code>LEHRPERSONEN_PASSWORT</code>. Ohne dieses
+      Secret bricht der Build ab, damit die Seite nie unverschlüsselt erscheint.</li>
+    <li>Das Passwort hält nur Neugierige ab: Alle Dateien sind im öffentlichen Repository
+      und unter ihrer Adresse auch direkt erreichbar.</li>
+  </ul>
+</section>
+{% endblock %}

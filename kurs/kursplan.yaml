@@ -1,0 +1,47 @@
+# Beispielkurs: 32 Wochen, eine Lektion pro Woche.
+#
+# Diese Datei bestimmt die Reihenfolge des Beispielkurses auf der Website und
+# den Inhalt der gemischten Übungen. Lehrpersonen können eigene Kurse aus dem
+# Modulpool zusammenstellen; dies ist ein Vorschlag.
+#
+# Einträge pro Woche:
+#   module:      Liste von Modul-IDs (Strang z. B. "3.2", Werkzeugkasten z. B. "L2")
+#   test:        Nummer der Standortbestimmung (1–4)
+#   alternative: Modul, falls die Standortbestimmung dieser Woche entfällt
+#   text:        freier Text für Wochen ohne Modul
+#   hinweis:     optionale Bemerkung
+#   monat:       ungefährer Monat, nur zur Orientierung
+
+wochen:
+  1:  { test: 1, monat: August }
+  2:  { module: [E1, L1], hinweis: "zusammen ca. 15 Minuten" }
+  3:  { module: [D2] }
+  4:  { module: ["1.1"] }
+  5:  { module: ["2.2"] }
+  6:  { module: ["2.1"] }
+  7:  { module: [L2] }
+  8:  { module: ["3.1"] }
+  9:  { module: ["3.2"] }
+  10: { module: ["5.1"] }
+  11: { module: ["5.2"] }
+  12: { test: 2, alternative: "3.3", monat: November }
+  13: { module: [L3] }
+  14: { module: ["6.1"] }
+  15: { module: [D1] }
+  16: { module: ["6.2"] }
+  17: { module: [S1] }
+  18: { module: ["9.2"] }
+  19: { module: [L4], hinweis: "vor den Semesterprüfungen" }
+  20: { module: ["1.2"] }
+  21: { test: 3, alternative: S3, monat: Februar }
+  22: { module: ["2.4"] }
+  23: { module: ["5.3"] }
+  24: { module: ["4.1"] }
+  25: { module: ["4.2"] }
+  26: { module: [P1] }
+  27: { module: ["7.1"] }
+  28: { module: ["7.2"] }
+  29: { module: ["9.1"] }
+  30: { test: 4, monat: Mai }
+  31: { text: "Abschluss: Profile vergleichen, Empfehlungen für das Selbststudium" }
+  32: { text: "Reserve" }

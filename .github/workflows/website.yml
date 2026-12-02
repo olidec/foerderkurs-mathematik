@@ -1,0 +1,89 @@
+# Baut bei jeder Änderung auf main alle Materialien und veröffentlicht die Website.
+#
+# Einmalig einrichten:
+#   Settings → Pages → Source: «GitHub Actions»
+#   Settings → Secrets and variables → Actions → New repository secret:
+#     Name LEHRPERSONEN_PASSWORT, Wert: das Passwort für die Lehrpersonenseite
+name: Website bauen
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Passwort vorhanden?
+        env:
+          PASSWORT: ${{ secrets.LEHRPERSONEN_PASSWORT }}
+        run: |
+          if [ -z "$PASSWORT" ]; then
+            echo "::error::Das Secret LEHRPERSONEN_PASSWORT fehlt. Ohne Passwort wird nichts veröffentlicht."
+            exit 1
+          fi
+
+      - name: LaTeX installieren
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            texlive-latex-base texlive-latex-recommended texlive-latex-extra \
+            texlive-lang-german texlive-fonts-recommended texlive-pictures lmodern
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Python-Pakete installieren
+        run: pip install pyyaml jinja2
+
+      - name: Daten prüfen
+        run: python3 build/build.py --pruefen
+
+      - name: Materialien und Website bauen
+        run: python3 build/build.py -j 4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Lehrpersonenseiten verschlüsseln
+        env:
+          PASSWORT: ${{ secrets.LEHRPERSONEN_PASSWORT }}
+        run: |
+          npx --yes staticrypt@3 _site/lehrpersonen/index.html _site/lehrpersonen/mitwirken.html \
+            -p "$PASSWORT" -d _site/lehrpersonen --short --remember 30 -c false \
+            --template-title "Lehrpersonen" \
+            --template-instructions "Dieser Bereich ist für Lehrpersonen bestimmt." \
+            --template-placeholder "Passwort" \
+            --template-button "Öffnen" \
+            --template-remember "Angemeldet bleiben" \
+            --template-error "Falsches Passwort" \
+            --template-color-primary "#0b3d6b" \
+            --template-color-secondary "#fbfcfe"
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
