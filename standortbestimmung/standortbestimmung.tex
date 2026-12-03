@@ -1,0 +1,469 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Standortbestimmung Mathematik – vier parallele Versionen in einer Datei
+%
+% Version wählen:   \version{1}  (1 August, 2 November, 3 Februar, 4 Mai)
+% Lösungen:         Zeile «% \printanswers» aktivieren
+%
+% 16 Aufgaben: Stränge 1–7 und 9, je Niveau A und B, ohne Taschenrechner, 45 Minuten.
+% Alle Versionen prüfen dieselbe Fehlvorstellung mit anderen Zahlen.
+% \nachVersion{V1}{V2}{V3}{V4} wählt den Inhalt der aktiven Version.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Interpretationshinweise
+\usepackage{foerderkurs}
+\version{1}
+
+\newcommand{\nv}{\nachVersion}   % Abkürzung
+
+\begin{document}
+
+\standortkopf
+
+\begin{tcolorbox}[fkbasis, colframe=fkblau, colback=fkblau!5, title={Hinweise}]
+\begin{itemize}
+  \item Diese Standortbestimmung ist \textbf{keine Prüfung} und wird nicht benotet.
+        Sie zeigt, wo Sie in Mathematik stehen, damit der Kurs Sie gezielt unterstützen kann.
+  \item Arbeiten Sie \textbf{ohne Taschenrechner}. Sie haben 45 Minuten Zeit.
+  \item Schreiben Sie Ihre Überlegungen auf. Ein Lösungsweg sagt oft mehr als das Ergebnis.
+  \item Wenn Sie eine Aufgabe nicht lösen können, gehen Sie zur nächsten weiter.
+\end{itemize}
+\end{tcolorbox}
+
+\begin{questions}
+
+% ===========================================================================
+% 1 Zahlen und Stellenwert
+% ===========================================================================
+\feldaufgabe{1A}
+\begin{parts}
+  \part Ordnen Sie die Zahlen der Grösse nach, beginnend mit der kleinsten:
+        \quad \nv{$0.5;\ 0.45;\ 0.405;\ 0.54$}{$0.6;\ 0.56;\ 0.506;\ 0.65$}%
+                 {$0.8;\ 0.78;\ 0.708;\ 0.87$}{$0.3;\ 0.29;\ 0.209;\ 0.32$}
+  \part Welche Zahl liegt genau in der Mitte zwischen
+        \nv{$0.3$ und $0.4$}{$0.2$ und $0.3$}{$0.7$ und $0.8$}{$0.5$ und $0.6$}?
+\end{parts}
+\begin{solution}
+  a) \nv{$0.405 < 0.45 < 0.5 < 0.54$}{$0.506 < 0.56 < 0.6 < 0.65$}%
+        {$0.708 < 0.78 < 0.8 < 0.87$}{$0.209 < 0.29 < 0.3 < 0.32$}
+  \quad b) \nv{$0.35$}{$0.25$}{$0.75$}{$0.55$}
+  \deutung{Wird die Zahl mit den meisten Ziffern als grösste eingeordnet, gilt die
+  Vorstellung «mehr Ziffern = grösser». «Dazwischen gibt es keine Zahl» bei b) zeigt,
+  dass Dezimalzahlen nicht als dicht verstanden werden.}
+\end{solution}
+\raum{2.5cm}
+
+\feldaufgabe{1B}
+\begin{parts}
+  \part Runden Sie auf zwei Dezimalstellen:
+        \quad \nv{$3.4567$}{$5.2384$}{$7.6251$}{$2.8672$}
+        \qquad \nv{$0.0496$}{$0.0698$}{$0.0297$}{$0.0596$}
+  \part Welches Ergebnis ist plausibel? Kreuzen Sie an, ohne genau zu rechnen.
+        \[ \nv{0.48 \cdot 205}{0.52 \cdot 398}{0.49 \cdot 612}{0.25 \cdot 396} \approx \quad
+           \nv{\text{\wahl{$10$}\quad\wahlr{$100$}\quad\wahl{$1000$}\quad\wahl{$10\,000$}}}%
+              {\text{\wahl{$2$}\quad\wahl{$20$}\quad\wahlr{$200$}\quad\wahl{$2000$}}}%
+              {\text{\wahl{$3$}\quad\wahl{$30$}\quad\wahlr{$300$}\quad\wahl{$3000$}}}%
+              {\text{\wahl{$1$}\quad\wahl{$10$}\quad\wahlr{$100$}\quad\wahl{$1000$}}} \]
+\end{parts}
+\begin{solution}
+  a) \nv{$3.46$; \ $0.05$}{$5.24$; \ $0.07$}{$7.63$; \ $0.03$}{$2.87$; \ $0.06$}
+  \quad b) \nv{$100$}{$200$}{$300$}{$100$}
+  \deutung{Ergebnisse wie \nv{$3.45$}{$5.23$}{$7.62$}{$2.86$} zeigen Abschneiden statt
+  Runden. Fehler bei der zweiten Zahl (z.\,B.\ \nv{$0.5$ oder $0.04$}{$0.7$ oder $0.06$}%
+  {$0.3$ oder $0.02$}{$0.6$ oder $0.05$}) zeigen, dass der Stellenwert verloren geht.
+  Fehler bei b) deuten auf fehlendes Überschlagen hin.}
+\end{solution}
+\raum{2.5cm}
+
+% ===========================================================================
+% 2 Operationen und Rechenreihenfolge
+% ===========================================================================
+\feldaufgabe{2A}
+Entscheiden Sie \textbf{ohne zu rechnen}, ob das Ergebnis grösser oder kleiner als
+\nv{$50$}{$40$}{$60$}{$30$} ist.
+\begin{parts}
+  \part \nv{$50 \cdot 0.8$}{$40 \cdot 0.9$}{$60 \cdot 0.75$}{$30 \cdot 0.6$}
+        \hfill \wahl{grösser}\quad \wahlr{kleiner}
+  \part \nv{$50 \geteilt 0.8$}{$40 \geteilt 0.9$}{$60 \geteilt 0.75$}{$30 \geteilt 0.6$}
+        \hfill \wahlr{grösser}\quad \wahl{kleiner}
+  \part \nv{$50 \geteilt 1.25$}{$40 \geteilt 1.6$}{$60 \geteilt 1.5$}{$30 \geteilt 1.2$}
+        \hfill \wahl{grösser}\quad \wahlr{kleiner}
+\end{parts}
+\begin{solution}
+  a) kleiner \quad b) grösser \quad c) kleiner
+  \deutung{Fehler bei a) oder b) zeigen die Vorstellung «Multiplizieren vergrössert,
+  Dividieren verkleinert» aus dem Rechnen mit natürlichen Zahlen.}
+\end{solution}
+
+\feldaufgabe{2B}
+Berechnen Sie.
+\begin{multicols}{3}
+\begin{parts}
+  \part \nv{$20 \geteilt 4 \cdot 5$}{$24 \geteilt 6 \cdot 2$}{$30 \geteilt 5 \cdot 3$}{$36 \geteilt 9 \cdot 2$}
+  \part \nv{$2 \cdot 3^2$}{$3 \cdot 2^2$}{$2 \cdot 4^2$}{$4 \cdot 3^2$}
+  \part \nv{$18 - 6 \geteilt 2 + 1$}{$20 - 8 \geteilt 4 + 3$}{$15 - 9 \geteilt 3 + 2$}{$22 - 10 \geteilt 2 + 4$}
+  \part \nv{$-4 - 9$}{$-6 - 8$}{$-3 - 8$}{$-7 - 5$}
+  \part \nv{$5 - (-8)$}{$7 - (-5)$}{$6 - (-9)$}{$4 - (-6)$}
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) \nv{$25$}{$8$}{$18$}{$8$} \quad
+  b) \nv{$18$}{$12$}{$32$}{$36$} \quad
+  c) \nv{$16$}{$21$}{$14$}{$21$} \quad
+  d) \nv{$-13$}{$-14$}{$-11$}{$-12$} \quad
+  e) \nv{$13$}{$12$}{$15$}{$10$}
+  \deutung{a) \nv{$1$}{$2$}{$2$}{$2$}: «mal vor durch». b) \nv{$36$}{$36$}{$64$}{$144$}:
+  zuerst multipliziert, dann quadriert. c) \nv{$7$}{$6$}{$4$}{$10$}: strikt von links
+  nach rechts gerechnet. d) und e): Vorzeichen und Rechenzeichen nicht unterschieden.}
+\end{solution}
+\raum{2.5cm}
+
+% ===========================================================================
+% 3 Brüche
+% ===========================================================================
+\feldaufgabe{3A}
+\begin{parts}
+  \part Welcher Bruch ist jeweils grösser? Begründen Sie kurz.
+        \[ \nv{\frac{5}{8} \text{ oder } \frac{5}{6}}{\frac{4}{9} \text{ oder } \frac{4}{7}}%
+              {\frac{3}{10} \text{ oder } \frac{3}{7}}{\frac{7}{12} \text{ oder } \frac{7}{9}}
+           \qquad\qquad
+           \nv{\frac{7}{8} \text{ oder } \frac{8}{9}}{\frac{5}{6} \text{ oder } \frac{6}{7}}%
+              {\frac{9}{10} \text{ oder } \frac{10}{11}}{\frac{4}{5} \text{ oder } \frac{5}{6}} \]
+  \part Ergänzen Sie: \quad
+        \nv{$\dfrac{2}{3} = \dfrac{\kaestchen}{12}$}{$\dfrac{3}{4} = \dfrac{\kaestchen}{20}$}%
+           {$\dfrac{2}{5} = \dfrac{\kaestchen}{15}$}{$\dfrac{5}{6} = \dfrac{\kaestchen}{18}$}
+\end{parts}
+\begin{solution}
+  a) \nv{$\frac{5}{6}$; \ $\frac{8}{9}$}{$\frac{4}{7}$; \ $\frac{6}{7}$}%
+        {$\frac{3}{7}$; \ $\frac{10}{11}$}{$\frac{7}{9}$; \ $\frac{5}{6}$}
+  (beim zweiten Paar z.\,B., weil der Abstand zu $1$ kleiner ist)
+  \quad b) \nv{$8$}{$15$}{$6$}{$15$}
+  \deutung{Wird beim ersten Paar der Bruch mit dem grösseren Nenner gewählt, werden Zähler
+  und Nenner getrennt als natürliche Zahlen betrachtet. Das zweite Paar unterscheidet
+  auswendig gelernte Verfahren (gleichnamig machen) von Zahlverständnis.}
+\end{solution}
+\raum{2.5cm}
+
+\feldaufgabe{3B}
+Berechnen Sie und kürzen Sie das Ergebnis so weit wie möglich.
+\begin{multicols}{4}
+\begin{parts}
+  \part \nv{$\dfrac{2}{3} + \dfrac{1}{4}$}{$\dfrac{1}{2} + \dfrac{2}{5}$}%
+           {$\dfrac{3}{5} + \dfrac{1}{4}$}{$\dfrac{1}{3} + \dfrac{3}{4}$}
+  \part \nv{$\dfrac{3}{4} \cdot \dfrac{2}{9}$}{$\dfrac{2}{3} \cdot \dfrac{9}{10}$}%
+           {$\dfrac{5}{6} \cdot \dfrac{3}{10}$}{$\dfrac{4}{9} \cdot \dfrac{3}{8}$}
+  \part \nv{$\dfrac{2}{5} \geteilt \dfrac{4}{15}$}{$\dfrac{3}{8} \geteilt \dfrac{9}{16}$}%
+           {$\dfrac{3}{4} \geteilt \dfrac{9}{8}$}{$\dfrac{5}{6} \geteilt \dfrac{10}{9}$}
+  \part \nv{$3 \cdot \dfrac{2}{5}$}{$4 \cdot \dfrac{2}{7}$}{$2 \cdot \dfrac{3}{7}$}{$5 \cdot \dfrac{2}{9}$}
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) \nv{$\frac{11}{12}$}{$\frac{9}{10}$}{$\frac{17}{20}$}{$\frac{13}{12}$} \quad
+  b) \nv{$\frac{1}{6}$}{$\frac{3}{5}$}{$\frac{1}{4}$}{$\frac{1}{6}$} \quad
+  c) \nv{$\frac{3}{2}$}{$\frac{2}{3}$}{$\frac{2}{3}$}{$\frac{3}{4}$} \quad
+  d) \nv{$\frac{6}{5}$}{$\frac{8}{7}$}{$\frac{6}{7}$}{$\frac{10}{9}$}
+  \deutung{a) \nv{$\frac{3}{7}$}{$\frac{3}{7}$}{$\frac{4}{9}$}{$\frac{4}{7}$}: Zähler und
+  Nenner getrennt addiert. d) \nv{$\frac{6}{15}$}{$\frac{8}{28}$}{$\frac{6}{14}$}{$\frac{10}{45}$}:
+  Zähler und Nenner multipliziert (Verwechslung mit dem Erweitern). Fehler nur bei c)
+  deuten auf eine nicht verstandene Divisionsregel hin.}
+\end{solution}
+\raum{3cm}
+
+% ===========================================================================
+% 4 Proportionalität und Prozent
+% ===========================================================================
+\feldaufgabe{4A}
+\begin{parts}
+  \part \nv{3 Hefte kosten CHF 7.50. Wie viel kosten 5 Hefte?}%
+           {4 Stifte kosten CHF 6.00. Wie viel kosten 7 Stifte?}%
+           {5 Hefte kosten CHF 12.50. Wie viel kosten 3 Hefte?}%
+           {6 Ordner kosten CHF 21.00. Wie viel kosten 4 Ordner?}
+  \part \nv{Für 4 Personen braucht ein Rezept 6 Eier. Wie viele Eier braucht man für 6 Personen?}%
+           {Für 6 Personen braucht ein Rezept 9\,dl Milch. Wie viel Milch braucht man für 8 Personen?}%
+           {Für 6 Personen braucht ein Rezept 4 Eier. Wie viele Eier braucht man für 9 Personen?}%
+           {Für 4 Personen braucht ein Rezept 10\,dl Milch. Wie viel Milch braucht man für 6 Personen?}
+\end{parts}
+\begin{solution}
+  a) \nv{CHF 12.50}{CHF 10.50}{CHF 7.50}{CHF 14.00}
+  \quad b) \nv{$9$ Eier}{$12$\,dl}{$6$ Eier}{$15$\,dl}
+  \deutung{Bei b) ist \nv{$8$}{$11$}{$7$}{$12$} das klassische Zeichen für additives statt
+  multiplikatives Denken («zwei Personen mehr, also zwei mehr»). Gelingt b), aber nicht a),
+  fehlt der Weg über den Einheitspreis.}
+\end{solution}
+\raum{3cm}
+
+\feldaufgabe{4B}
+\begin{parts}
+  \part Berechnen Sie \nv{$15\,\%$ von CHF 80}{$20\,\%$ von CHF 65}{$35\,\%$ von CHF 60}{$12\,\%$ von CHF 50}.
+  \part Ein Preis steigt von \nv{CHF 40 auf CHF 50}{CHF 30 auf CHF 60}{CHF 20 auf CHF 50}{CHF 120 auf CHF 150}.
+        Um wie viel Prozent ist er gestiegen? Danach sinkt er wieder auf
+        \nv{CHF 40}{CHF 30}{CHF 20}{CHF 120}. Um wie viel Prozent ist er gesunken?
+\end{parts}
+\begin{solution}
+  a) \nv{CHF 12}{CHF 13}{CHF 21}{CHF 6}
+  \quad b) \nv{$+25\,\%$, \ $-20\,\%$}{$+100\,\%$, \ $-50\,\%$}{$+150\,\%$, \ $-60\,\%$}{$+25\,\%$, \ $-20\,\%$}
+  \deutung{Derselbe Prozentsatz in beide Richtungen zeigt, dass der Bezug auf den jeweiligen
+  Grundwert fehlt. Dieser Fehler ist sehr häufig.}
+\end{solution}
+\raum{2.5cm}
+
+% ===========================================================================
+% 5 Terme
+% ===========================================================================
+\feldaufgabe{5A}
+\begin{parts}
+  \part Aus Hölzchen werden Figuren in einer Reihe gelegt.
+
+  \begin{center}
+  \begin{tikzpicture}[x=0.75cm, y=0.75cm, line width=1.5pt, line cap=round]
+    \nv{% Quadrate: 3n + 1
+      \foreach \start/\anz/\text in {0/1/4, 2.5/2/7, 6/3/10} {
+        \foreach \i in {1,...,\anz} {
+          \draw (\start+\i-1,0) -- (\start+\i,0) (\start+\i-1,1) -- (\start+\i,1) (\start+\i,0) -- (\start+\i,1);
+        }
+        \draw (\start,0) -- (\start,1);
+        \node[font=\small] at (\start+\anz/2,-0.6) {\text\ Hölzchen};
+      }}{% Dreiecke: 2n + 1
+      \foreach \start/\anz/\text in {0/1/3, 2.5/2/5, 6/3/7} {
+        \foreach \i in {1,...,\anz} {
+          \pgfmathsetmacro{\x}{\start+(\i-1)*0.5}
+          \pgfmathtruncatemacro{\ungerade}{mod(\i,2)}
+          \ifnum\ungerade=1
+            \draw (\x,0) -- (\x+1,0) -- (\x+0.5,0.87) -- cycle;
+          \else
+            \draw (\x,0.87) -- (\x+1,0.87) -- (\x+0.5,0) -- cycle;
+          \fi
+        }
+        \node[font=\small] at (\start+\anz/4+0.25,-0.6) {\text\ Hölzchen};
+      }}{% Häuser: 4n + 1
+      \foreach \start/\anz/\text in {0/1/5, 2.5/2/9, 6/3/13} {
+        \foreach \i in {1,...,\anz} {
+          \draw (\start+\i-1,0) -- (\start+\i,0) (\start+\i,0) -- (\start+\i,1)
+                (\start+\i-1,1) -- (\start+\i-0.5,1.6) -- (\start+\i,1);
+        }
+        \draw (\start,0) -- (\start,1);
+        \node[font=\small] at (\start+\anz/2,-0.6) {\text\ Hölzchen};
+      }}{% Sechsecke: 5n + 1
+      \foreach \start/\anz/\text in {0/1/6, 2.5/2/11, 6.5/3/16} {
+        \foreach \i in {1,...,\anz} {
+          \pgfmathsetmacro{\cx}{\start+0.5+(\i-1)*1.0}
+          \draw (\cx-0.5,0.29) -- (\cx-0.5,0.87) -- (\cx,1.16) -- (\cx+0.5,0.87)
+                -- (\cx+0.5,0.29) -- (\cx,0) -- cycle;
+        }
+        \node[font=\small] at (\start+\anz/2,-0.6) {\text\ Hölzchen};
+      }}
+  \end{tikzpicture}
+  \end{center}
+  Wie viele Hölzchen braucht man für 10 Figuren? Wie viele für $n$ Figuren?
+  \part Welcher Ausdruck ist grösser:
+        \nv{$n + 2$ oder $2n$}{$n + 3$ oder $3n$}{$n + 4$ oder $2n$}{$n + 6$ oder $3n$}?
+        Begründen Sie.
+\end{parts}
+\begin{solution}
+  a) \nv{$31$; \ $3n + 1$}{$21$; \ $2n + 1$}{$41$; \ $4n + 1$}{$51$; \ $5n + 1$}
+  (oder gleichwertige Terme)
+  \quad b) Das hängt von $n$ ab. Gleich sind beide für
+  \nv{$n = 2$}{$n = 1.5$}{$n = 4$}{$n = 3$}; für kleinere $n$ ist der erste Ausdruck grösser,
+  für grössere der zweite.
+  \deutung{Gelingt die Zahl für 10 Figuren, aber nicht der Term, kann ein Muster fortgesetzt,
+  aber nicht verallgemeinert werden. Bei b) zeigen «der zweite, weil Multiplizieren mehr
+  ist» oder eine Prüfung mit nur einem Wert, dass die Variable als feste Zahl verstanden
+  wird.}
+\end{solution}
+\raum{3cm}
+
+\feldaufgabe{5B}
+Vereinfachen Sie so weit wie möglich.
+\begin{multicols}{4}
+\begin{parts}
+  \part \nv{$3a + 5 + 2a - 1$}{$4x + 7 + x - 3$}{$6y - 2 + y + 5$}{$2m + 9 + 4m - 6$}
+  \part \nv{$2a + 3b$}{$5x + 2y$}{$3x + 2y$}{$7a + b$}
+  \part \nv{$3x \cdot 4x$}{$2a \cdot 5a$}{$5b \cdot 2b$}{$4y \cdot 3y$}
+  \part \nv{$a^2 + a + a^2$}{$b + b^2 + b$}{$2a + a^2 + a$}{$x + x^2 + x^2$}
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) \nv{$5a + 4$}{$5x + 4$}{$7y + 3$}{$6m + 3$} \quad
+  b) nicht vereinfachbar \quad
+  c) \nv{$12x^2$}{$10a^2$}{$10b^2$}{$12y^2$} \quad
+  d) \nv{$2a^2 + a$}{$b^2 + 2b$}{$a^2 + 3a$}{$2x^2 + x$}
+  \deutung{Ergebnisse wie \nv{$5ab$}{$7xy$}{$5xy$}{$8ab$} bei b) oder Potenzen wie
+  \nv{$a^4$, $3a^2$}{$b^4$, $3b^2$}{$a^4$, $4a^2$}{$x^5$, $3x^2$} bei d) zeigen, dass
+  ungleichartige Terme zusammengefasst werden.}
+\end{solution}
+\raum{2.5cm}
+
+% ===========================================================================
+% 6 Gleichungen
+% ===========================================================================
+\feldaufgabe{6A}
+\begin{parts}
+  \part Welche Zahl gehört ins Kästchen? \quad
+        \nv{$8 + 4 = \kaestchen + 5$}{$15 + 6 = \kaestchen + 9$}{$7 + 9 = \kaestchen + 4$}{$13 + 5 = \kaestchen + 11$}
+  \part Ist die Aussage wahr? Entscheiden Sie \textbf{ohne} auszurechnen und begründen Sie.
+        \[ \nv{47 - 18 = 48 - 17}{63 - 27 = 64 - 26}{52 - 19 = 53 - 18}{81 - 36 = 82 - 35}
+           \qquad \text{\wahl{wahr}\quad\wahlr{falsch}} \]
+\end{parts}
+\begin{solution}
+  a) \nv{$7$}{$12$}{$12$}{$7$} \quad b) falsch: Beide Zahlen werden um $1$ verändert, aber in
+  entgegengesetzte Richtungen. Bei der Subtraktion müssen beide gleich verändert werden.
+  \deutung{Bei a) zeigen \nv{$12$ oder $17$}{$21$ oder $30$}{$16$ oder $20$}{$18$ oder $29$},
+  dass «$=$» als «jetzt kommt das Ergebnis» gelesen wird. «Wahr» bei b) zeigt, dass die
+  Ausgleichsregel der Addition auf die Subtraktion übertragen wird.}
+\end{solution}
+\raum{2.5cm}
+
+\feldaufgabe{6B}
+Lösen Sie die Gleichungen.
+\begin{multicols}{3}
+\begin{parts}
+  \part \nv{$5x + 3 = 2x + 15$}{$4x + 5 = x + 17$}{$6x + 1 = 2x + 21$}{$7x + 2 = 3x + 14$}
+  \part \nv{$7 - 2x = 1$}{$10 - 3x = 4$}{$9 - 2x = 3$}{$11 - 4x = 3$}
+  \part \nv{$3x = 0$}{$5x = 0$}{$7x = 0$}{$2x = 0$}
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $x = \nv{4}{4}{5}{3}$ \quad b) $x = \nv{3}{2}{3}{2}$ \quad c) $x = 0$
+  \deutung{$x = \nv{-3}{-2}{-3}{-2}$ bei b) zeigt einen Vorzeichenfehler beim Umformen.
+  «Keine Lösung» bei c) zeigt, dass $0$ nicht als Lösung akzeptiert wird.}
+\end{solution}
+\raum{3cm}
+
+% ===========================================================================
+% 7 Funktionen und Graphen
+% ===========================================================================
+\feldaufgabe{7A}
+Geben Sie die Koordinaten der Punkte $A$, $B$ und $C$ an.
+\edef\Ax{\nv{3}{-4}{2}{-1}}\edef\Ay{\nv{-2}{1}{-3}{4}}%
+\edef\Bx{\nv{-2}{1}{-3}{4}}\edef\By{\nv{3}{-4}{2}{-1}}%
+\edef\Cx{\nv{0}{3}{0}{-3}}\edef\Cy{\nv{4}{0}{-2}{0}}%
+\begin{center}
+\begin{tikzpicture}[scale=0.5]
+  \draw[gray!40, thin] (-5,-5) grid (5,5);
+  \draw[->, thick] (-5.4,0) -- (5.6,0) node[right] {$x$};
+  \draw[->, thick] (0,-5.4) -- (0,5.6) node[above] {$y$};
+  \foreach \t in {-4,-2,2,4} {
+    \node[below, font=\scriptsize] at (\t,0) {$\t$};
+    \node[left,  font=\scriptsize] at (0,\t) {$\t$};
+  }
+  \fill (\Ax,\Ay) circle (4pt) node[above right, font=\small] {$A$};
+  \fill (\Bx,\By) circle (4pt) node[above right, font=\small] {$B$};
+  \fill (\Cx,\Cy) circle (4pt) node[above right, font=\small] {$C$};
+\end{tikzpicture}
+\end{center}
+$A = $ \fillin[$\pkt{\Ax}{\Ay}$][2.5cm] \qquad
+$B = $ \fillin[$\pkt{\Bx}{\By}$][2.5cm] \qquad
+$C = $ \fillin[$\pkt{\Cx}{\Cy}$][2.5cm]
+\begin{solution}
+  $A\pkt{\Ax}{\Ay}$, \ $B\pkt{\Bx}{\By}$, \ $C\pkt{\Cx}{\Cy}$
+  \deutung{Vertauschte Koordinaten bei $A$ und $B$ zeigen, dass die Reihenfolge
+  $(x\,|\,y)$ nicht gesichert ist. Fehler bei $C$ deuten auf Unsicherheit bei Punkten auf
+  den Achsen hin.}
+\end{solution}
+
+\feldaufgabe{7B}
+Der Graph zeigt, wie weit eine Person von zu Hause entfernt ist.
+\begin{center}
+\begin{tikzpicture}[x=0.22cm, y=1.0cm]
+  \draw[gray!35, thin, xstep=5, ystep=1] (0,0) grid (45,4);
+  \draw[->, thick] (0,0) -- (47,0) node[right] {\small Zeit (min)};
+  \draw[->, thick] (0,0) -- (0,4.4) node[above] {\small Entfernung (km)};
+  \foreach \t in {0,10,20,30,40} \node[below, font=\scriptsize] at (\t,0) {$\t$};
+  \foreach \s in {1,2,3,4} \node[left, font=\scriptsize] at (0,\s) {$\s$};
+  \draw[very thick] \nv{(0,0) -- (20,3) -- (30,3) -- (40,0)}%
+                       {(0,0) -- (10,2) -- (25,2) -- (45,0)}%
+                       {(0,0) -- (25,4) -- (30,4) -- (40,0)}%
+                       {(0,0) -- (10,3) -- (30,3) -- (45,0)};
+\end{tikzpicture}
+\end{center}
+\begin{parts}
+  \part Was geschieht zwischen der \nv{20.\ und der 30.}{10.\ und der 25.}{25.\ und der 30.}{10.\ und der 30.}\ Minute?
+  \part In welchem Abschnitt bewegt sich die Person am schnellsten? Begründen Sie.
+\end{parts}
+\begin{solution}
+  a) Die Person bleibt stehen (Pause). \quad
+  b) \nv{Auf dem Rückweg (30.--40.\ Minute)}{Auf dem Hinweg (0.--10.\ Minute)}%
+        {Auf dem Rückweg (30.--40.\ Minute)}{Auf dem Hinweg (0.--10.\ Minute)},
+  weil der Graph dort am steilsten ist.
+  \deutung{Wird bei b) der höchste Abschnitt gewählt, wird die Höhe des Graphen statt
+  seiner Steigung gelesen. «Sie geht geradeaus» bei a) zeigt, dass der Graph als Bild
+  des Weges gedeutet wird.}
+\end{solution}
+\raum{2.5cm}
+
+% ===========================================================================
+% 9 Sprache und Mathematik
+% ===========================================================================
+\feldaufgabe{9A}
+\begin{parts}
+  \part \nv{Mia hat dreimal so viele Karten wie Leo. Leo hat 12 Karten. Wie viele Karten hat Mia?}%
+           {Lea hat viermal so viele Murmeln wie Ben. Ben hat 9 Murmeln. Wie viele Murmeln hat Lea?}%
+           {Noah hat fünfmal so viele Sticker wie Elena. Elena hat 6 Sticker. Wie viele Sticker hat Noah?}%
+           {Emma hat doppelt so viele Karten wie Timo. Timo hat 15 Karten. Wie viele Karten hat Emma?}
+  \part \nv{Nora hat 12 Karten. Das sind dreimal so viele wie Tim. Wie viele Karten hat Tim?}%
+           {Sara hat 20 Murmeln. Das sind viermal so viele wie Jan. Wie viele Murmeln hat Jan?}%
+           {Luca hat 35 Sticker. Das sind fünfmal so viele wie Mia. Wie viele Sticker hat Mia?}%
+           {Jonas hat 18 Karten. Das sind dreimal so viele wie Lina. Wie viele Karten hat Lina?}
+\end{parts}
+\begin{solution}
+  a) \nv{$36$}{$36$}{$30$}{$30$} \quad b) \nv{$4$}{$5$}{$7$}{$6$}
+  \deutung{\nv{$36$}{$80$}{$175$}{$54$} bei b) zeigt eine Schlüsselwort-Strategie
+  («mal» heisst multiplizieren), ohne die Beziehung zwischen den Grössen zu erfassen.}
+\end{solution}
+\raum{2cm}
+
+\feldaufgabe{9B}
+Schreiben Sie als \textbf{einen} Rechenausdruck und berechnen Sie das Ergebnis.
+\begin{parts}
+  \part \nv{das Dreifache der Differenz von 12 und 5}{das Doppelte der Summe von 7 und 4}%
+           {das Vierfache der Differenz von 9 und 2}{die Hälfte der Summe von 10 und 6}
+  \part \nv{die Differenz aus dem Dreifachen von 12 und 5}{die Summe aus dem Doppelten von 7 und 4}%
+           {die Differenz aus dem Vierfachen von 9 und 2}{die Summe aus der Hälfte von 10 und 6}
+  \part \nv{Subtrahieren Sie 4 von 10.}{Subtrahieren Sie 3 von 11.}%
+           {Subtrahieren Sie 5 von 13.}{Subtrahieren Sie 7 von 15.}
+\end{parts}
+\begin{solution}
+  a) \nv{$3 \cdot (12 - 5) = 21$}{$2 \cdot (7 + 4) = 22$}{$4 \cdot (9 - 2) = 28$}{$(10 + 6) \geteilt 2 = 8$}
+  \quad b) \nv{$3 \cdot 12 - 5 = 31$}{$2 \cdot 7 + 4 = 18$}{$4 \cdot 9 - 2 = 34$}{$10 \geteilt 2 + 6 = 11$}
+  \quad c) \nv{$10 - 4 = 6$}{$11 - 3 = 8$}{$13 - 5 = 8$}{$15 - 7 = 8$}
+  \deutung{a) und b) enthalten dieselben Wörter in anderer Reihenfolge. Fehlende Klammern
+  bei a) zeigen, dass die Struktur des Satzes nicht in die Rechnung übertragen wird.
+  Bei c) ist \nv{$4 - 10$}{$3 - 11$}{$5 - 13$}{$7 - 15$} die typische Umkehrung.}
+\end{solution}
+\raum{2.5cm}
+
+\end{questions}
+
+% ===========================================================================
+% Auswertungsraster
+% ===========================================================================
+\newpage
+\section*{Auswertung \normalsize(wird von der Lehrperson ausgefüllt)}
+
+Pro Aufgabe: \quad \textbf{2} = sicher gelöst \quad \textbf{1} = teilweise gelöst
+\quad \textbf{0} = nicht gelöst. \\
+Die \emph{Bruchstelle} ist das tiefste Niveau eines Strangs, das nicht sicher gelöst ist.
+Dort setzt das Üben an.
+
+\begin{center}
+\renewcommand{\arraystretch}{2.1}
+\newcommand{\punkte}{\framebox[1cm]{\rule{0pt}{1em}}}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{6.2cm}|c|c|p{2.2cm}|}
+  \hline
+  \textbf{Strang} & \textbf{A}\ \footnotesize Grundlagen & \textbf{B}\ \footnotesize Rechnen mit Zahlen
+    & \textbf{Bruchstelle} \\ \hline
+  1 Zahlen und Stellenwert             & \punkte & \punkte & \\ \hline
+  2 Operationen und Rechenreihenfolge  & \punkte & \punkte & \\ \hline
+  3 Brüche                             & \punkte & \punkte & \\ \hline
+  4 Proportionalität und Prozent       & \punkte & \punkte & \\ \hline
+  5 Terme                              & \punkte & \punkte & \\ \hline
+  6 Gleichungen                        & \punkte & \punkte & \\ \hline
+  7 Funktionen und Graphen             & \punkte & \punkte & \\ \hline
+  9 Sprache und Mathematik             & \punkte & \punkte & \\ \hline
+\end{tabular}
+\end{center}
+
+\textbf{Bemerkungen:}
+
+\vspace{3cm}
+
+\end{document}
