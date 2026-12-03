@@ -1,0 +1,208 @@
+% @id: 5.3
+% @kurz: Die drei binomischen Formeln als Fläche, ausmultiplizieren, rückwärts erkennen, Kopfrechnen
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\modul{5.3}{Binomische Formeln}
+  {die drei binomischen Formeln anwenden, sie mit einer Fläche begründen und
+   den häufigsten Fehler $(a + b)^2 = a^2 + b^2$ vermeiden.}
+
+\begin{wann}
+Wenn Sie $(x + 3)^2$ ausmultiplizieren müssen und nicht sicher sind, ob
+$x^2 + 9$ stimmt. Oder wenn Sie die Formeln auswendig gelernt haben, sie aber
+verwechseln.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  2 min & Einstieg: $(a + b)^2 = a^2 + b^2$? Mit Zahlen prüfen \\
+  5 min & Merkkasten mit Flächenmodell (Beispiel 1) \\
+  4 min & Beispiele 2 und 3 \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 4 und die anderen Schreibweisen lesen die Schülerinnen und Schüler
+selbst. \textbf{Verknüpfung:} Übungsfeld 5C; Voraussetzung: 5.2
+(Ausmultiplizieren), 2.4.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+Viele schreiben: \quad $(a + b)^2 = a^2 + b^2$
+
+Prüfen Sie mit $a = 3$ und $b = 4$. Was fehlt?
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+$(3 + 4)^2 = 49$, aber $9 + 16 = 25$. Es fehlen $24 = 2 \cdot 3 \cdot 4$. Wer
+das selbst herausfindet, hat den mittleren Term schon entdeckt. Das
+Flächenmodell zeigt, woher er kommt.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\begin{align*}
+  (a + b)^2           &= a^2 + 2ab + b^2 \\
+  (a - b)^2           &= a^2 - 2ab + b^2 \\
+  (a + b) \cdot (a - b) &= a^2 - b^2
+\end{align*}
+Die Formeln sind Abkürzungen für das Ausmultiplizieren «jeder mit jedem»:
+\[ (a + b)^2 = (a + b) \cdot (a + b) = a^2 + ab + ba + b^2 = a^2 + 2ab + b^2 \]
+Wer die Formel vergessen hat, kann immer so ausmultiplizieren.
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Das Quadrat einer Summe als Fläche]
+Ein Quadrat mit der Seite $a + b$ besteht aus vier Teilen:
+\begin{center}
+\begin{tikzpicture}[x=0.55cm, y=0.55cm]
+  \fill[fkblau!20] (0,2) rectangle (5,7);
+  \fill[fkgruen!25] (5,2) rectangle (7,7);
+  \fill[fkgruen!25] (0,0) rectangle (5,2);
+  \fill[fkorange!30] (5,0) rectangle (7,2);
+  \draw[thick] (0,0) rectangle (7,7);
+  \draw (5,0) -- (5,7) (0,2) -- (7,2);
+  \node at (2.5,4.5) {$a^2$};
+  \node at (6,4.5) {$ab$};
+  \node at (2.5,1) {$ab$};
+  \node at (6,1) {$b^2$};
+  \node[above] at (2.5,7) {$a$};
+  \node[above] at (6,7) {$b$};
+  \node[left] at (0,4.5) {$a$};
+  \node[left] at (0,1) {$b$};
+\end{tikzpicture}
+\end{center}
+\[ (a + b)^2 = a^2 + 2ab + b^2 \]
+\falsch\quad $(a + b)^2 = a^2 + b^2$ \quad (die zwei grünen Rechtecke fehlen)
+\end{beispiel}
+
+\begin{beispiel}[2: Mit Zahlen und Variablen]
+\begin{align*}
+  (x + 3)^2               &= x^2 + 2 \cdot x \cdot 3 + 3^2 = x^2 + 6x + 9 \\
+  (2y - 5)^2              &= (2y)^2 - 2 \cdot 2y \cdot 5 + 5^2 = 4y^2 - 20y + 25 \\
+  (m + 4) \cdot (m - 4)   &= m^2 - 16
+\end{align*}
+\falsch\quad $(2y - 5)^2 = 2y^2 - 20y + 25$ \quad (nur das $y$ quadriert,
+nicht die $2$: richtig ist $(2y)^2 = 4y^2$)
+\end{beispiel}
+
+\begin{beispiel}[3: Rückwärts erkennen]
+\[ x^2 + 10x + 25 = (x + 5)^2 \qquad\qquad 49 - a^2 = (7 + a) \cdot (7 - a) \]
+Erkennungszeichen: zwei Quadrate ($x^2$ und $25 = 5^2$) und in der Mitte das
+Doppelte des Produkts ($2 \cdot x \cdot 5 = 10x$).
+\end{beispiel}
+
+\begin{beispiel}[4: Kopfrechnen]
+\[ 21^2 = (20 + 1)^2 = 400 + 40 + 1 = 441 \qquad
+   19 \cdot 21 = (20 - 1) \cdot (20 + 1) = 400 - 1 = 399 \]
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Der Fehler $(a + b)^2 = a^2 + b^2$ ist einer der hartnäckigsten der ganzen
+Algebra (in der Literatur «Freshman's Dream»). Das Flächenmodell und die
+Zahlenprobe aus dem Einstieg sind die wirksamsten Gegenmittel; beide lohnen
+sich bei jeder Gelegenheit zu wiederholen. Beispiel 3 bereitet das Ausklammern
+und quadratische Gleichungen im Regelunterricht vor.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{schreibweisen}
+\begin{itemize}
+  \item Viele Lehrmittel nummerieren die Formeln: erste, zweite und dritte
+        binomische Formel. Die Reihenfolge ist nicht überall dieselbe, darum
+        lieber die Formel selbst merken.
+  \item Auf Englisch heissen sie \emph{binomial formulas}, \emph{square of a
+        sum}, \emph{difference of two squares}; das Ausmultiplizieren nach
+        «jeder mit jedem» heisst oft \emph{FOIL}.
+\end{itemize}
+\end{schreibweisen}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Multiplizieren Sie aus.
+\begin{multicols}{3}
+\begin{parts}
+  \part $(x + 4)^2$
+  \part $(a - 6)^2$
+  \part $(y + 7) \cdot (y - 7)$
+  \part $(3x + 1)^2$
+  \part $(2a - 3b)^2$
+  \part $(5 - x) \cdot (5 + x)$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $x^2 + 8x + 16$ \quad b) $a^2 - 12a + 36$ \quad c) $y^2 - 49$ \quad
+  d) $9x^2 + 6x + 1$ \quad e) $4a^2 - 12ab + 9b^2$ \quad f) $25 - x^2$
+\end{solution}
+\kurz{a) $x^2 + 8x + 16$ \quad b) $a^2 - 12a + 36$ \quad c) $y^2 - 49$ \quad d) $9x^2 + 6x + 1$ \quad e) $4a^2 - 12ab + 9b^2$ \quad f) $25 - x^2$}
+\raum{3.5cm}
+
+\question Ergänzen Sie, so dass eine binomische Formel entsteht.
+\begin{parts}
+  \part $x^2 + 6x + \kaestchen = (x + \kaestchen)^2$
+  \part $a^2 - \kaestchen + 16 = (a - 4)^2$
+  \part $x^2 - 81 = (x + \kaestchen) \cdot (x - \kaestchen)$
+\end{parts}
+\begin{solution}
+  a) $9$; $3$ \quad b) $8a$ \quad c) $9$; $9$
+\end{solution}
+\kurz{a) $9$; $3$ \quad b) $8a$ \quad c) $9$; $9$}
+\raum{2cm}
+
+\question Berechnen Sie im Kopf mit einer binomischen Formel.
+\begin{multicols}{3}
+\begin{parts}
+  \part $31^2$
+  \part $49^2$
+  \part $28 \cdot 32$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $(30 + 1)^2 = 961$ \quad b) $(50 - 1)^2 = 2401$ \quad
+  c) $(30 - 2) \cdot (30 + 2) = 896$
+\end{solution}
+\kurz{a) $961$ \quad b) $2401$ \quad c) $896$}
+\raum{2cm}
+
+\question Ben schreibt: \quad $(x - 2)^2 = x^2 - 4$
+
+Prüfen Sie mit $x = 5$ und korrigieren Sie.
+\begin{solution}
+  $(5 - 2)^2 = 9$, aber $25 - 4 = 21$. Richtig: $(x - 2)^2 = x^2 - 4x + 4$
+  (Probe: $25 - 20 + 4 = 9$ \checkmark).
+\end{solution}
+\kurz{$9 \neq 21$; richtig ist $x^2 - 4x + 4$.}
+\raum{2cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Die binomischen Formeln brauchen Sie beim Lösen quadratischer Gleichungen, bei
+Parabeln, beim Vereinfachen von Brüchen mit Variablen und später in der
+Analysis. Auch in der Physik und in der Statistik tauchen Ausdrücke wie
+$(a + b)^2$ ständig auf.
+\end{ausblick}
+
+\begin{exitfrage}
+Multiplizieren Sie aus: \quad $(x + 5)^2$ \quad und \quad $(x + 5) \cdot (x - 5)$
+\ifprintanswers\par\medskip\textbf{Lösung:} $x^2 + 10x + 25$ \ und \
+$x^2 - 25$
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}
