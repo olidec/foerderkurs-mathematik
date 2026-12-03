@@ -1,0 +1,264 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Kurskonzept – Überblick für Lehrpersonen (Stand: Datum im Titel nachführen)
+% Ein Dokument ohne Lösungen: Schüler- und Lehrpersonenversion sind gleich.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[11pt]{exam}
+% \printanswers   % ohne Wirkung in diesem Dokument
+\usepackage{foerderkurs}
+\usepackage{booktabs, tabularx}
+
+% Adresse der Kurswebsite (bei einem Umzug hier anpassen)
+\newcommand{\website}{\url{https://olidec.github.io/foerderkurs-mathematik/}}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\newcolumntype{K}{>{\raggedright\arraybackslash\bfseries}p{4.1cm}}
+\newcommand{\kapitel}[1]{\par\needspace{6\baselineskip}\bigskip
+  {\Large\bfseries\color{fkblau}#1}\par\medskip}
+
+\pagestyle{headandfoot}
+\firstpageheader{}{}{}
+\runningheader{\kurs}{Kurskonzept}{}
+\runningheadrule
+\footer{}{Seite \thepage\ von \numpages}{}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries\color{fkblau}\kurs}\\[1ex]
+  {\large Kurskonzept}\\[1ex]
+  {\small Stand Dezember 2026}
+\end{center}
+
+\begin{tcolorbox}[fkbasis, colframe=fkblau, colback=fkblau!5]
+Dieses Papier beschreibt Aufbau und Materialien des Kurses für Lehrpersonen,
+die ihn unterrichten oder die Materialien im eigenen Unterricht verwenden
+möchten. Alle Materialien sind auf der Kurswebsite abrufbar:
+\website
+\end{tcolorbox}
+
+Viele Schwierigkeiten im Gymnasium liegen tiefer als der aktuelle Stoff: bei
+Brüchen, beim Umgang mit Variablen, beim Übersetzen eines Textes in eine
+Gleichung. Wer hier Lücken hat, scheitert an jedem neuen Thema, das darauf
+aufbaut. Der Kurs schliesst diese Lücken \textbf{gezielt}: Er zeigt jeder
+Schülerin und jedem Schüler, wo genau die Schwierigkeiten liegen, und gibt
+ihnen Material, um genau dort zu üben. Er sichert damit die Grundlagen aus der
+Sekundarstufe~I, auf denen die basalen fachlichen Kompetenzen für die
+allgemeine Studierfähigkeit (BfKA) aufbauen.\footnote{\raggedright Die BfKA in Mathematik
+sind im Rahmenlehrplan für gymnasiale Maturitätsschulen der EDK vom 20.~Juni
+2024 beschrieben, Anhang~2, ab S.~114:
+\url{https://edudoc.ch/record/236136/files/A_PLE-2024-2_d_03_rlp-maturitaetsschulen.pdf}}
+
+% ===========================================================================
+\kapitel{1 \quad Kursformat}
+
+\begin{tabularx}{\textwidth}{@{}KL@{}}
+  \toprule
+  Zielgruppe     & Schülerinnen und Schüler im ersten Jahr mit Lücken in den
+                   mathematischen Grundlagen \\
+  Dauer          & $32$ Wochen, eine Lektion ($45$ Minuten) pro Woche \\
+  Gruppengrösse  & höchstens $24$, ideal $16$ \\
+  Lektion        & $10$ bis $15$ Minuten Input mit einem Modul für alle, danach
+                   Übungszeit nach dem persönlichen Profil \\
+  Standort\-bestimmungen & Woche $1$ und $30$ (verbindlich), Woche $12$ und $21$
+                   (freiwillig) \\
+  Verhältnis zum Regelunterricht & unabhängig vom Wochenstoff der Klassen;
+                   die Reihenfolge folgt dem, was im Regelunterricht als
+                   Nächstes gebraucht wird \\
+  \bottomrule
+\end{tabularx}
+
+% ===========================================================================
+\kapitel{2 \quad Ein Raster aus Strängen und Niveaus}
+
+Alle Materialien sind nach demselben Raster geordnet: \textbf{neun Stränge}
+(Themen) und \textbf{drei Niveaus}. Die Niveaus beschreiben den Grad der
+Abstraktion, nicht die Schwierigkeit. Am Beispiel der Brüche:
+
+\medskip
+\begin{tabularx}{\textwidth}{@{}l*{3}{C}@{}}
+  \toprule
+  & \textbf{A \ Grundlagen} & \textbf{B \ Rechnen mit Zahlen} & \textbf{C \ Rechnen mit Variablen} \\
+  & \small Bedeutung, Zahlverständnis & \small Verfahren mit Zahlen & \small dasselbe mit Buchstaben \\
+  \midrule
+  Brüche & $\frac{3}{4}$ auf dem Zahlenstrahl einzeichnen &
+           $\dfrac{3}{4} + \dfrac{1}{6}$ & $\dfrac{a}{3} + \dfrac{a}{4}$ \\
+  \bottomrule
+\end{tabularx}
+\medskip
+
+Die neun Stränge:
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lll@{}}
+  1 \ Zahlen und Stellenwert & 4 \ Proportionalität und Prozent & 7 \ Funktionen und Graphen \\
+  2 \ Operationen und Rechenreihenfolge & 5 \ Terme & 8 \ Geometrie und Grössen \\
+  3 \ Brüche & 6 \ Gleichungen & 9 \ Sprache und Mathematik
+\end{tabular}
+\end{center}
+Ein \textbf{Feld} ist ein Strang auf einem Niveau, z.\,B.\ 3B.
+
+In jedem Strang gibt es eine \textbf{Bruchstelle}: das tiefste Niveau, das
+nicht mehr sicher gelingt. Dort setzt das Üben an. Wer $\frac{3}{4} +
+\frac{1}{6}$ sicher rechnet, bei $\frac{a}{3} + \frac{a}{4}$ aber scheitert,
+hat kein Problem mit Brüchen, sondern mit dem Schritt zur Algebra. Und wer bei
+Gleichungen mit Brüchen scheitert, hat oft kein Problem mit Gleichungen,
+sondern eine Lücke bei den Brüchen.
+
+% ===========================================================================
+\kapitel{3 \quad Standortbestimmung}
+
+Die Standortbestimmung prüft die Stränge 1 bis 7 und 9 auf den Niveaus A
+und~B: \textbf{16 Aufgaben}, eine pro Feld, \textbf{45 Minuten}, ohne
+Taschenrechner. Jede Aufgabe zielt auf die Fehlvorstellung, die in ihrem Feld
+am meisten verrät (z.\,B.\ «mehr Ziffern heisst grösser» oder «Multiplizieren
+vergrössert»). Sie wird nicht benotet. Die Geometrie ist nicht Teil der
+Standortbestimmung; ihre Module stehen für das Selbststudium bereit.
+
+\begin{center}
+\small\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{lcccc}
+  \toprule
+  & \textbf{Version 1} & \textbf{Version 2} & \textbf{Version 3} & \textbf{Version 4} \\
+  \midrule
+  Zeitpunkt & August, Woche 1 & November, Woche 12 & Februar, Woche 21 & Mai, Woche 30 \\
+  Zweck     & Ausgangsprofil & Zwischenstand & Zwischenstand & Abschluss \\
+            & verbindlich & freiwillig & freiwillig & verbindlich \\
+  \bottomrule
+\end{tabular}
+\end{center}
+
+Die vier Versionen haben denselben Aufbau und prüfen dieselben Fähigkeiten mit
+anderen Zahlen. Jede Aufgabe gibt $0$, $1$ oder $2$ Punkte; das
+Auswertungsraster zeigt für jeden Strang die Bruchstelle. Die
+Lehrpersonenversion enthält zu jeder Aufgabe einen Hinweis, welche
+Fehlvorstellung eine typische falsche Antwort verrät. Sichtbarer Fortschritt
+von einer Version zur nächsten ist zugleich der wirksamste Weg zu mehr
+Selbstvertrauen.
+
+% ===========================================================================
+\kapitel{4 \quad Eine Kurslektion}
+
+\textbf{Input (10--15 Minuten).} Die Lehrperson behandelt ein Modul mit der
+ganzen Gruppe. Jedes Modul folgt demselben Aufbau: ein Einstieg, der eine
+Fehlvorstellung sichtbar macht; ein Merkkasten mit der Kernidee; Beispiele,
+die richtige und falsche Lösungen gegenüberstellen; eine Exit-Frage. Ein
+Ablaufplan für die Lehrperson steht in jedem Modul.
+
+\textbf{Übungszeit (30--35 Minuten).} Alle üben in ihrem Feld: zuerst mit den
+Übungen im passenden Modul, dann mit den Übungsblättern zu ihrem Feld. Ab
+Woche 6 gibt es jede Woche eine \textbf{gemischte Übung}, die frühere Themen
+wiederholt, damit sie nicht wieder verloren gehen. Die Schülerinnen und
+Schüler kontrollieren selbst mit den Kurzlösungen und schätzen vorher ein, wie
+sicher sie sind. So erkennen sie, wo sie sich über- oder unterschätzen.
+
+\textbf{Werkzeugkasten.} Zwischen den Modulen der Stränge stehen Module zu
+überfachlichen Werkzeugen. Sie werden kurz eingeführt und danach im Kurs immer
+wieder eingefordert:
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{3.4cm}L@{}}
+  Lernen          & Lücke statt Talent, wirksam lernen, sich realistisch
+                    einschätzen, Fehler einordnen und Prüfungen vorbereiten \\
+  Darstellung     & sauber schreiben, das Gleichheitszeichen \\
+  Sprache         & Fachwörter und Übersetzungsfallen (dreisprachig: Deutsch,
+                    Englisch, Formelsprache), vom Text zur Gleichung und zurück \\
+  Problemlösen    & einfache und fortgeschrittene Heuristiken
+\end{tabularx}
+\end{center}
+Das Modul zur Sprache ist das einzige mit Englisch, weil Klassen mit
+englischem Immersionsunterricht den Kurs besuchen und viele Schülerinnen und
+Schüler mit englischen Quellen lernen. Alles andere ist auf Deutsch.
+
+% ===========================================================================
+\kapitel{5 \quad Materialien}
+
+\begin{tabularx}{\textwidth}{@{}KL@{}}
+  \toprule
+  Standortbestimmung & 4 parallele Versionen mit Lösungen,
+                       Interpretationshinweisen und Auswertungsraster \\
+  Module             & 40 Module: 28 zu den Strängen, 12 im Werkzeugkasten; je
+                       2 bis 4 Seiten, so geschrieben, dass man sie auch allein
+                       durcharbeiten kann \\
+  Übungsblätter      & eines pro Feld (27 Felder, 275 Aufgaben), mit
+                       Kurzlösungen und Hinweisen zu typischen Fehlern \\
+  Gemischte Übungen  & ab Woche 6 jede Woche, in zwei Versionen (A und B) \\
+  Beispielkurs       & ein Wochenplan für 32 Wochen (siehe unten) \\
+  \bottomrule
+\end{tabularx}
+
+\medskip
+Jedes Dokument gibt es als \textbf{Schülerversion} (mit Kurzlösungen) und als
+\textbf{Lehrpersonenversion} (mit vollständigen Lösungen, Ablaufplan und
+Hinweisen zu typischen Fehlern), dazu als \textbf{.tex-Datei} zum Anpassen.
+
+% ===========================================================================
+\kapitel{6 \quad Beispielkurs}
+
+Der Beispielkurs ist ein Vorschlag. Alle Module stehen auch für eine eigene
+Auswahl zur Verfügung.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{@{}lL@{}}
+  \toprule
+  \textbf{Wochen} & \textbf{Inhalt} \\
+  \midrule
+  1--3   & Standortbestimmung 1; Einstieg und «Lücke statt Talent»; das
+           Gleichheitszeichen \\
+  4--11  & Dezimalzahlen, negative Zahlen, Rechenreihenfolge, wirksam lernen,
+           Brüche, Variablen, Terme umformen \\
+  12     & Standortbestimmung 2 \emph{oder} Bruch, Dezimalzahl, Prozent \\
+  13--20 & sich einschätzen, Gleichungen, sauber schreiben, Wörter und
+           Übersetzungsfallen, Sachaufgaben mit Gleichungen, Fehler und
+           Prüfungen, Runden und Überschlagen \\
+  21     & Standortbestimmung 3 \emph{oder} von der Mathematik zurück zum Text \\
+  22--29 & Quadrate und Wurzeln, binomische Formeln, multiplikativ denken,
+           Prozent, Heuristiken, Graphen, lineare Zusammenhänge, Sachaufgaben
+           mit Grössen \\
+  30--32 & Standortbestimmung 4; Abschluss mit Empfehlungen für das
+           Selbststudium; Reserve \\
+  \bottomrule
+\end{tabularx}
+\end{center}
+
+Die Reihenfolge folgt dem Bedarf im Regelunterricht: zuerst Zahlen, Brüche
+und Terme als Grundlage der Algebra, dann Gleichungen, zuletzt Proportionalität
+und Funktionen.
+
+% ===========================================================================
+\kapitel{7 \quad Website und Zusammenarbeit}
+
+Die Kurswebsite wird automatisch aus einem Repository auf GitHub erzeugt.
+\begin{itemize}
+  \item Die \textbf{Schülerseite} ist offen. Sie enthält alle Module,
+        Übungsblätter und gemischten Übungen als PDF mit Kurzlösungen. Damit
+        können auch Schülerinnen und Schüler ausserhalb des Kurses selbständig
+        an ihren Lücken arbeiten.
+  \item Der \textbf{Bereich für Lehrpersonen} ist mit einem Passwort geschützt.
+        Er enthält zusätzlich die Lehrpersonenversionen, die .tex-Dateien, die
+        Standortbestimmungen und dieses Konzept. Den Zugang erhält man über
+        ein Formular auf der Website.
+  \item Lehrpersonen können Korrekturen und neue Aufgaben direkt im
+        Repository vorschlagen. Die Seite «Mitwirken» erklärt, wie.
+\end{itemize}
+
+% ===========================================================================
+\kapitel{8 \quad Offene Punkte}
+
+\begin{itemize}
+  \item \textbf{Auswahl der Teilnehmenden:} ob dafür der Check S3 oder eine
+        eigene Standortbestimmung verwendet wird. Die Standortbestimmung 1
+        wird in jedem Fall in der ersten Kurslektion geschrieben.
+  \item \textbf{Zeitbedarf} der Standortbestimmung: im ersten Durchlauf zu
+        überprüfen.
+  \item \textbf{Rückmeldungen der Schülerinnen und Schüler} zum Kurs, z.\,B.\
+        über ein Formular der Schule.
+  \item \textbf{Englische Version} des Kurses: Entscheid nach dem ersten
+        Durchlauf.
+  \item \textbf{Schulweite Standortbestimmung im zweiten Jahr} und
+        Empfehlungen zum Selbststudium für alle, die sie nicht bestehen:
+        eigenes Teilprojekt.
+\end{itemize}
+
+\end{document}
