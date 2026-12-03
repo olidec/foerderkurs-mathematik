@@ -24,8 +24,8 @@ impressum:
   verantwortlich: "Oliver De Capitani" # Name der verantwortlichen Person(en)
   institution: "Gymnasium Muttenz" # z. B. Schule
   adresse: "Gründenstrasse 30 | 4132 Muttenz" # Strasse, PLZ Ort; Zeilen mit | trennen
-  email: "" # Kontaktadresse
-  lizenz: "" # z. B. CC BY-SA 4.0; leer = alle Rechte vorbehalten
+  email: "info@foerderkurs.anonaddy.me" # Kontaktadresse
+  lizenz: "CC BY-SA 4.0" # z. B. CC BY-SA 4.0; leer = alle Rechte vorbehalten
 
 # Gemischte Übungen
 mischserien:
