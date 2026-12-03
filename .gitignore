@@ -19,3 +19,4 @@ __pycache__/
 
 # Hinweistext für die Passwortseite (erzeugt)
 _passwort_hinweis.txt
+.DS_Store
