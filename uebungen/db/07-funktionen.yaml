@@ -1,0 +1,509 @@
+# ===========================================================================
+# Strang 7: Funktionen und Graphen
+# ---------------------------------------------------------------------------
+# Felder:  7A Koordinaten, Werte ablesen   7B Graphen deuten
+#          7C lineare Zusammenhänge: Tabelle, Graph, Gleichung
+# Aufbau einer Aufgabe: siehe Seite «Mitwirken» oder SPEC.md, Abschnitt 6
+# ===========================================================================
+strang: 7
+titel: Funktionen und Graphen
+aufgaben:
+
+# ---------------------------------------------------------------- 7A ------
+- id: 7A-01
+  stufe: 1
+  typ: Routine
+  modul: "7.1"
+  raum: 1.5
+  aufgabe: |
+    Geben Sie die Koordinaten der Punkte an.
+    \begin{center}
+    \begin{tikzpicture}[scale=0.42]
+      \draw[gray!35] (-5,-5) grid (5,5);
+      \draw[->, thick] (-5.4,0) -- (5.6,0) node[right] {$x$};
+      \draw[->, thick] (0,-5.4) -- (0,5.6) node[above] {$y$};
+      \foreach \t in {-4,-2,2,4} {
+        \node[below, font=\scriptsize] at (\t,0) {$\t$};
+        \node[left, font=\scriptsize] at (0,\t) {$\t$};
+      }
+      \foreach \x/\y/\n in {4/1/A, -2/4/B, -3/-3/C, 0/-4/D, 5/0/E}
+        \fill (\x,\y) circle (5pt) node[above right, font=\small] {$\n$};
+    \end{tikzpicture}
+    \end{center}
+  loesung: |
+    $A\pkt{4}{1}$, \ $B\pkt{-2}{4}$, \ $C\pkt{-3}{-3}$, \ $D\pkt{0}{-4}$, \ $E\pkt{5}{0}$
+  fehler:
+    - antwort: '$B\pkt{4}{-2}$'
+      hinweis: 'Zuerst $x$ (links oder rechts), dann $y$ (oben oder unten). Modul 7.1.'
+
+- id: 7A-02
+  stufe: 1
+  typ: Routine
+  modul: "7.1"
+  raum: 5
+  aufgabe: |
+    Zeichnen Sie ein Koordinatensystem ($x$ und $y$ von $-5$ bis $5$) und
+    tragen Sie die Punkte ein:
+    \quad $P\pkt{1}{3}$, \ $Q\pkt{-4}{-2}$, \ $R\pkt{3}{-5}$, \ $S\pkt{-2}{0}$
+  loesung: |
+    Kontrolle: $Q$ liegt links unten, $R$ rechts unten, $S$ auf der $x$-Achse.
+
+- id: 7A-03
+  stufe: 2
+  typ: Verständnis
+  modul: "7.1"
+  raum: 1.5
+  aufgabe: |
+    Wo liegt der Punkt: im ersten, zweiten, dritten oder vierten Quadranten oder
+    auf einer Achse?
+    \begin{teile}(4)
+      \part $\pkt{-7}{2}$
+      \part $\pkt{5}{-1}$
+      \part $\pkt{-0.5}{-3}$
+      \part $\pkt{0}{6}$
+    \end{teile}
+  loesung: |
+    a) II \quad b) IV \quad c) III \quad d) auf der $y$-Achse
+
+- id: 7A-04
+  stufe: 2
+  typ: Verständnis
+  modul: "7.1"
+  raum: 2
+  aufgabe: |
+    Nennen Sie drei Punkte, deren $x$-Koordinate $-3$ ist. Wo liegen alle
+    solchen Punkte?
+  loesung: |
+    z.\,B.\ $\pkt{-3}{0}$, $\pkt{-3}{2}$, $\pkt{-3}{-5}$. Sie liegen auf einer
+    senkrechten Geraden durch $\pkt{-3}{0}$.
+
+- id: 7A-05
+  stufe: 2
+  typ: Routine
+  modul: "7.1"
+  raum: 2
+  aufgabe: |
+    Der Graph zeigt die Höhe eines Heissluftballons.
+    \begin{center}
+    \begin{tikzpicture}[x=0.2cm, y=0.008cm]
+      \draw[gray!30, xstep=5, ystep=100] (0,0) grid (50,500);
+      \draw[->, thick] (0,0) -- (52,0) node[right, font=\small] {Zeit (min)};
+      \draw[->, thick] (0,0) -- (0,560) node[above, font=\small] {Höhe (m)};
+      \foreach \t in {0,10,...,50} \node[below, font=\scriptsize] at (\t,0) {$\t$};
+      \foreach \h in {100,200,...,500} \node[left, font=\scriptsize] at (0,\h) {$\h$};
+      \draw[very thick, fkblau] (0,0) -- (10,300) -- (25,400) -- (35,400) -- (50,0);
+    \end{tikzpicture}
+    \end{center}
+    \begin{parts}
+      \part Wie hoch ist der Ballon nach $10$ Minuten?
+      \part Wie hoch fliegt er höchstens, und wie lange bleibt er dort?
+      \part Wann ist er auf $200$\,m Höhe? (Es gibt zwei Antworten.)
+    \end{parts}
+  loesung: |
+    a) $300$\,m \quad b) $400$\,m, $10$ Minuten lang (Minute $25$ bis $35$) \quad
+    c) nach etwa $6.7$ Minuten und nach etwa $42.5$ Minuten
+
+- id: 7A-06
+  stufe: 2
+  typ: Fehlersuche
+  modul: "7.1"
+  raum: 1.5
+  aufgabe: |
+    Mia soll den Punkt $\pkt{2}{-4}$ eintragen. Sie setzt ihn $4$ Einheiten nach
+    links und $2$ nach oben. Was hat sie falsch gemacht? Wo liegt der Punkt
+    richtig?
+  loesung: |
+    Sie hat die Koordinaten vertauscht und die Vorzeichen falsch gedeutet.
+    Richtig: $2$ nach rechts, $4$ nach unten.
+
+- id: 7A-07
+  stufe: 3
+  typ: Verständnis
+  modul: "7.1"
+  raum: 3
+  aufgabe: |
+    Ein Rechteck hat die Ecken $A\pkt{-2}{-1}$, $B\pkt{4}{-1}$ und
+    $C\pkt{4}{3}$. Geben Sie die vierte Ecke $D$ an und berechnen Sie die
+    Fläche (eine Einheit $= 1$\,cm).
+  loesung: |
+    $D\pkt{-2}{3}$; Seiten $6$\,cm und $4$\,cm, Fläche $24$\,cm$^2$
+
+- id: 7A-08
+  stufe: 2
+  typ: Routine
+  modul: "7.1"
+  raum: 1.5
+  aufgabe: |
+    Wie weit sind die Punkte voneinander entfernt?
+    \begin{teile}(2)
+      \part $\pkt{-3}{2}$ und $\pkt{5}{2}$
+      \part $\pkt{1}{-4}$ und $\pkt{1}{3}$
+    \end{teile}
+  loesung: |
+    a) $8$ Einheiten \quad b) $7$ Einheiten
+
+- id: 7A-09
+  stufe: 3
+  typ: Verständnis
+  modul: "7.1"
+  raum: 1.5
+  aufgabe: |
+    Der Punkt $P\pkt{4}{-3}$ wird an der $x$-Achse gespiegelt, der Bildpunkt
+    heisst $P'$. Dann wird $P$ an der $y$-Achse gespiegelt, der Bildpunkt heisst
+    $P''$. Geben Sie $P'$ und $P''$ an.
+  loesung: |
+    $P'\pkt{4}{3}$, \ $P''\pkt{-4}{-3}$
+
+- id: 7A-10
+  stufe: 1
+  typ: Check
+  modul: "7.1"
+  raum: 1
+  aufgabe: |
+    In welchem Quadranten liegt $\pkt{-2}{-5}$? Auf welcher Achse liegt
+    $\pkt{0}{-1}$?
+  loesung: |
+    im dritten Quadranten; auf der $y$-Achse
+
+# ---------------------------------------------------------------- 7B ------
+- id: 7B-01
+  stufe: 1
+  typ: Verständnis
+  modul: "7.1"
+  raum: 2.5
+  aufgabe: |
+    Der Graph zeigt Noras Schulweg: zuerst zu Fuss, dann mit dem Bus.
+    \begin{center}
+    \begin{tikzpicture}[x=0.45cm, y=0.6cm]
+      \draw[gray!30, xstep=2, ystep=1] (0,0) grid (20,5);
+      \draw[->, thick] (0,0) -- (21,0) node[right, font=\small] {Zeit (min)};
+      \draw[->, thick] (0,0) -- (0,5.6) node[above, font=\small] {Entfernung (km)};
+      \foreach \t in {0,4,...,20} \node[below, font=\scriptsize] at (\t,0) {$\t$};
+      \foreach \s in {1,...,5} \node[left, font=\scriptsize] at (0,\s) {$\s$};
+      \draw[very thick, fkblau] (0,0) -- (8,0.6) -- (12,0.6) -- (20,4.6);
+    \end{tikzpicture}
+    \end{center}
+    \begin{parts}
+      \part Was geschieht zwischen Minute $8$ und $12$?
+      \part In welchem Abschnitt ist Nora am schnellsten? Woran sehen Sie das?
+      \part Wie weit ist ihr Schulweg?
+    \end{parts}
+  loesung: |
+    a) Sie wartet auf den Bus. \quad b) im Bus (Minute $12$ bis $20$), dort
+    ist der Graph am steilsten \quad c) $4.6$\,km
+
+- id: 7B-02
+  stufe: 2
+  typ: Verständnis
+  modul: "7.1"
+  raum: 1.5
+  aufgabe: |
+    Welcher Geschwindigkeit-Zeit-Graph passt zu welcher Situation?
+    \begin{parts}
+      \part Ein Auto fährt mit gleichbleibender Geschwindigkeit.
+      \part Ein Auto bremst bis zum Stillstand.
+      \part Ein Auto fährt an einem Rotlicht los und wird immer schneller.
+    \end{parts}
+    \begin{center}
+    \begin{tikzpicture}[x=0.5cm, y=0.5cm]
+      \draw[->, thick] (0,0) -- (5,0) node[below left, font=\scriptsize] {Zeit};
+      \draw[->, thick] (0,0) -- (0,4) node[above right, font=\scriptsize] {Geschw.};
+      \draw[very thick, fkblau] (0,3.2) -- (4.5,0);
+      \node[font=\small] at (2.5,-1.4) {Graph I};
+    \end{tikzpicture}
+    \qquad
+    \begin{tikzpicture}[x=0.5cm, y=0.5cm]
+      \draw[->, thick] (0,0) -- (5,0) node[below left, font=\scriptsize] {Zeit};
+      \draw[->, thick] (0,0) -- (0,4) node[above right, font=\scriptsize] {Geschw.};
+      \draw[very thick, fkblau] (0,0) -- (4.5,3.3);
+      \node[font=\small] at (2.5,-1.4) {Graph II};
+    \end{tikzpicture}
+    \qquad
+    \begin{tikzpicture}[x=0.5cm, y=0.5cm]
+      \draw[->, thick] (0,0) -- (5,0) node[below left, font=\scriptsize] {Zeit};
+      \draw[->, thick] (0,0) -- (0,4) node[above right, font=\scriptsize] {Geschw.};
+      \draw[very thick, fkblau] (0,2.2) -- (4.5,2.2);
+      \node[font=\small] at (2.5,-1.4) {Graph III};
+    \end{tikzpicture}
+    \end{center}
+  loesung: |
+    a) III \quad b) I \quad c) II
+
+- id: 7B-03
+  stufe: 2
+  typ: Routine
+  modul: "7.1"
+  raum: 5
+  aufgabe: |
+    Zeichnen Sie den Graphen zur Tabelle. Beschriften Sie die Achsen mit Grösse
+    und Einheit.
+    \begin{center}
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabular}{l|ccccccc}
+      Uhrzeit          & 6 & 8 & 10 & 12 & 14 & 16 & 18 \\ \hline
+      Temperatur ($^\circ$C) & $-2$ & $1$ & $6$ & $10$ & $12$ & $9$ & $5$
+    \end{tabular}
+    \end{center}
+  loesung: |
+    Punkte verbinden; die Temperatur steigt bis $14$ Uhr und sinkt danach.
+    Die Achsen: Uhrzeit (h) und Temperatur ($^\circ$C), mit negativen Werten.
+
+- id: 7B-04
+  stufe: 2
+  typ: Fehlersuche
+  modul: "7.1"
+  raum: 1.5
+  aufgabe: |
+    Lea sagt zu einem Weg-Zeit-Graphen: «Wo der Graph am höchsten ist, bin ich
+    am schnellsten.» Stimmt das? Erklären Sie.
+  loesung: |
+    Nein. Die Höhe zeigt, wie weit sie gekommen ist. Wie schnell sie ist, zeigt
+    die Steilheit des Graphen.
+
+- id: 7B-05
+  stufe: 3
+  typ: Text
+  modul: "7.1"
+  raum: 3.5
+  aufgabe: |
+    Eine Vase ist unten breit und oben schmal. Sie wird gleichmässig mit Wasser
+    gefüllt. Skizzieren Sie, wie die Wasserhöhe mit der Zeit zunimmt.
+  loesung: |
+    Der Graph steigt zuerst langsam (unten ist die Vase breit) und dann immer
+    steiler (oben ist sie schmal).
+
+- id: 7B-06
+  stufe: 2
+  typ: Verständnis
+  modul: "7.1"
+  raum: 2.5
+  aufgabe: |
+    Zwei Autos fahren auf derselben Strecke.
+    \begin{center}
+    \begin{tikzpicture}[x=0.11cm, y=0.035cm]
+      \draw[gray!30, xstep=10, ystep=10] (0,0) grid (60,90);
+      \draw[->, thick] (0,0) -- (63,0) node[right, font=\small] {Zeit (min)};
+      \draw[->, thick] (0,0) -- (0,98) node[above, font=\small] {Strecke (km)};
+      \foreach \t in {0,20,40,60} \node[below, font=\scriptsize] at (\t,0) {$\t$};
+      \foreach \s in {30,60,90} \node[left, font=\scriptsize] at (0,\s) {$\s$};
+      \draw[very thick, fkblau] (0,0) -- (60,90) node[right, font=\small] {A};
+      \draw[very thick, fkgruen] (0,30) -- (60,75) node[right, font=\small] {B};
+    \end{tikzpicture}
+    \end{center}
+    \begin{parts}
+      \part Welches Auto fährt schneller?
+      \part Wann und wo holt das eine Auto das andere ein?
+    \end{parts}
+  loesung: |
+    a) A (steiler) \quad b) nach $40$ Minuten bei Kilometer $60$ (Schnittpunkt)
+
+- id: 7B-07
+  stufe: 1
+  typ: Check
+  modul: "7.1"
+  raum: 1.5
+  aufgabe: |
+    Was bedeutet bei einem Weg-Zeit-Graphen ein waagrechter Abschnitt? Was
+    bedeutet ein steiler Abschnitt?
+  loesung: |
+    waagrecht: stehen bleiben; steil: schnell
+
+- id: 7B-08
+  stufe: 2
+  typ: Verständnis
+  modul: "7.1"
+  raum: 2
+  aufgabe: |
+    Ein Graph zeigt Mias Kontostand während eines Jahres. Was bedeutet
+    \begin{parts}
+      \part ein senkrechter Sprung nach oben?
+      \part ein gleichmässig fallender Abschnitt?
+      \part ein Abschnitt unterhalb der Zeitachse?
+    \end{parts}
+  loesung: |
+    a) eine Einzahlung (z.\,B.\ Lohn) \quad b) regelmässige Ausgaben \quad
+    c) das Konto ist überzogen (negativer Kontostand)
+
+- id: 7B-09
+  stufe: 3
+  typ: Text
+  modul: "7.1"
+  raum: 3.5
+  aufgabe: |
+    Skizzieren Sie einen Graphen für die Entfernung von zu Hause: Tim fährt mit
+    dem Velo gleichmässig zum See, macht dort eine lange Pause und fährt dann
+    schneller als auf dem Hinweg nach Hause.
+  loesung: |
+    steigende Gerade, waagrechter Abschnitt, fallende Gerade, die steiler ist
+    als die steigende und auf der Zeitachse endet
+
+- id: 7B-10
+  stufe: 2
+  typ: Routine
+  modul: "7.1"
+  raum: 2
+  aufgabe: |
+    Der Graph zeigt die Höhe einer brennenden Kerze.
+    \begin{center}
+    \begin{tikzpicture}[x=0.8cm, y=0.15cm]
+      \draw[gray!30, xstep=1, ystep=4] (0,0) grid (8,24);
+      \draw[->, thick] (0,0) -- (8.6,0) node[right, font=\small] {Zeit (h)};
+      \draw[->, thick] (0,0) -- (0,26.5) node[above, font=\small] {Höhe (cm)};
+      \foreach \t in {0,...,8} \node[below, font=\scriptsize] at (\t,0) {$\t$};
+      \foreach \h in {4,8,...,24} \node[left, font=\scriptsize] at (0,\h) {$\h$};
+      \draw[very thick, fkrot] (0,24) -- (8,0);
+    \end{tikzpicture}
+    \end{center}
+    \begin{parts}
+      \part Wie hoch ist die Kerze nach $3$ Stunden?
+      \part Wann ist sie noch $12$\,cm hoch?
+      \part Um wie viele Zentimeter brennt sie pro Stunde ab?
+    \end{parts}
+  loesung: |
+    a) $15$\,cm \quad b) nach $4$ Stunden \quad c) $3$\,cm pro Stunde
+
+# ---------------------------------------------------------------- 7C ------
+- id: 7C-01
+  stufe: 1
+  typ: Routine
+  modul: "7.2"
+  raum: 1.5
+  aufgabe: |
+    Geben Sie eine Gleichung an.
+    \begin{center}
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabular}{c|cccc}
+      $x$ & $0$ & $1$ & $2$  & $3$ \\ \hline
+      $y$ & $4$ & $7$ & $10$ & $13$
+    \end{tabular}
+    \end{center}
+  loesung: |
+    $y = 3x + 4$
+
+- id: 7C-02
+  stufe: 1
+  typ: Routine
+  modul: "7.2"
+  raum: 1.5
+  aufgabe: |
+    Geben Sie Steigung $m$ und Startwert $q$ an.
+    \begin{teile}(4)
+      \part $y = 2x - 5$
+      \part $y = -x + 3$
+      \part $y = 0.5x$
+      \part $y = 7$
+    \end{teile}
+  loesung: |
+    a) $m = 2$, $q = -5$ \quad b) $m = -1$, $q = 3$ \quad c) $m = 0.5$, $q = 0$
+    \quad d) $m = 0$, $q = 7$
+
+- id: 7C-03
+  stufe: 2
+  typ: Routine
+  modul: "7.2"
+  raum: 6
+  aufgabe: |
+    Zeichnen Sie die beiden Geraden in dasselbe Koordinatensystem ($x$ von $-2$
+    bis $6$).
+    \quad $g\colon y = 2x - 1$ \qquad $h\colon y = -0.5x + 3$
+  loesung: |
+    $g$ geht durch $\pkt{0}{-1}$ und $\pkt{2}{3}$; $h$ durch $\pkt{0}{3}$ und
+    $\pkt{4}{1}$. Schnittpunkt bei $\pkt{1.6}{2.2}$.
+
+- id: 7C-04
+  stufe: 2
+  typ: Routine
+  modul: "7.2"
+  raum: 2
+  aufgabe: |
+    Eine Gerade geht durch die beiden Punkte. Geben Sie die Gleichung an.
+    \begin{teile}(2)
+      \part $\pkt{0}{1}$ und $\pkt{3}{7}$
+      \part $\pkt{0}{4}$ und $\pkt{2}{0}$
+    \end{teile}
+  loesung: |
+    a) $y = 2x + 1$ \quad b) $y = -2x + 4$
+  fehler:
+    - antwort: '$m = \frac{7}{3}$ bei a)'
+      hinweis: 'Die Steigung ist die \emph{Änderung} von $y$ pro Schritt: $(7 - 1) \geteilt 3 = 2$. Modul 7.2, Beispiel 2.'
+
+- id: 7C-05
+  stufe: 2
+  typ: Text
+  modul: "7.2"
+  raum: 2.5
+  aufgabe: |
+    Ein Handyabo kostet CHF $15$ pro Monat und CHF $0.20$ pro Minute.
+    \begin{parts}
+      \part Geben Sie eine Gleichung an ($x$: Minuten, $y$: Kosten in CHF).
+      \part Was kosten $100$ Minuten?
+      \part Wie viele Minuten kann man für CHF $45$ telefonieren?
+    \end{parts}
+  loesung: |
+    a) $y = 0.2x + 15$ \quad b) CHF $35$ \quad c) $0.2x + 15 = 45$, \ $150$ Minuten
+
+- id: 7C-06
+  stufe: 2
+  typ: Verständnis
+  modul: "7.2"
+  raum: 1.5
+  aufgabe: |
+    Liegt der Punkt auf der Geraden $y = 3x - 2$? Prüfen Sie durch Einsetzen.
+    \begin{teile}(3)
+      \part $\pkt{2}{4}$
+      \part $\pkt{-1}{-5}$
+      \part $\pkt{0}{2}$
+    \end{teile}
+  loesung: |
+    a) ja \quad b) ja \quad c) nein ($3 \cdot 0 - 2 = -2$)
+
+- id: 7C-07
+  stufe: 3
+  typ: Text
+  modul: "7.2"
+  raum: 3
+  aufgabe: |
+    Velo-Verleih A kostet CHF $10$ Grundgebühr und CHF $5$ pro Stunde,
+    Verleih B CHF $8$ pro Stunde ohne Grundgebühr.
+    \begin{parts}
+      \part Welcher Verleih ist für $2$ Stunden günstiger? Für $5$ Stunden?
+      \part Bei wie vielen Stunden kosten beide gleich viel?
+    \end{parts}
+  loesung: |
+    a) $2$\,h: A CHF $20$, B CHF $16$, also B; \ $5$\,h: A CHF $35$, B CHF $40$,
+    also A \quad b) $10 + 5x = 8x$, \ $x = 3\frac{1}{3}$\,h ($3$\,h $20$\,min)
+
+- id: 7C-08
+  stufe: 3
+  typ: Verständnis
+  modul: "7.2"
+  raum: 2
+  aufgabe: |
+    Für das Wasser in einem Tank gilt $V = 500 - 20t$ ($V$ in Litern, $t$ in
+    Minuten). Was bedeuten $500$ und $-20$? Wann ist der Tank leer?
+  loesung: |
+    $500$: am Anfang sind $500$ Liter im Tank; $-20$: pro Minute fliessen $20$
+    Liter ab. Leer nach $25$ Minuten.
+
+- id: 7C-09
+  stufe: 2
+  typ: Fehlersuche
+  modul: "7.2"
+  raum: 1.5
+  aufgabe: |
+    Eine Gerade geht durch $\pkt{0}{3}$ und $\pkt{2}{7}$. Ben sagt: «Die
+    Steigung ist $\frac{7}{2} = 3.5$.» Was ist falsch?
+  loesung: |
+    Ben hat den $y$-Wert genommen, nicht die Änderung. $y$ steigt von $3$ auf
+    $7$, also um $4$ auf $2$ Schritte: $m = 2$.
+
+- id: 7C-10
+  stufe: 1
+  typ: Check
+  modul: "7.2"
+  raum: 1.5
+  aufgabe: |
+    Für $y = -2x + 6$: Wie gross sind Startwert und Steigung? Welchen Wert hat
+    $y$ bei $x = 4$?
+  loesung: |
+    Startwert $6$, Steigung $-2$; \ $y = -2$

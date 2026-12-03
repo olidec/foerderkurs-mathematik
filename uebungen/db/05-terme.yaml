@@ -1,0 +1,479 @@
+# ===========================================================================
+# Strang 5: Terme
+# ---------------------------------------------------------------------------
+# Felder:  5A Variable, Einsetzen, Muster   5B Terme umformen
+#          5C binomische Formeln, Ausklammern, Produkte von Summen
+# Aufbau einer Aufgabe: siehe Seite «Mitwirken» oder SPEC.md, Abschnitt 6
+# ===========================================================================
+strang: 5
+titel: Terme
+aufgaben:
+
+# ---------------------------------------------------------------- 5A ------
+- id: 5A-01
+  stufe: 1
+  typ: Routine
+  modul: "5.1"
+  raum: 1.5
+  aufgabe: |
+    Berechnen Sie den Wert für $x = 5$.
+    \begin{teile}(4)
+      \part $3x + 2$
+      \part $x^2 - x$
+      \part $2 \cdot (x - 1)$
+      \part $\dfrac{x}{5} + 1$
+    \end{teile}
+  loesung: |
+    a) $17$ \quad b) $20$ \quad c) $8$ \quad d) $2$
+
+- id: 5A-02
+  stufe: 2
+  typ: Routine
+  modul: "5.1"
+  raum: 2
+  aufgabe: |
+    Berechnen Sie den Wert für $a = -2$. Setzen Sie mit Klammern ein.
+    \begin{teile}(4)
+      \part $4a + 3$
+      \part $a^2 + a$
+      \part $1 - 3a$
+      \part $-a^2$
+    \end{teile}
+  loesung: |
+    a) $-5$ \quad b) $2$ \quad c) $7$ \quad d) $-4$
+  fehler:
+    - antwort: '$-6$ bei b)'
+      hinweis: 'Ohne Klammer eingesetzt: $-2^2 = -4$. Richtig ist $(-2)^2 = 4$. Modul 5.1, Beispiel 1.'
+
+- id: 5A-03
+  stufe: 2
+  typ: Verständnis
+  modul: "5.1"
+  raum: 2.5
+  aufgabe: |
+    Ein Muster wächst so:
+    \begin{center}
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabular}{l|cccc}
+      Figur $n$        & $1$ & $2$ & $3$  & $4$ \\ \hline
+      Anzahl Perlen    & $5$ & $8$ & $11$ & $14$
+    \end{tabular}
+    \end{center}
+    \begin{parts}
+      \part Wie viele Perlen hat Figur $20$?
+      \part Geben Sie einen Term für Figur $n$ an.
+    \end{parts}
+  loesung: |
+    a) $62$ \quad b) $3n + 2$
+
+- id: 5A-04
+  stufe: 2
+  typ: Text
+  modul: "5.1"
+  raum: 2
+  aufgabe: |
+    Geben Sie einen Term an.
+    \begin{parts}
+      \part Ein Kino-Abo kostet CHF $30$ und zusätzlich CHF $8$ pro Film. Kosten
+            für $n$ Filme?
+      \part Eine Kerze ist $25$\,cm hoch und brennt pro Stunde $2$\,cm ab.
+            Höhe nach $t$ Stunden?
+    \end{parts}
+  loesung: |
+    a) $30 + 8n$ \quad b) $25 - 2t$
+
+- id: 5A-05
+  stufe: 2
+  typ: Verständnis
+  modul: "5.1"
+  raum: 2.5
+  aufgabe: |
+    Gilt die Aussage immer, manchmal oder nie? Geben Sie bei «manchmal» ein
+    Beispiel und ein Gegenbeispiel.
+    \begin{teile}(2)
+      \part $a - 3 < a$
+      \part $3a > a + 3$
+      \part $a \cdot 0 = 0$
+      \part $a + 1 = a$
+    \end{teile}
+  loesung: |
+    a) immer \quad b) manchmal (ja für $a = 2$, nein für $a = 1$) \quad
+    c) immer \quad d) nie
+
+- id: 5A-06
+  stufe: 2
+  typ: Text
+  modul: "5.1"
+  raum: 2
+  aufgabe: |
+    Schreiben Sie als Gleichung mit $p$ (Anzahl Pinguine) und $r$ (Anzahl
+    Robben). Prüfen Sie mit Zahlen.
+    \begin{parts}
+      \part Im Zoo gibt es fünfmal so viele Pinguine wie Robben.
+      \part Es gibt $12$ Robben weniger als Pinguine.
+    \end{parts}
+  loesung: |
+    a) $p = 5r$ \quad b) $r = p - 12$
+  fehler:
+    - antwort: '$5p = r$ bei a)'
+      hinweis: 'Zahlenprobe: Bei $4$ Robben gibt es $20$ Pinguine. $5 \cdot 20 \neq 4$. Werkzeugkasten S2.'
+
+- id: 5A-07
+  stufe: 1
+  typ: Routine
+  modul: "5.1"
+  raum: 1
+  aufgabe: |
+    Ergänzen Sie die Wertetabelle für den Term $2x - 3$.
+    \begin{center}
+    \renewcommand{\arraystretch}{1.5}
+    \begin{tabular}{|c|c|c|c|c|c|}
+      \hline
+      $x$      & $-1$ & $0$ & $1$ & $2$ & $3$ \\ \hline
+      $2x - 3$ & \hspace{0.8cm} & \hspace{0.8cm} & \hspace{0.8cm} & \hspace{0.8cm} & \hspace{0.8cm} \\ \hline
+    \end{tabular}
+    \end{center}
+  loesung: |
+    $-5$, \ $-3$, \ $-1$, \ $1$, \ $3$
+
+- id: 5A-08
+  stufe: 3
+  typ: Verständnis
+  modul: "5.1"
+  raum: 1.5
+  aufgabe: |
+    Welcher Term passt zur Tabelle? Begründen Sie.
+    \begin{center}
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabular}{c|cccc}
+      $x$ & $1$ & $2$ & $3$  & $4$ \\ \hline
+      $y$ & $4$ & $7$ & $10$ & $13$
+    \end{tabular}
+    \qquad
+    \wahl{$x + 3$}\quad \wahl{$4x$}\quad \wahlr{$3x + 1$}\quad \wahl{$3x + 4$}
+    \end{center}
+  loesung: |
+    $3x + 1$: Pro Schritt kommen $3$ dazu, und bei $x = 1$ ist der Wert $4$.
+    ($x + 3$ passt nur für $x = 1$.)
+
+- id: 5A-09
+  stufe: 2
+  typ: Fehlersuche
+  modul: "5.1"
+  raum: 1.5
+  aufgabe: |
+    Ben berechnet $2x^2$ für $x = 3$ und erhält $36$. Was hat er falsch gemacht?
+  loesung: |
+    Er hat $(2 \cdot 3)^2$ gerechnet. Nur $x$ wird quadriert: $2 \cdot 3^2 = 18$.
+
+- id: 5A-10
+  stufe: 1
+  typ: Check
+  modul: "5.1"
+  raum: 1.5
+  aufgabe: |
+    Berechnen Sie für $x = 4$: \quad a) $5x - 7$ \quad b) $x^2 + 2x$
+  loesung: |
+    a) $13$ \quad b) $24$
+
+# ---------------------------------------------------------------- 5B ------
+- id: 5B-01
+  stufe: 1
+  typ: Routine
+  modul: "5.2"
+  raum: 2
+  aufgabe: |
+    Vereinfachen Sie.
+    \begin{teile}(2)
+      \part $4x + 2x + 3$
+      \part $7a - 2 - 3a + 5$
+      \part $5y + 2 - y - 9$
+      \part $2m + 3n + m - n$
+    \end{teile}
+  loesung: |
+    a) $6x + 3$ \quad b) $4a + 3$ \quad c) $4y - 7$ \quad d) $3m + 2n$
+  fehler:
+    - antwort: '$9x$ bei a)'
+      hinweis: 'Nur gleichartige Terme zusammenfassen: $3$ hat kein $x$. Modul 5.2.'
+
+- id: 5B-02
+  stufe: 1
+  typ: Routine
+  modul: "5.2"
+  raum: 2
+  aufgabe: |
+    Vereinfachen Sie.
+    \begin{teile}(3)
+      \part $2 \cdot 3a$
+      \part $4x \cdot 5$
+      \part $3a \cdot 2b$
+      \part $2x \cdot 3x$
+      \part $(-2a) \cdot 4a$
+      \part $a \cdot a \cdot a$
+    \end{teile}
+  loesung: |
+    a) $6a$ \quad b) $20x$ \quad c) $6ab$ \quad d) $6x^2$ \quad e) $-8a^2$ \quad f) $a^3$
+
+- id: 5B-03
+  stufe: 2
+  typ: Routine
+  modul: "5.2"
+  raum: 2.5
+  aufgabe: |
+    Multiplizieren Sie aus.
+    \begin{teile}(3)
+      \part $5 \cdot (x + 2)$
+      \part $3 \cdot (2a - 4)$
+      \part $(-2) \cdot (x + 5)$
+      \part $x \cdot (x - 3)$
+      \part $a \cdot (2a + b)$
+      \part $(y - 6) \cdot 4$
+    \end{teile}
+  loesung: |
+    a) $5x + 10$ \quad b) $6a - 12$ \quad c) $-2x - 10$ \quad d) $x^2 - 3x$
+    \quad e) $2a^2 + ab$ \quad f) $4y - 24$
+  fehler:
+    - antwort: '$5x + 2$ bei a)'
+      hinweis: 'Jeder Summand in der Klammer wird multipliziert. Modul 5.2, Beispiel 2.'
+
+- id: 5B-04
+  stufe: 2
+  typ: Routine
+  modul: "5.2"
+  raum: 2
+  aufgabe: |
+    Lösen Sie die Klammer auf und vereinfachen Sie.
+    \begin{teile}(3)
+      \part $9 - (x + 4)$
+      \part $3a - (2a - 5)$
+      \part $-(x - 1) + 2x$
+    \end{teile}
+  loesung: |
+    a) $5 - x$ \quad b) $a + 5$ \quad c) $x + 1$
+  fehler:
+    - antwort: '$a - 5$ bei b)'
+      hinweis: 'Minus vor der Klammer kehrt \emph{alle} Vorzeichen um: $-(2a - 5) = -2a + 5$. Modul 5.2, Beispiel 3.'
+
+- id: 5B-05
+  stufe: 2
+  typ: Verständnis
+  modul: "5.2"
+  raum: 2
+  aufgabe: |
+    Richtig oder falsch? Prüfen Sie mit Zahlen und korrigieren Sie.
+    \begin{teile}(2)
+      \part $2a + 2a = 4a$
+      \part $2a \cdot 2a = 4a$
+      \part $3 + 3x = 6x$
+      \part $x + x = x^2$
+    \end{teile}
+  loesung: |
+    a) richtig \quad b) falsch: $4a^2$ \quad c) falsch: bleibt $3 + 3x$ \quad
+    d) falsch: $2x$
+
+- id: 5B-06
+  stufe: 2
+  typ: Fehlersuche
+  modul: "5.2"
+  raum: 2
+  aufgabe: |
+    Sara hat umgeformt. Finden Sie die Fehler.
+    \[ \text{a)}\ \ 4 \cdot (x - 3) = 4x - 3 \qquad\quad
+       \text{b)}\ \ 12 - (2x + 3) = 12 - 2x + 3 \]
+  loesung: |
+    a) $4x - 12$ (auch die $3$ multiplizieren) \quad b) $9 - 2x$ (auch die $3$
+    wird abgezogen)
+
+- id: 5B-07
+  stufe: 3
+  typ: Routine
+  modul: "5.2"
+  raum: 3
+  aufgabe: |
+    Multiplizieren Sie aus und vereinfachen Sie.
+    \begin{parts}
+      \part $3 \cdot (x + 2) + 2 \cdot (x - 4)$
+      \part $4 \cdot (a - 1) - 2 \cdot (a + 3)$
+      \part $x \cdot (x + 2) - x^2$
+    \end{parts}
+  loesung: |
+    a) $5x - 2$ \quad b) $2a - 10$ \quad c) $2x$
+
+- id: 5B-08
+  stufe: 2
+  typ: Umkehrung
+  modul: "5.2"
+  raum: 1.5
+  aufgabe: |
+    Ergänzen Sie.
+    \begin{teile}(3)
+      \part $3 \cdot (\kaestchen + 2) = 3x + 6$
+      \part $\kaestchen \cdot (a - 4) = 5a - 20$
+      \part $2 \cdot (x + \kaestchen) = 2x + 14$
+    \end{teile}
+  loesung: |
+    a) $x$ \quad b) $5$ \quad c) $7$
+
+- id: 5B-09
+  stufe: 3
+  typ: Text
+  modul: "5.2"
+  raum: 2.5
+  aufgabe: |
+    Ein Rechteck ist $x$\,cm breit und $3$\,cm länger als breit. Geben Sie
+    einen möglichst einfachen Term für den Umfang und für die Fläche an.
+  loesung: |
+    Umfang $2x + 2 \cdot (x + 3) = 4x + 6$; \ Fläche $x \cdot (x + 3) = x^2 + 3x$
+
+- id: 5B-10
+  stufe: 1
+  typ: Check
+  modul: "5.2"
+  raum: 1.5
+  aufgabe: |
+    a) $6a + 2 - 4a$ \quad b) $3 \cdot (x - 5)$ \quad c) $5x \cdot 2x$
+  loesung: |
+    a) $2a + 2$ \quad b) $3x - 15$ \quad c) $10x^2$
+
+# ---------------------------------------------------------------- 5C ------
+- id: 5C-01
+  stufe: 1
+  typ: Routine
+  modul: "5.3"
+  raum: 2
+  aufgabe: |
+    Multiplizieren Sie mit einer binomischen Formel aus.
+    \begin{teile}(3)
+      \part $(x + 3)^2$
+      \part $(a - 5)^2$
+      \part $(y + 4) \cdot (y - 4)$
+    \end{teile}
+  loesung: |
+    a) $x^2 + 6x + 9$ \quad b) $a^2 - 10a + 25$ \quad c) $y^2 - 16$
+  fehler:
+    - antwort: '$x^2 + 9$ bei a)'
+      hinweis: 'Der mittlere Term $2 \cdot x \cdot 3$ fehlt. Probe mit $x = 1$: $16 \neq 10$. Modul 5.3, Beispiel 1.'
+
+- id: 5C-02
+  stufe: 2
+  typ: Routine
+  modul: "5.3"
+  raum: 2.5
+  aufgabe: |
+    Multiplizieren Sie aus.
+    \begin{teile}(3)
+      \part $(2x + 1)^2$
+      \part $(3a - 2b)^2$
+      \part $(5 + 2y) \cdot (5 - 2y)$
+    \end{teile}
+  loesung: |
+    a) $4x^2 + 4x + 1$ \quad b) $9a^2 - 12ab + 4b^2$ \quad c) $25 - 4y^2$
+
+- id: 5C-03
+  stufe: 2
+  typ: Routine
+  modul: "5.2"
+  raum: 2
+  aufgabe: |
+    Klammern Sie aus.
+    \begin{teile}(2)
+      \part $4x + 12$
+      \part $6a - 9$
+      \part $x^2 + 5x$
+      \part $10ab - 15a$
+    \end{teile}
+  loesung: |
+    a) $4 \cdot (x + 3)$ \quad b) $3 \cdot (2a - 3)$ \quad c) $x \cdot (x + 5)$
+    \quad d) $5a \cdot (2b - 3)$
+
+- id: 5C-04
+  stufe: 2
+  typ: Verständnis
+  modul: "5.3"
+  raum: 2
+  aufgabe: |
+    Schreiben Sie als Produkt mit einer binomischen Formel.
+    \begin{teile}(3)
+      \part $x^2 + 8x + 16$
+      \part $a^2 - 36$
+      \part $9y^2 - 12y + 4$
+    \end{teile}
+  loesung: |
+    a) $(x + 4)^2$ \quad b) $(a + 6) \cdot (a - 6)$ \quad c) $(3y - 2)^2$
+
+- id: 5C-05
+  stufe: 3
+  typ: Routine
+  modul: "5.3"
+  raum: 2.5
+  aufgabe: |
+    Vereinfachen Sie.
+    \begin{teile}(2)
+      \part $(x + 2)^2 - (x - 2)^2$
+      \part $(a + 1)^2 - a^2$
+    \end{teile}
+  loesung: |
+    a) $8x$ \quad b) $2a + 1$
+
+- id: 5C-06
+  stufe: 2
+  typ: Fehlersuche
+  modul: "5.3"
+  raum: 1.5
+  aufgabe: |
+    Tim schreibt: \ $(x + 5)^2 = x^2 + 25$. \ Prüfen Sie mit $x = 1$ und
+    korrigieren Sie.
+  loesung: |
+    $(1 + 5)^2 = 36$, aber $1 + 25 = 26$. Richtig: $x^2 + 10x + 25$.
+
+- id: 5C-07
+  stufe: 2
+  typ: Routine
+  modul: "5.2"
+  raum: 2.5
+  aufgabe: |
+    Multiplizieren Sie aus: jeder Summand der ersten Klammer mit jedem der
+    zweiten.
+    \begin{teile}(3)
+      \part $(x + 2) \cdot (x + 3)$
+      \part $(a - 1) \cdot (a + 4)$
+      \part $(2x + 1) \cdot (x - 3)$
+    \end{teile}
+  loesung: |
+    a) $x^2 + 5x + 6$ \quad b) $a^2 + 3a - 4$ \quad c) $2x^2 - 5x - 3$
+
+- id: 5C-08
+  stufe: 3
+  typ: Verständnis
+  modul: "5.3"
+  raum: 2
+  aufgabe: |
+    Berechnen Sie im Kopf mit einer binomischen Formel.
+    \begin{teile}(3)
+      \part $41^2$
+      \part $99^2$
+      \part $52 \cdot 48$
+    \end{teile}
+  loesung: |
+    a) $1681$ \quad b) $9801$ \quad c) $2496$
+
+- id: 5C-09
+  stufe: 3
+  typ: Text
+  modul: "5.3"
+  raum: 2.5
+  aufgabe: |
+    Ein Quadrat hat die Seitenlänge $a$. Jede Seite wird um $2$\,cm verlängert.
+    Um wie viel wächst die Fläche? Geben Sie einen Term an.
+  loesung: |
+    $(a + 2)^2 - a^2 = 4a + 4$ \ (in cm$^2$)
+
+- id: 5C-10
+  stufe: 1
+  typ: Check
+  modul: "5.3"
+  raum: 1.5
+  aufgabe: |
+    a) $(x - 3)^2$ \quad b) Klammern Sie aus: $5x + 20$
+  loesung: |
+    a) $x^2 - 6x + 9$ \quad b) $5 \cdot (x + 4)$

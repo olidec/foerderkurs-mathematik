@@ -97,7 +97,10 @@ python3 -m http.server -d _site      # Website unter http://localhost:8000</pre>
   <p>Niveaus: <strong>A</strong> Grundlagen, <strong>B</strong> Rechnen mit Zahlen,
     <strong>C</strong> Rechnen mit Variablen. Die Niveaus beschreiben die Abstraktion,
     nicht die Schwierigkeit; die Schwierigkeit steht in <code>stufe</code>.</p>
-  <p>Nach jeder Änderung: <code>python3 build/build.py --pruefen</code>.</p>
+  <p>Nach jeder Änderung: <code>python3 build/build.py --pruefen</code>. Die Prüfung meldet
+    auch Aufgaben, die eine Formel aus der Standortbestimmung wiederholen
+    («wie in der Standortbestimmung»). Solche Aufgaben bitte mit anderen Zahlen
+    schreiben, damit die Standortbestimmung aussagekräftig bleibt.</p>
 </section>
 
 <section id="konventionen" class="text">
@@ -110,6 +113,9 @@ python3 -m http.server -d _site      # Website unter http://localhost:8000</pre>
     <li>Negative Zahl am Anfang eines Produkts in Klammern: <code>(-2) \cdot (a - 5)</code>.</li>
     <li>Division mit <code>\geteilt</code>, Punkte mit <code>\pkt{3}{-2}</code>.</li>
     <li>Eine Standardschreibweise; Alternativen in «Andere Schreibweisen» zeigen.</li>
+    <li>Teilaufgaben in Spalten mit <code>\begin{teile}(3) \part … \end{teile}</code>; sie
+      werden zeilenweise nummeriert. Für Brüche mehr Abstand:
+      <code>\begin{teile}[after-item-skip=2.5ex](3)</code>.</li>
   </ul>
 </section>
 

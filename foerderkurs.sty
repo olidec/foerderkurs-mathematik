@@ -20,6 +20,13 @@
 \RequirePackage{tikz}
 \RequirePackage[margin=2cm]{geometry}
 \RequirePackage[most]{tcolorbox}
+\RequirePackage{tasks}
+
+% Teilaufgaben in Spalten, zeilenweise nummeriert: (a) (b) (c) in der ersten Zeile.
+%   \begin{teile}(3)  \part ...  \part ...  \end{teile}
+%   \begin{teile}[after-item-skip=2.5ex](3)  für Brüche mit mehr Abstand
+\NewTasksEnvironment[label=(\alph*), label-width=1.5em, label-offset=0.4em,
+  item-indent=1.9em, before-skip=0.3ex, after-skip=0.6ex, after-item-skip=0.9ex]{teile}[\part](2)
 
 \colorgrids
 \definecolor{GridColor}{gray}{0.7}

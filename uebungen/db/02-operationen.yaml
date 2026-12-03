@@ -48,12 +48,12 @@ aufgaben:
   raum: 1
   aufgabe: |
     Grösser oder kleiner als $80$? Entscheiden Sie, ohne zu rechnen.
-    \begin{multicols}{4}\begin{parts}
+    \begin{teile}(4)
       \part $80 \cdot 0.95$
       \part $80 \geteilt 0.4$
       \part $80 \cdot 1.5$
       \part $80 \geteilt 2.5$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) kleiner \quad b) grösser \quad c) grösser \quad d) kleiner
   fehler:
@@ -170,14 +170,14 @@ aufgaben:
   raum: 2
   aufgabe: |
     Berechnen Sie.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $7 + 3 \cdot 4$
       \part $30 - 12 \geteilt 3$
       \part $5 \cdot 4 - 2 \cdot 3$
       \part $48 \geteilt 6 \geteilt 2$
       \part $2 \cdot (9 - 4) + 1$
       \part $36 \geteilt 4 \cdot 3$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $19$ \quad b) $26$ \quad c) $14$ \quad d) $4$ \quad e) $11$ \quad f) $27$
   fehler:
@@ -193,14 +193,14 @@ aufgaben:
   raum: 2
   aufgabe: |
     Berechnen Sie.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $5 \cdot 3^2$
       \part $(5 \cdot 3)^2$
       \part $-3^2$
       \part $(-3)^2$
       \part $2^3 \cdot 2$
       \part $20 - 4^2$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $45$ \quad b) $225$ \quad c) $-9$ \quad d) $9$ \quad e) $16$ \quad f) $4$
   fehler:
@@ -214,14 +214,14 @@ aufgaben:
   raum: 2
   aufgabe: |
     Berechnen Sie.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $-8 + 13$
       \part $-6 - 7$
       \part $9 - 15$
       \part $-4 + (-9)$
       \part $3 - (-11)$
       \part $-10 - (-4)$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $5$ \quad b) $-13$ \quad c) $-6$ \quad d) $-13$ \quad e) $14$ \quad f) $-6$
   fehler:
@@ -235,14 +235,14 @@ aufgaben:
   raum: 2
   aufgabe: |
     Berechnen Sie.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $(-7) \cdot 6$
       \part $(-8) \cdot (-5)$
       \part $42 \geteilt (-6)$
       \part $(-36) \geteilt (-9)$
       \part $(-1) \cdot (-2) \cdot (-3)$
       \part $(-2)^3$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $-42$ \quad b) $40$ \quad c) $-7$ \quad d) $4$ \quad e) $-6$ \quad f) $-8$
 
@@ -253,14 +253,14 @@ aufgaben:
   raum: 2.5
   aufgabe: |
     Berechnen Sie.
-    \begin{multicols}{2}\begin{parts}
+    \begin{teile}(2)
       \part $12 - 4 \cdot (-2)$
       \part $(-3) \cdot 5 + 8$
       \part $20 \geteilt (-4) - 3$
       \part $(-2) \cdot (6 - 9)$
       \part $(-2)^2 \cdot 3$
       \part $-2^2 \cdot 3$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $20$ \quad b) $-7$ \quad c) $-8$ \quad d) $6$ \quad e) $12$ \quad f) $-12$
 
@@ -284,11 +284,11 @@ aufgaben:
   raum: 2
   aufgabe: |
     Setzen Sie Klammern so, dass die Gleichung stimmt.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $3 + 5 \cdot 2 - 1 = 15$
       \part $24 \geteilt 6 - 2 = 6$
       \part $2 \cdot 3^2 = 36$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $(3 + 5) \cdot 2 - 1$ \quad b) $24 \geteilt (6 - 2)$ \quad c) $(2 \cdot 3)^2$
 
@@ -299,13 +299,13 @@ aufgaben:
   raum: 2
   aufgabe: |
     Berechnen Sie ohne Taschenrechner.
-    \begin{multicols}{5}\begin{parts}
+    \begin{teile}(5)
       \part $13^2$
       \part $0.6^2$
       \part $\sqrt{144}$
       \part $\sqrt{0.09}$
       \part $\sqrt{16 + 9}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $169$ \quad b) $0.36$ \quad c) $12$ \quad d) $0.3$ \quad e) $5$
   fehler:
@@ -320,11 +320,11 @@ aufgaben:
   aufgabe: |
     Zwischen welchen zwei natürlichen Zahlen liegt die Wurzel? Schätzen Sie
     auf eine Dezimalstelle.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $\sqrt{30}$
       \part $\sqrt{90}$
       \part $\sqrt{200}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $5$ und $6$, $\approx 5.5$ \quad b) $9$ und $10$, $\approx 9.5$ \quad
     c) $14$ und $15$, $\approx 14.1$
@@ -363,13 +363,13 @@ aufgaben:
   raum: 1.5
   aufgabe: |
     Berechnen Sie für $a = -3$ und $b = 2$.
-    \begin{multicols}{5}\begin{parts}
+    \begin{teile}(5)
       \part $a + b$
       \part $a - b$
       \part $a \cdot b$
       \part $b - a$
       \part $-a$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $-1$ \quad b) $-5$ \quad c) $-6$ \quad d) $5$ \quad e) $3$
 
@@ -381,13 +381,13 @@ aufgaben:
   aufgabe: |
     Berechnen Sie für $x = -1$ und $y = 4$. Setzen Sie negative Zahlen in
     Klammern ein.
-    \begin{multicols}{5}\begin{parts}
+    \begin{teile}(5)
       \part $x^2$
       \part $-x^2$
       \part $3x + y$
       \part $x \cdot y^2$
       \part $(x \cdot y)^2$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $1$ \quad b) $-1$ \quad c) $1$ \quad d) $-16$ \quad e) $16$
   quelle: angepasst aus der früheren Standortbestimmung (2.5)
@@ -432,12 +432,12 @@ aufgaben:
   raum: 2
   aufgabe: |
     Vereinfachen Sie ($a$ und $x$ sind positiv).
-    \begin{multicols}{4}\begin{parts}
+    \begin{teile}(4)
       \part $\sqrt{9a^2}$
       \part $(2x)^2$
       \part $(-3y)^2$
       \part $-(3y)^2$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $3a$ \quad b) $4x^2$ \quad c) $9y^2$ \quad d) $-9y^2$
   fehler:
@@ -490,11 +490,11 @@ aufgaben:
   raum: 1.5
   aufgabe: |
     Welche Zahlen $x$ erfüllen die Gleichung?
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $x^2 = 49$
       \part $x^2 = 0.25$
       \part $x^2 = -4$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $7$ und $-7$ \quad b) $0.5$ und $-0.5$ \quad c) keine (Quadrate sind nie negativ)
 

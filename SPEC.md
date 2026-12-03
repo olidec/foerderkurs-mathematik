@@ -218,6 +218,10 @@ Target for the first run: 10–15 exercises per field, strands 1–9,
 levels A–C (about 27 fields, 300–400 exercises). Collated material is
 normalised to the course conventions (section 8).
 
+Status (December 2026): all 27 fields have 10–11 exercises (275 in total),
+in all six types and difficulties 1–3. Exercises must not repeat a formula
+from the Standortbestimmung (see 9.2, overlap check).
+
 Generated per field: one exercise sheet (student version with short answers,
 teacher version with full solutions).
 
@@ -310,6 +314,9 @@ with *Sie*. Paired forms («Schülerinnen und Schüler»).
   at the end of the student version
 - parallel versions: `\version{n}` in the preamble, `\nachVersion{…}{…}{…}{…}`
   in the text
+- parts in columns: `\begin{teile}(3) \part … \end{teile}` (package
+  `tasks`), numbered row by row; `\begin{teile}[after-item-skip=2.5ex](3)`
+  for fractions. Single-column parts use the normal `parts` environment.
 
 ## 9. Repository and website
 
@@ -341,6 +348,9 @@ foerderkurs-mathematik/
   `.tex` downloads (with `foerderkurs.sty` inlined), render the HTML pages,
   encrypt the teacher page, publish to GitHub Pages.
 - Fails visibly if validation or compilation fails.
+- Overlap check (`build/ueberschneidung.py`, also run by every build): warns
+  when a module or exercise repeats a formula from any Standortbestimmung
+  version (solutions and short answers are ignored).
 - Runs locally with the same command for testing (`python3 build/build.py`,
   output in `_site/`); locally the teacher page is not encrypted.
 - Build fails if the password secret is missing, so the teacher page is

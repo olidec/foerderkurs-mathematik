@@ -1,0 +1,412 @@
+# ===========================================================================
+# Strang 8: Geometrie und Grössen
+# ---------------------------------------------------------------------------
+# Felder:  8A Einheiten umrechnen   8B Umfang, Fläche, Volumen
+#          8C Pythagoras, Ähnlichkeit und Massstab
+# Aufbau einer Aufgabe: siehe Seite «Mitwirken» oder SPEC.md, Abschnitt 6
+# ===========================================================================
+strang: 8
+titel: Geometrie und Grössen
+aufgaben:
+
+# ---------------------------------------------------------------- 8A ------
+- id: 8A-01
+  stufe: 1
+  typ: Routine
+  modul: "8.1"
+  raum: 1.5
+  aufgabe: |
+    Rechnen Sie um.
+    \begin{teile}(4)
+      \part $3.5$\,km in m
+      \part $45$\,cm in m
+      \part $2.3$\,m in mm
+      \part $750$\,mm in cm
+    \end{teile}
+  loesung: |
+    a) $3500$\,m \quad b) $0.45$\,m \quad c) $2300$\,mm \quad d) $75$\,cm
+
+- id: 8A-02
+  stufe: 1
+  typ: Routine
+  modul: "8.1"
+  raum: 1.5
+  aufgabe: |
+    Rechnen Sie um.
+    \begin{teile}(4)
+      \part $2.5$\,kg in g
+      \part $350$\,g in kg
+      \part $1.5$\,l in dl
+      \part $250$\,ml in l
+    \end{teile}
+  loesung: |
+    a) $2500$\,g \quad b) $0.35$\,kg \quad c) $15$\,dl \quad d) $0.25$\,l
+
+- id: 8A-03
+  stufe: 2
+  typ: Verständnis
+  modul: "8.1"
+  raum: 1.5
+  aufgabe: |
+    Welche Einheit passt am besten?
+    \begin{teile}(2)
+      \part Länge eines Bleistifts
+      \part Fläche eines Fussballfelds
+      \part Volumen einer Badewanne
+      \part Masse eines Apfels
+    \end{teile}
+  loesung: |
+    a) cm \quad b) m$^2$ oder ha \quad c) Liter \quad d) g
+
+- id: 8A-04
+  stufe: 2
+  typ: Routine
+  modul: "8.1"
+  raum: 2
+  aufgabe: |
+    Rechnen Sie um.
+    \begin{teile}(2)
+      \part $3$\,m$^2$ in dm$^2$
+      \part $4500$\,cm$^2$ in m$^2$
+      \part $2.4$\,ha in m$^2$
+      \part $50\,000$\,m$^2$ in km$^2$
+    \end{teile}
+  loesung: |
+    a) $300$\,dm$^2$ \quad b) $0.45$\,m$^2$ \quad c) $24\,000$\,m$^2$ \quad d) $0.05$\,km$^2$
+  fehler:
+    - antwort: '$30$\,dm$^2$ bei a)'
+      hinweis: 'Bei Flächen ist der Faktor $100$, nicht $10$: zwei Richtungen, also $10 \cdot 10$. Modul 8.1.'
+
+- id: 8A-05
+  stufe: 2
+  typ: Routine
+  modul: "8.1"
+  raum: 2
+  aufgabe: |
+    Rechnen Sie um.
+    \begin{teile}(2)
+      \part $2$\,dm$^3$ in cm$^3$
+      \part $3500$\,cm$^3$ in Liter
+      \part $0.75$\,l in cm$^3$
+      \part $1.2$\,m$^3$ in Liter
+    \end{teile}
+  loesung: |
+    a) $2000$\,cm$^3$ \quad b) $3.5$\,l \quad c) $750$\,cm$^3$ \quad d) $1200$\,l
+
+- id: 8A-06
+  stufe: 2
+  typ: Verständnis
+  modul: "8.1"
+  raum: 1.5
+  aufgabe: |
+    Ordnen Sie der Grösse nach: \quad $0.5$\,m$^2$ \quad $4800$\,cm$^2$ \quad
+    $52$\,dm$^2$
+  loesung: |
+    $4800$\,cm$^2$ ($= 0.48$\,m$^2$) $< 0.5$\,m$^2 < 52$\,dm$^2$ ($= 0.52$\,m$^2$)
+
+- id: 8A-07
+  stufe: 2
+  typ: Fehlersuche
+  modul: "8.1"
+  raum: 1.5
+  aufgabe: |
+    Finden Sie die Fehler: \quad a) $4$\,m$^2$ $= 400$\,cm$^2$ \quad
+    b) $2$\,l $= 200$\,cm$^3$
+  loesung: |
+    a) $40\,000$\,cm$^2$ \quad b) $2000$\,cm$^3$ ($1$\,l $= 1$\,dm$^3$ $=
+    1000$\,cm$^3$)
+
+- id: 8A-08
+  stufe: 3
+  typ: Text
+  modul: "8.1"
+  raum: 2
+  aufgabe: |
+    Wie viele Liter fasst ein würfelförmiger Behälter mit $50$\,cm Kantenlänge?
+  loesung: |
+    $5 \cdot 5 \cdot 5 = 125$\,dm$^3$ $= 125$ Liter
+
+- id: 8A-09
+  stufe: 2
+  typ: Routine
+  modul: "8.1"
+  raum: 1.5
+  aufgabe: |
+    Rechnen Sie um.
+    \begin{teile}(3)
+      \part $2.25$\,h in h und min
+      \part $150$\,min in h
+      \part $90$\,s in min
+    \end{teile}
+  loesung: |
+    a) $2$\,h $15$\,min \quad b) $2.5$\,h \quad c) $1.5$\,min
+
+- id: 8A-10
+  stufe: 1
+  typ: Check
+  modul: "8.1"
+  raum: 1.5
+  aufgabe: |
+    Rechnen Sie um: \quad a) $1.2$\,km in m \quad b) $3$\,m$^2$ in cm$^2$ \quad
+    c) $500$\,ml in l
+  loesung: |
+    a) $1200$\,m \quad b) $30\,000$\,cm$^2$ \quad c) $0.5$\,l
+
+# ---------------------------------------------------------------- 8B ------
+- id: 8B-01
+  stufe: 1
+  typ: Routine
+  modul: "8.2"
+  raum: 2
+  aufgabe: |
+    Berechnen Sie Umfang und Fläche.
+    \begin{teile}(2)
+      \part Rechteck, $8$\,cm $\times$ $5$\,cm
+      \part Quadrat, Seite $7$\,cm
+    \end{teile}
+  loesung: |
+    a) $U = 26$\,cm, $A = 40$\,cm$^2$ \quad b) $U = 28$\,cm, $A = 49$\,cm$^2$
+
+- id: 8B-02
+  stufe: 1
+  typ: Routine
+  modul: "8.2"
+  raum: 1.5
+  aufgabe: |
+    Berechnen Sie die Fläche des Dreiecks.
+    \begin{teile}(2)
+      \part $g = 10$\,cm, $h = 6$\,cm
+      \part $g = 7$\,cm, $h = 4$\,cm
+    \end{teile}
+  loesung: |
+    a) $30$\,cm$^2$ \quad b) $14$\,cm$^2$
+  fehler:
+    - antwort: '$60$\,cm$^2$ bei a)'
+      hinweis: 'Die Dreiecksfläche ist die Hälfte des Rechtecks: $\frac{g \cdot h}{2}$.'
+
+- id: 8B-03
+  stufe: 2
+  typ: Routine
+  modul: "8.2"
+  raum: 2
+  aufgabe: |
+    Berechnen Sie Umfang und Fläche des Kreises. Runden Sie auf eine
+    Dezimalstelle.
+    \begin{teile}(2)
+      \part $r = 3$\,cm
+      \part $d = 10$\,cm
+    \end{teile}
+  loesung: |
+    a) $U \approx 18.8$\,cm, $A \approx 28.3$\,cm$^2$ \quad
+    b) $U \approx 31.4$\,cm, $A \approx 78.5$\,cm$^2$
+
+- id: 8B-04
+  stufe: 2
+  typ: Routine
+  modul: "8.2"
+  raum: 2
+  aufgabe: |
+    Ein Quader ist $4$\,cm lang, $3$\,cm breit und $2.5$\,cm hoch. Berechnen
+    Sie Volumen und Oberfläche.
+  loesung: |
+    $V = 30$\,cm$^3$; \ Oberfläche $2 \cdot (12 + 10 + 7.5) = 59$\,cm$^2$
+
+- id: 8B-05
+  stufe: 2
+  typ: Verständnis
+  modul: "8.2"
+  raum: 2
+  aufgabe: |
+    Finden Sie drei verschiedene Rechtecke mit ganzzahligen Seitenlängen, die
+    alle eine Fläche von $12$\,cm$^2$ haben. Wie gross ist jeweils der Umfang?
+  loesung: |
+    $3 \times 4$: $14$\,cm; \ $2 \times 6$: $16$\,cm; \ $1 \times 12$: $26$\,cm.
+    Gleiche Fläche, verschiedener Umfang.
+
+- id: 8B-06
+  stufe: 2
+  typ: Text
+  modul: "8.2"
+  raum: 2.5
+  aufgabe: |
+    Ein Fenster besteht aus einem Rechteck ($1.2$\,m breit, $1.5$\,m hoch) und
+    einem aufgesetzten Halbkreis mit dem Durchmesser $1.2$\,m. Wie gross ist
+    die Glasfläche?
+  loesung: |
+    $1.2 \cdot 1.5 + \frac{1}{2} \cdot \pi \cdot 0.6^2 \approx 1.8 + 0.57 =
+    2.37$\,m$^2$
+
+- id: 8B-07
+  stufe: 3
+  typ: Text
+  modul: "8.2"
+  raum: 2.5
+  aufgabe: |
+    Eine zylinderförmige Regentonne hat einen Durchmesser von $60$\,cm und ist
+    $90$\,cm hoch. Wie viele Liter fasst sie?
+  loesung: |
+    $\pi \cdot 3^2 \cdot 9 \approx 254$\,dm$^3$, also etwa $254$ Liter
+
+- id: 8B-08
+  stufe: 2
+  typ: Fehlersuche
+  modul: "8.2"
+  raum: 1.5
+  aufgabe: |
+    Ein Kreis hat den Durchmesser $8$\,cm. Ben rechnet: $A = \pi \cdot 8^2
+    \approx 201$\,cm$^2$. Was ist falsch?
+  loesung: |
+    In die Formel gehört der Radius $r = 4$\,cm: $A = \pi \cdot 4^2 \approx
+    50.3$\,cm$^2$.
+
+- id: 8B-09
+  stufe: 2
+  typ: Umkehrung
+  modul: "8.2"
+  raum: 2
+  aufgabe: |
+    \begin{parts}
+      \part Ein Rechteck hat die Fläche $36$\,cm$^2$ und eine Seite von
+            $4.5$\,cm. Wie lang ist die andere Seite?
+      \part Ein Kreis hat den Umfang $31.4$\,cm. Wie gross ist sein Radius
+            ungefähr?
+    \end{parts}
+  loesung: |
+    a) $8$\,cm \quad b) $r = \frac{31.4}{2\pi} \approx 5$\,cm
+
+- id: 8B-10
+  stufe: 1
+  typ: Check
+  modul: "8.2"
+  raum: 1.5
+  aufgabe: |
+    a) Fläche eines Dreiecks mit $g = 12$\,cm, $h = 5$\,cm \quad
+    b) Umfang eines Kreises mit $r = 10$\,cm
+  loesung: |
+    a) $30$\,cm$^2$ \quad b) $\approx 62.8$\,cm
+
+# ---------------------------------------------------------------- 8C ------
+- id: 8C-01
+  stufe: 1
+  typ: Routine
+  modul: "8.3"
+  raum: 2
+  aufgabe: |
+    Berechnen Sie die Hypotenuse $c$ des rechtwinkligen Dreiecks.
+    \begin{teile}(3)
+      \part $a = 5$, $b = 12$
+      \part $a = 8$, $b = 15$
+      \part $a = 2$, $b = 3$
+    \end{teile}
+  loesung: |
+    a) $13$ \quad b) $17$ \quad c) $\sqrt{13} \approx 3.6$
+
+- id: 8C-02
+  stufe: 2
+  typ: Routine
+  modul: "8.3"
+  raum: 2
+  aufgabe: |
+    Berechnen Sie die fehlende Kathete ($c$ ist die Hypotenuse).
+    \begin{teile}(3)
+      \part $c = 25$, $a = 7$
+      \part $c = 10$, $a = 6$
+      \part $c = 9$, $a = 4$
+    \end{teile}
+  loesung: |
+    a) $24$ \quad b) $8$ \quad c) $\sqrt{65} \approx 8.1$
+  fehler:
+    - antwort: '$\sqrt{674} \approx 26$ bei a)'
+      hinweis: 'Die Kathete ist kürzer als die Hypotenuse: $b = \sqrt{c^2 - a^2}$. Modul 8.3, Beispiel 1.'
+
+- id: 8C-03
+  stufe: 2
+  typ: Text
+  modul: "8.3"
+  raum: 2
+  aufgabe: |
+    Wie lang ist die Diagonale eines Quadrats mit der Seitenlänge $5$\,cm?
+  loesung: |
+    $\sqrt{25 + 25} = \sqrt{50} \approx 7.1$\,cm
+
+- id: 8C-04
+  stufe: 2
+  typ: Verständnis
+  modul: "8.3"
+  raum: 1.5
+  aufgabe: |
+    Im Dreieck $ABC$ ist der Winkel bei $A$ ein rechter Winkel. Welche Seite ist
+    die Hypotenuse? Schreiben Sie den Satz des Pythagoras für dieses Dreieck auf.
+  loesung: |
+    die Seite $a = BC$ (sie liegt dem rechten Winkel gegenüber):
+    $b^2 + c^2 = a^2$
+
+- id: 8C-05
+  stufe: 3
+  typ: Text
+  modul: "8.3"
+  raum: 3
+  aufgabe: |
+    Wie weit sind die Punkte $\pkt{1}{2}$ und $\pkt{4}{6}$ im
+    Koordinatensystem voneinander entfernt? Tipp: Zeichnen Sie ein
+    rechtwinkliges Dreieck.
+  loesung: |
+    waagrecht $3$, senkrecht $4$: Abstand $\sqrt{9 + 16} = 5$
+
+- id: 8C-06
+  stufe: 1
+  typ: Routine
+  modul: "8.4"
+  raum: 1.5
+  aufgabe: |
+    \begin{parts}
+      \part Karte $1 : 25\,000$: Wie viele Kilometer sind $4$\,cm auf der Karte?
+      \part Plan $1 : 200$: Wie lang ist eine $5$\,m lange Wand auf dem Plan?
+    \end{parts}
+  loesung: |
+    a) $100\,000$\,cm $= 1$\,km \quad b) $500 \geteilt 200 = 2.5$\,cm
+
+- id: 8C-07
+  stufe: 2
+  typ: Routine
+  modul: "8.4"
+  raum: 2
+  aufgabe: |
+    Ein Dreieck mit den Seiten $3$\,cm, $4$\,cm und $5$\,cm und der Fläche
+    $6$\,cm$^2$ wird mit dem Faktor $k = 2.5$ vergrössert. Wie lang sind die
+    neuen Seiten? Wie gross ist die neue Fläche?
+  loesung: |
+    $7.5$\,cm, $10$\,cm, $12.5$\,cm; \ Fläche $6 \cdot 2.5^2 = 37.5$\,cm$^2$
+
+- id: 8C-08
+  stufe: 2
+  typ: Verständnis
+  modul: "8.4"
+  raum: 1.5
+  aufgabe: |
+    Ein Würfel mit $2$\,cm Kantenlänge wird auf $6$\,cm vergrössert. Wie viel
+    Mal so gross werden Oberfläche und Volumen?
+  loesung: |
+    $k = 3$: Oberfläche $9$-mal, Volumen $27$-mal so gross
+
+- id: 8C-09
+  stufe: 3
+  typ: Text
+  modul: "8.4"
+  raum: 2
+  aufgabe: |
+    Ein $1$\,m langer Stab wirft einen Schatten von $1.6$\,m. Gleichzeitig
+    wirft ein Turm einen Schatten von $40$\,m. Wie hoch ist der Turm?
+  loesung: |
+    $k = 40 \geteilt 1.6 = 25$: der Turm ist $25$\,m hoch
+
+- id: 8C-10
+  stufe: 2
+  typ: Fehlersuche
+  modul: "8.4"
+  raum: 1.5
+  aufgabe: |
+    Lena sagt: «Wenn ich ein Foto doppelt so lang und doppelt so breit drucke,
+    brauche ich doppelt so viel Papier.» Stimmt das?
+  loesung: |
+    Nein: $k = 2$, die Fläche wird $2^2 = 4$-mal so gross.

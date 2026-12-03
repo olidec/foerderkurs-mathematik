@@ -16,11 +16,11 @@ aufgaben:
   raum: 2
   aufgabe: |
     Welche Zahl gehört ins Kästchen?
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $9 + 6 = \kaestchen + 8$
       \part $5 \cdot \kaestchen = 45 \geteilt 3$
       \part $\kaestchen - 4 = 20 - 10$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $7$ \quad b) $3$ \quad c) $14$
   fehler:
@@ -86,6 +86,75 @@ aufgaben:
   loesung: |
     a) $13$ \quad b) wahr \quad c) ja
 
+- id: 6A-06
+  stufe: 1
+  typ: Routine
+  modul: "6.1"
+  raum: 1.5
+  aufgabe: |
+    Welche Zahl gehört ins Kästchen?
+    \begin{teile}(3)
+      \part $4 \cdot \kaestchen = 2 \cdot 10$
+      \part $\kaestchen \geteilt 3 = 18 \geteilt 9$
+      \part $7 + \kaestchen = 20 - 5$
+    \end{teile}
+  loesung: |
+    a) $5$ \quad b) $6$ \quad c) $8$
+
+- id: 6A-07
+  stufe: 2
+  typ: Verständnis
+  modul: "6.1"
+  raum: 1.5
+  aufgabe: |
+    Welche Gleichungen haben die Lösung $x = 5$? Prüfen Sie durch Einsetzen.
+    \begin{teile}(3)
+      \part $2x = 10$
+      \part $x + 3 = 8$
+      \part $3x - 5 = 15$
+    \end{teile}
+  loesung: |
+    a) ja \quad b) ja \quad c) nein ($3 \cdot 5 - 5 = 10$)
+
+- id: 6A-08
+  stufe: 2
+  typ: Fehlersuche
+  modul: "6.1"
+  raum: 1.5
+  aufgabe: |
+    Ben löst $x + 7 = 12$ und schreibt $x = 12 + 7 = 19$. Prüfen Sie Bens
+    Lösung durch Einsetzen. Was hat er falsch gemacht?
+  loesung: |
+    $19 + 7 = 26 \neq 12$. Um $+7$ rückgängig zu machen, muss man $7$
+    subtrahieren: $x = 5$.
+
+- id: 6A-09
+  stufe: 3
+  typ: Verständnis
+  modul: "6.1"
+  raum: 2
+  aufgabe: |
+    Wie viele Lösungen hat die Gleichung: keine, genau eine oder unendlich viele?
+    \begin{teile}(3)
+      \part $x + 2 = x + 2$
+      \part $x + 2 = x + 3$
+      \part $5x = 0$
+    \end{teile}
+  loesung: |
+    a) unendlich viele (jede Zahl) \quad b) keine \quad c) genau eine: $x = 0$
+
+- id: 6A-10
+  stufe: 2
+  typ: Text
+  modul: "6.1"
+  raum: 2
+  aufgabe: |
+    Auf einer Waage liegen links $2$ Pakete und ein Gewicht von $3$\,kg, rechts
+    $1$ Paket und ein Gewicht von $7$\,kg. Die Waage ist im Gleichgewicht, alle
+    Pakete sind gleich schwer. Wie schwer ist ein Paket?
+  loesung: |
+    $2x + 3 = x + 7$, \ $x = 4$\,kg
+
 # ---------------------------------------------------------------- 6B ------
 - id: 6B-01
   stufe: 1
@@ -94,12 +163,12 @@ aufgaben:
   raum: 3
   aufgabe: |
     Lösen Sie die Gleichungen. Geben Sie die Umformungen rechts an.
-    \begin{multicols}{4}\begin{parts}
+    \begin{teile}(4)
       \part $x + 9 = 4$
       \part $7x = 42$
       \part $\dfrac{x}{4} = 3$
       \part $15 = x - 6$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $x = -5$ \quad b) $x = 6$ \quad c) $x = 12$ \quad d) $x = 21$
 
@@ -110,12 +179,12 @@ aufgaben:
   raum: 4
   aufgabe: |
     Lösen Sie die Gleichungen.
-    \begin{multicols}{2}\begin{parts}
+    \begin{teile}(2)
       \part $3x + 7 = 22$
       \part $5x - 8 = 2x + 7$
       \part $18 = 4x + 2$
       \part $11 - 2x = 5$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $x = 5$ \quad b) $x = 5$ \quad c) $x = 4$ \quad d) $x = 3$
   fehler:
@@ -129,11 +198,11 @@ aufgaben:
   raum: 4
   aufgabe: |
     Lösen Sie die Gleichungen.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $2 \cdot (x + 3) = 14$
       \part $4 \cdot (x - 1) = 2x + 6$
       \part $3 - (x - 4) = 2$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $x = 4$ \quad b) $x = 5$ \quad c) $x = 5$
   weg: |
@@ -165,10 +234,10 @@ aufgaben:
   raum: 3
   aufgabe: |
     Lösen Sie die Gleichungen.
-    \begin{multicols}{2}\begin{parts}
+    \begin{teile}(2)
       \part $0.5x + 1.2 = 3.7$
       \part $1.5x - 0.5 = x + 2$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $x = 5$ \quad b) $x = 5$
 
@@ -191,13 +260,51 @@ aufgaben:
   raum: 3.5
   aufgabe: |
     Lösen Sie die Gleichungen.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $4x - 3 = 17$
       \part $6x + 1 = 2x + 13$
       \part $3 \cdot (x - 2) = 9$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $x = 5$ \quad b) $x = 3$ \quad c) $x = 5$
+
+- id: 6B-08
+  stufe: 2
+  typ: Routine
+  modul: "6.1"
+  raum: 3
+  aufgabe: |
+    Lösen Sie die Gleichungen. Die Lösungen sind negativ.
+    \begin{teile}(2)
+      \part $x + 9 = 4$
+      \part $-3x = 12$
+      \part $2x + 7 = -3$
+      \part $5 - x = 8$
+    \end{teile}
+  loesung: |
+    a) $x = -5$ \quad b) $x = -4$ \quad c) $x = -5$ \quad d) $x = -3$
+
+- id: 6B-09
+  stufe: 2
+  typ: Text
+  modul: "6.1"
+  raum: 2
+  aufgabe: |
+    Addiere ich $15$ zu meiner Zahl, erhalte ich das Vierfache meiner Zahl.
+    Stellen Sie eine Gleichung auf und lösen Sie sie.
+  loesung: |
+    $x + 15 = 4x$, \ $x = 5$
+
+- id: 6B-10
+  stufe: 3
+  typ: Umkehrung
+  modul: "6.1"
+  raum: 2
+  aufgabe: |
+    Erfinden Sie zwei verschiedene Gleichungen, die beide die Lösung $x = -2$
+    haben. In mindestens einer soll $x$ auf beiden Seiten vorkommen.
+  loesung: |
+    zum Beispiel $3x + 1 = -5$ und $4x + 3 = x - 3$ (Probe durch Einsetzen)
 
 # ---------------------------------------------------------------- 6C ------
 - id: 6C-01
@@ -208,19 +315,19 @@ aufgaben:
   raum: 4
   aufgabe: |
     Lösen Sie die Gleichungen.
-    \begin{multicols}{3}\begin{parts}
-      \part $\dfrac{x}{2} + \dfrac{x}{3} = 10$
+    \begin{teile}(3)
+      \part $\dfrac{x}{2} + \dfrac{x}{5} = 7$
       \part $\dfrac{x}{4} - \dfrac{x}{6} = 1$
       \part $\dfrac{x + 1}{4} = 2$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
-    a) $x = 12$ \quad b) $x = 12$ \quad c) $x = 7$
+    a) $x = 10$ \quad b) $x = 12$ \quad c) $x = 7$
   weg: |
-    a) Mit $6$ multiplizieren: $3x + 2x = 60$, \ $x = 12$. \quad
+    a) Mit $10$ multiplizieren: $5x + 2x = 70$, \ $x = 10$. \quad
     b) Mit $12$ multiplizieren: $3x - 2x = 12$.
   fehler:
-    - antwort: '$x = 2$ bei a)'
-      hinweis: 'Vermutlich $\frac{x}{2} + \frac{x}{3} = \frac{2x}{5}$ gerechnet. Brüche addieren wie in Aufgabe 3C-01. Modul 3.2.'
+    - antwort: '$x = 24.5$ bei a)'
+      hinweis: 'Vermutlich $\frac{x}{2} + \frac{x}{5} = \frac{2x}{7}$ gerechnet. Brüche addieren wie in Aufgabe 3C-01. Modul 3.4.'
 
 - id: 6C-02
   stufe: 3
@@ -229,10 +336,10 @@ aufgaben:
   raum: 4
   aufgabe: |
     Lösen Sie die Gleichungen.
-    \begin{multicols}{2}\begin{parts}
+    \begin{teile}(2)
       \part $\dfrac{x + 1}{4} = \dfrac{x - 2}{3}$
       \part $\dfrac{2x - 1}{3} - \dfrac{x}{2} = 1$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $x = 11$ \quad b) $x = 8$
   weg: |
@@ -295,11 +402,11 @@ aufgaben:
   raum: 3.5
   aufgabe: |
     Lösen Sie die Gleichungen.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $\dfrac{x}{3} + \dfrac{x}{6} = 4$
       \part $\dfrac{x - 2}{5} = 3$
       \part $\dfrac{x}{2} - 1 = \dfrac{x}{4}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $x = 8$ \quad b) $x = 17$ \quad c) $x = 4$
 
@@ -310,11 +417,50 @@ aufgaben:
   raum: 3
   aufgabe: |
     Lösen Sie nach der angegebenen Variablen auf.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $A = \frac{1}{2} \cdot g \cdot h$ \ nach $g$
-      \part $v = \dfrac{s}{t}$ \ nach $t$
+      \part $p = \dfrac{F}{A}$ \ nach $A$
       \part $U = 2 \cdot (a + b)$ \ nach $b$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
-    a) $g = \frac{2A}{h}$ \quad b) $t = \frac{s}{v}$ \quad
+    a) $g = \frac{2A}{h}$ \quad b) $A = \frac{F}{p}$ \quad
     c) $b = \frac{U}{2} - a$
+
+- id: 6C-08
+  stufe: 2
+  typ: Routine
+  modul: "6.2"
+  raum: 3
+  aufgabe: |
+    Lösen Sie die Gleichungen.
+    \begin{teile}(2)
+      \part $3 \cdot (x - 4) = x + 2$
+      \part $9 - 2 \cdot (x - 3) = x$
+    \end{teile}
+  loesung: |
+    a) $x = 7$ \quad b) $x = 5$
+  fehler:
+    - antwort: '$x = 1$ bei b)'
+      hinweis: 'Minus vor der Klammer: $-2 \cdot (x - 3) = -2x + 6$. Modul 6.2, Beispiel 2.'
+
+- id: 6C-09
+  stufe: 2
+  typ: Text
+  modul: "6.3"
+  raum: 2
+  aufgabe: |
+    Ein Taxi kostet $K = 6 + 3s$ Franken für $s$ Kilometer. Lösen Sie die Formel
+    nach $s$ auf. Wie weit kommt man mit CHF $30$?
+  loesung: |
+    $s = \frac{K - 6}{3}$; \ mit CHF $30$: $8$\,km
+
+- id: 6C-10
+  stufe: 1
+  typ: Check
+  modul: "6.2"
+  raum: 2
+  aufgabe: |
+    Lösen Sie: \quad a) $\dfrac{x}{3} = 5$ \quad b) $2 \cdot (x + 1) = 14$
+    \quad c) $\dfrac{x}{2} + \dfrac{x}{4} = 9$
+  loesung: |
+    a) $15$ \quad b) $6$ \quad c) $12$

@@ -35,12 +35,12 @@ aufgaben:
   raum: 1.5
   aufgabe: |
     Setzen Sie $<$, $>$ oder $=$ ein.
-    \begin{multicols}{4}\begin{parts}
+    \begin{teile}(4)
       \part $0.8 \ \kaestchen\ 0.75$
       \part $1.09 \ \kaestchen\ 1.1$
       \part $0.30 \ \kaestchen\ 0.3$
       \part $2.005 \ \kaestchen\ 2.05$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $>$ \quad b) $<$ \quad c) $=$ \quad d) $<$
   fehler:
@@ -85,11 +85,11 @@ aufgaben:
   raum: 1.5
   aufgabe: |
     Finden Sie eine Zahl, die zwischen den beiden Zahlen liegt.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $0.7$ und $0.8$
       \part $3.19$ und $3.2$
       \part $0.001$ und $0.002$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     zum Beispiel a) $0.75$ \quad b) $3.195$ \quad c) $0.0015$
   fehler:
@@ -103,14 +103,14 @@ aufgaben:
   raum: 2
   aufgabe: |
     Berechnen Sie im Kopf.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $0.63 \cdot 10$
       \part $0.63 \geteilt 10$
       \part $4.5 \cdot 1000$
       \part $7 \geteilt 100$
       \part $0.2 \cdot 100$
       \part $56 \geteilt 1000$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $6.3$ \quad b) $0.063$ \quad c) $4500$ \quad d) $0.07$ \quad e) $20$ \quad f) $0.056$
   fehler:
@@ -138,11 +138,11 @@ aufgaben:
   raum: 1.5
   aufgabe: |
     Ergänzen Sie.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $\kaestchen \cdot 100 = 47$
       \part $\kaestchen \geteilt 10 = 0.08$
       \part $3.6 \cdot \kaestchen = 3600$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $0.47$ \quad b) $0.8$ \quad c) $1000$
 
@@ -195,14 +195,14 @@ aufgaben:
   raum: 2
   aufgabe: |
     Runden Sie auf die angegebene Stelle.
-    \begin{multicols}{2}\begin{parts}
+    \begin{teile}(2)
       \part $4.367$ auf Zehntel
       \part $12.849$ auf Hundertstel
       \part $0.0752$ auf Hundertstel
       \part $6.95$ auf Zehntel
       \part $38\,512$ auf Tausender
       \part $0.996$ auf Hundertstel
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $4.4$ \quad b) $12.85$ \quad c) $0.08$ \quad d) $7.0$ \quad e) $39\,000$ \quad f) $1.00$
   fehler:
@@ -218,12 +218,12 @@ aufgaben:
   raum: 1
   aufgabe: |
     Runden Sie auf Einer.
-    \begin{multicols}{4}\begin{parts}
+    \begin{teile}(4)
       \part $2.5$
       \part $9.49$
       \part $99.5$
       \part $0.49$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $3$ \quad b) $9$ \quad c) $100$ \quad d) $0$
 
@@ -249,11 +249,11 @@ aufgaben:
   raum: 2
   aufgabe: |
     Überschlagen Sie. Schreiben Sie die gerundete Rechnung auf.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $4.85 \cdot 19.6$
       \part $302 \geteilt 5.9$
       \part $0.198 \cdot 51$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $5 \cdot 20 = 100$ \quad b) $300 \geteilt 6 = 50$ \quad c) $0.2 \cdot 50 = 10$
 
@@ -358,12 +358,12 @@ aufgaben:
   raum: 1.5
   aufgabe: |
     Schreiben Sie als Dezimalzahl.
-    \begin{multicols}{4}\begin{parts}
+    \begin{teile}(4)
       \part $10^4$
       \part $10^{-3}$
       \part $4.2 \cdot 10^3$
       \part $7 \cdot 10^{-2}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $10\,000$ \quad b) $0.001$ \quad c) $4200$ \quad d) $0.07$
   fehler:
@@ -377,12 +377,12 @@ aufgaben:
   raum: 1.5
   aufgabe: |
     Schreiben Sie in wissenschaftlicher Schreibweise.
-    \begin{multicols}{4}\begin{parts}
+    \begin{teile}(4)
       \part $56\,000\,000$
       \part $0.00083$
       \part $900$
       \part $0.5$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $5.6 \cdot 10^7$ \quad b) $8.3 \cdot 10^{-4}$ \quad c) $9 \cdot 10^2$ \quad d) $5 \cdot 10^{-1}$
 
@@ -393,11 +393,11 @@ aufgaben:
   raum: 2
   aufgabe: |
     Ist das die wissenschaftliche Schreibweise? Wenn nicht, korrigieren Sie.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $34 \cdot 10^5$
       \part $0.7 \cdot 10^{-2}$
       \part $2.5 \cdot 10^{-3}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) nein: $3.4 \cdot 10^6$ \quad b) nein: $7 \cdot 10^{-3}$ \quad c) ja
 
@@ -408,12 +408,12 @@ aufgaben:
   raum: 2.5
   aufgabe: |
     Berechnen Sie. Geben Sie das Ergebnis in wissenschaftlicher Schreibweise an.
-    \begin{multicols}{2}\begin{parts}
+    \begin{teile}(2)
       \part $(3 \cdot 10^4) \cdot (2 \cdot 10^5)$
       \part $(5 \cdot 10^3) \cdot (4 \cdot 10^{-1})$
       \part $10^8 \geteilt 10^3$
       \part $(8 \cdot 10^6) \geteilt (2 \cdot 10^2)$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $6 \cdot 10^9$ \quad b) $2 \cdot 10^3$ \quad c) $10^5$ \quad d) $4 \cdot 10^4$
   fehler:

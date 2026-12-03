@@ -1,0 +1,389 @@
+# ===========================================================================
+# Strang 9: Sprache und Mathematik
+# ---------------------------------------------------------------------------
+# Felder:  9A Texte verstehen, Beziehungen lesen   9B Sachaufgaben in einer
+#          oder mehreren Rechnungen   9C Sachaufgaben mit Gleichungen
+# Aufbau einer Aufgabe: siehe Seite «Mitwirken» oder SPEC.md, Abschnitt 6
+# ===========================================================================
+strang: 9
+titel: Sprache und Mathematik
+aufgaben:
+
+# ---------------------------------------------------------------- 9A ------
+- id: 9A-01
+  stufe: 1
+  typ: Text
+  modul: "9.1"
+  raum: 2
+  aufgabe: |
+    \begin{parts}
+      \part Lars hat viermal so viele Briefmarken wie Ida. Ida hat $15$. Wie
+            viele hat Lars?
+      \part Tom hat $42$ Karten. Das sind sechsmal so viele wie Eva hat. Wie
+            viele Karten hat Eva?
+    \end{parts}
+  loesung: |
+    a) $60$ \quad b) $7$
+  fehler:
+    - antwort: '$252$ bei b)'
+      hinweis: '«sechsmal» heisst hier nicht multiplizieren: Tom hat mehr, also hat Eva weniger. Werkzeugkasten S2.'
+
+- id: 9A-02
+  stufe: 2
+  typ: Text
+  modul: "9.1"
+  raum: 1.5
+  aufgabe: |
+    Ein Pullover kostet CHF $12$ weniger als eine Jacke. Der Pullover kostet
+    CHF $45$. Was kostet die Jacke?
+  loesung: |
+    CHF $57$
+  fehler:
+    - antwort: 'CHF $33$'
+      hinweis: 'Das Wort «weniger» verleitet zum Subtrahieren. Die Jacke ist teurer als der Pullover. Modul 9.2, Beispiel 2.'
+
+- id: 9A-03
+  stufe: 2
+  typ: Verständnis
+  modul: "9.1"
+  raum: 2
+  aufgabe: |
+    Streichen Sie die Angaben, die Sie nicht brauchen, und lösen Sie.
+
+    Ein Bus mit $52$ Sitzplätzen fährt um 7:15 Uhr ab. $38$ Personen steigen
+    ein. An der nächsten Haltestelle steigen $9$ Personen aus und $14$ ein. Wie
+    viele Personen sind jetzt im Bus?
+  loesung: |
+    $38 - 9 + 14 = 43$ Personen. Überflüssig: $52$ Sitzplätze, 7:15 Uhr.
+
+- id: 9A-04
+  stufe: 2
+  typ: Verständnis
+  modul: "9.1"
+  raum: 2
+  aufgabe: |
+    Formulieren Sie eine passende Frage und beantworten Sie sie.
+
+    Ein Kilo Kirschen kostet CHF $9.60$. Lena kauft $750$\,g.
+  loesung: |
+    z.\,B.\ «Wie viel bezahlt Lena?» \ $0.75 \cdot 9.60 = 7.20$, also CHF $7.20$
+
+- id: 9A-05
+  stufe: 1
+  typ: Text
+  modul: "9.1"
+  raum: 1.5
+  aufgabe: |
+    Ein Zug hat $8$ Wagen mit je $64$ Sitzplätzen. $350$ Plätze sind besetzt.
+    Wie viele Plätze sind noch frei?
+  loesung: |
+    $8 \cdot 64 - 350 = 162$ Plätze
+
+- id: 9A-06
+  stufe: 3
+  typ: Verständnis
+  modul: "9.1"
+  raum: 2
+  aufgabe: |
+    Auf einem Schiff sind $26$ Schafe und $10$ Ziegen. Wie alt ist der
+    Kapitän?
+  loesung: |
+    Die Frage lässt sich mit diesen Angaben nicht beantworten. Wer $36$
+    antwortet, rechnet mit den Zahlen, ohne den Text zu verstehen.
+  weg: |
+    Diese «Kapitänsaufgabe» ist ein Klassiker der Forschung: Viele Kinder und
+    Jugendliche geben eine Zahl an, weil sie gelernt haben, dass jede
+    Textaufgabe eine Rechnung verlangt. Gut für ein Gespräch über Sinn und
+    Unsinn von Textaufgaben.
+
+- id: 9A-07
+  stufe: 2
+  typ: Fehlersuche
+  modul: "9.1"
+  raum: 1.5
+  aufgabe: |
+    «Sara hat dreimal so viele Sticker wie Ben. Sara hat $18$ Sticker.» Jan
+    rechnet: Ben hat $3 \cdot 18 = 54$ Sticker. Was ist falsch?
+  loesung: |
+    Sara hat mehr als Ben, also hat Ben $18 \geteilt 3 = 6$ Sticker. Jan hat
+    nach dem Signalwort «dreimal» multipliziert.
+
+- id: 9A-08
+  stufe: 2
+  typ: Text
+  modul: "9.1"
+  raum: 1.5
+  aufgabe: |
+    Ein Film beginnt um 19:40 Uhr und dauert $2$\,h $35$\,min. Wann ist er zu
+    Ende?
+  loesung: |
+    22:15 Uhr
+
+- id: 9A-09
+  stufe: 1
+  typ: Check
+  modul: "9.1"
+  raum: 1.5
+  aufgabe: |
+    Eine Flasche Saft kostet CHF $2$ mehr als eine Flasche Wasser. Der Saft
+    kostet CHF $3.50$. Was kostet das Wasser?
+  loesung: |
+    CHF $1.50$
+
+- id: 9A-10
+  stufe: 2
+  typ: Verständnis
+  modul: "9.1"
+  raum: 1.5
+  aufgabe: |
+    Eine Pizza kostet CHF $18$. Wie viel bezahlen $4$ Personen zusammen? Kann
+    man die Frage beantworten? Welche Angabe fehlt?
+  loesung: |
+    Nein: Es fehlt, wie viele Pizzas die vier Personen bestellen.
+
+# ---------------------------------------------------------------- 9B ------
+- id: 9B-01
+  stufe: 1
+  typ: Routine
+  modul: "9.1"
+  raum: 2
+  aufgabe: |
+    Schreiben Sie als \textbf{eine} Rechnung und berechnen Sie.
+    \begin{parts}
+      \part die Summe von $18$ und $7$, multipliziert mit $3$
+      \part das Doppelte von $9$, vermindert um $4$
+      \part der Quotient von $56$ und $8$, vergrössert um $5$
+    \end{parts}
+  loesung: |
+    a) $(18 + 7) \cdot 3 = 75$ \quad b) $2 \cdot 9 - 4 = 14$ \quad
+    c) $56 \geteilt 8 + 5 = 12$
+
+- id: 9B-02
+  stufe: 2
+  typ: Text
+  modul: "9.1"
+  raum: 2
+  aufgabe: |
+    $24$ Schülerinnen und Schüler fahren in den Zoo. Das Zugbillett kostet pro
+    Person CHF $12.50$, der Eintritt CHF $8$. Die Lehrpersonen fahren gratis.
+    Schreiben Sie eine Rechnung für die Gesamtkosten und berechnen Sie sie.
+  loesung: |
+    $24 \cdot (12.50 + 8) = 492$, also CHF $492$
+
+- id: 9B-03
+  stufe: 2
+  typ: Text
+  modul: "9.1"
+  raum: 1.5
+  aufgabe: |
+    Jonas joggt $7.5$\,km in $30$ Minuten. Wie hoch ist seine
+    Durchschnittsgeschwindigkeit in km/h?
+  loesung: |
+    $7.5 \geteilt 0.5 = 15$\,km/h
+
+- id: 9B-04
+  stufe: 2
+  typ: Text
+  modul: "9.1"
+  raum: 2
+  aufgabe: |
+    Ein Zimmer ist $5$\,m lang und $4$\,m breit. Ein Teppich kostet CHF $35$
+    pro m$^2$. Was kostet ein Teppich für das ganze Zimmer?
+  loesung: |
+    $5 \cdot 4 \cdot 35 = 700$, also CHF $700$
+
+- id: 9B-05
+  stufe: 3
+  typ: Text
+  modul: "9.1"
+  raum: 2.5
+  aufgabe: |
+    Lea hat in vier Prüfungen die Noten $4.5$, $5$, $3.5$ und $5.5$.
+    \begin{parts}
+      \part Wie hoch ist ihr Durchschnitt?
+      \part Welche Note braucht sie in der fünften Prüfung, damit der
+            Durchschnitt $4.8$ beträgt?
+    \end{parts}
+  loesung: |
+    a) $18.5 \geteilt 4 = 4.625$ \quad b) $5 \cdot 4.8 = 24$, \ $24 - 18.5 = 5.5$
+
+- id: 9B-06
+  stufe: 2
+  typ: Verständnis
+  modul: "9.1"
+  raum: 1.5
+  aufgabe: |
+    Welcher Text passt zur Rechnung $3 \cdot (12 + 2)$?
+    \begin{parts}
+      \part Drei Kinder bekommen je CHF $12$, und eines bekommt CHF $2$ mehr.
+      \part Drei Kinder bekommen je CHF $12$ Taschengeld und CHF $2$ für den Bus.
+      \part Ein Kind bekommt dreimal CHF $12$ und dann noch CHF $2$.
+    \end{parts}
+  loesung: |
+    b) \ (a) wäre $3 \cdot 12 + 2$, c) wäre ebenfalls $3 \cdot 12 + 2$)
+
+- id: 9B-07
+  stufe: 2
+  typ: Fehlersuche
+  modul: "9.1"
+  raum: 1.5
+  aufgabe: |
+    Ein Garten ist $12$\,m lang und $800$\,cm breit. Mia rechnet: Fläche
+    $= 12 \cdot 800 = 9600$\,m$^2$. Was ist falsch?
+  loesung: |
+    Die Einheiten passen nicht zusammen. $800$\,cm $= 8$\,m, Fläche
+    $12 \cdot 8 = 96$\,m$^2$.
+
+- id: 9B-08
+  stufe: 3
+  typ: Text
+  modul: "9.1"
+  raum: 2.5
+  aufgabe: |
+    Eine Dusche verbraucht $12$ Liter Wasser pro Minute. Luca duscht $5$-mal pro
+    Woche je $8$ Minuten. Wie viel Wasser ist das in einem Jahr ($52$ Wochen)?
+    Geben Sie das Ergebnis auch in m$^3$ an.
+  loesung: |
+    $12 \cdot 8 \cdot 5 \cdot 52 = 24\,960$ Liter $\approx 25$\,m$^3$
+
+- id: 9B-09
+  stufe: 1
+  typ: Check
+  modul: "9.1"
+  raum: 1.5
+  aufgabe: |
+    Schreiben Sie als eine Rechnung: die Differenz von $50$ und $14$, geteilt
+    durch $4$.
+  loesung: |
+    $(50 - 14) \geteilt 4 = 9$
+
+- id: 9B-10
+  stufe: 3
+  typ: Text
+  modul: "9.1"
+  raum: 2.5
+  aufgabe: |
+    Ein Auto braucht $6.5$ Liter Benzin auf $100$\,km. Ein Liter kostet CHF
+    $1.85$. Was kostet das Benzin für eine Fahrt von $240$\,km?
+  loesung: |
+    $2.4 \cdot 6.5 = 15.6$ Liter; \ $15.6 \cdot 1.85 \approx 28.86$, also etwa
+    CHF $28.85$
+
+# ---------------------------------------------------------------- 9C ------
+- id: 9C-01
+  stufe: 1
+  typ: Text
+  modul: "9.2"
+  raum: 2
+  aufgabe: |
+    Das Vierfache einer Zahl, vermindert um $7$, ergibt $25$. Stellen Sie eine
+    Gleichung auf und bestimmen Sie die Zahl.
+  loesung: |
+    $4x - 7 = 25$, \ $x = 8$
+
+- id: 9C-02
+  stufe: 2
+  typ: Text
+  modul: "9.2"
+  raum: 2.5
+  aufgabe: |
+    Ein Vater ist $28$ Jahre älter als sein Sohn. Zusammen sind sie $52$ Jahre
+    alt. Wie alt sind die beiden?
+  loesung: |
+    $x + (x + 28) = 52$, \ $x = 12$: Sohn $12$, Vater $40$ Jahre
+
+- id: 9C-03
+  stufe: 2
+  typ: Text
+  modul: "9.2"
+  raum: 2.5
+  aufgabe: |
+    Ein Rechteck hat einen Umfang von $40$\,cm. Es ist $4$\,cm länger als breit.
+    Wie lang sind die Seiten?
+  loesung: |
+    $2b + 2 \cdot (b + 4) = 40$, \ $b = 8$: Breite $8$\,cm, Länge $12$\,cm
+
+- id: 9C-04
+  stufe: 2
+  typ: Text
+  modul: "9.2"
+  raum: 2.5
+  aufgabe: |
+    Ein Eintritt kostet für Erwachsene CHF $18$ und für Kinder CHF $11$. Eine
+    Familie mit $2$ Erwachsenen bezahlt CHF $80$. Wie viele Kinder sind dabei?
+  loesung: |
+    $2 \cdot 18 + 11x = 80$, \ $x = 4$ Kinder
+
+- id: 9C-05
+  stufe: 3
+  typ: Text
+  modul: "9.2"
+  raum: 3
+  aufgabe: |
+    Drei Geschwister teilen CHF $210$. Bea bekommt doppelt so viel wie Andi,
+    Chris CHF $30$ mehr als Andi. Wie viel bekommt jedes?
+  loesung: |
+    $a + 2a + (a + 30) = 210$, \ $4a = 180$, \ $a = 45$: Andi CHF $45$, Bea CHF
+    $90$, Chris CHF $75$
+
+- id: 9C-06
+  stufe: 3
+  typ: Text
+  modul: "9.2"
+  raum: 2
+  aufgabe: |
+    Die Summe von drei aufeinanderfolgenden geraden Zahlen ist $78$. Welche
+    Zahlen sind es?
+  loesung: |
+    $x + (x + 2) + (x + 4) = 78$, \ $x = 24$: $24$, $26$, $28$
+
+- id: 9C-07
+  stufe: 2
+  typ: Verständnis
+  modul: "9.2"
+  raum: 1.5
+  aufgabe: |
+    «Lisa hat CHF $7$ mehr als Mia. Zusammen haben sie CHF $45$.» Welche
+    Gleichung passt? ($m$: Betrag von Mia in CHF)
+    \begin{center}
+    \wahl{$m + 7 = 45$}\quad \wahlr{$m + (m + 7) = 45$}\quad
+    \wahl{$7m = 45$}\quad \wahl{$m - 7 = 45$}
+    \end{center}
+  loesung: |
+    $m + (m + 7) = 45$; \ Mia hat CHF $19$, Lisa CHF $26$
+
+- id: 9C-08
+  stufe: 2
+  typ: Fehlersuche
+  modul: "9.2"
+  raum: 2
+  aufgabe: |
+    «Ein Stift und ein Heft kosten zusammen CHF $4.40$. Das Heft kostet CHF
+    $1.20$ mehr als der Stift.» Jonas sagt: «Der Stift kostet CHF $3.20$.»
+    Prüfen Sie im Text und lösen Sie richtig.
+  loesung: |
+    Dann würde das Heft CHF $4.40$ kosten, zusammen CHF $7.60$. Richtig:
+    $s + (s + 1.20) = 4.40$, \ $s = 1.60$: Stift CHF $1.60$, Heft CHF $2.80$.
+
+- id: 9C-09
+  stufe: 3
+  typ: Text
+  modul: "9.2"
+  raum: 2.5
+  aufgabe: |
+    Lea erhält auf einen Mantel $20\,\%$ Rabatt und löst danach einen Gutschein
+    über CHF $50$ ein. Sie bezahlt noch CHF $190$. Was kostete der Mantel
+    ursprünglich?
+  loesung: |
+    $0.8x - 50 = 190$, \ $x = 300$: CHF $300$
+
+- id: 9C-10
+  stufe: 1
+  typ: Check
+  modul: "9.2"
+  raum: 2
+  aufgabe: |
+    Nina ist $6$ Jahre älter als Tom. Zusammen sind sie $30$. Wie alt ist Tom?
+    Notieren Sie Variable, Gleichung und Antwortsatz.
+  loesung: |
+    $t$: Alter von Tom; $t + (t + 6) = 30$, $t = 12$. Tom ist $12$ Jahre alt.

@@ -29,10 +29,10 @@ aufgaben:
   raum: 2
   aufgabe: |
     Kürzen Sie so weit wie möglich.
-    \begin{multicols}{4}\begin{parts}
+    \begin{teile}(4)
       \part $\dfrac{6}{8}$ \part $\dfrac{15}{25}$
       \part $\dfrac{12}{36}$ \part $\dfrac{18}{24}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $\frac{3}{4}$ \quad b) $\frac{3}{5}$ \quad c) $\frac{1}{3}$ \quad
     d) $\frac{3}{4}$
@@ -59,11 +59,11 @@ aufgaben:
   aufgabe: |
     Welcher Bruch ist grösser? Entscheiden Sie, \textbf{ohne} die Brüche
     gleichnamig zu machen, und begründen Sie.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $\dfrac{4}{7}$ oder $\dfrac{4}{9}$
       \part $\dfrac{5}{6}$ oder $\dfrac{6}{7}$
       \part $\dfrac{7}{12}$ oder $\dfrac{1}{2}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $\frac{4}{7}$ \quad b) $\frac{6}{7}$ \quad c) $\frac{7}{12}$
   weg: |
@@ -132,6 +132,33 @@ aufgaben:
   loesung: |
     a) $\frac{2}{3}$ \quad b) $20$ \quad c) $\frac{4}{5}$
 
+- id: 3A-09
+  stufe: 2
+  typ: Routine
+  modul: "3.1"
+  raum: 1.5
+  aufgabe: |
+    Berechnen Sie.
+    \begin{teile}(3)
+      \part $\frac{2}{3}$ von $24$
+      \part $\frac{3}{5}$ von $40$
+      \part $\frac{5}{4}$ von $20$
+    \end{teile}
+  loesung: |
+    a) $16$ \quad b) $24$ \quad c) $25$
+
+- id: 3A-10
+  stufe: 3
+  typ: Verständnis
+  modul: "3.1"
+  raum: 2
+  aufgabe: |
+    Welcher Bruch liegt genau in der Mitte zwischen $\frac{1}{3}$ und
+    $\frac{1}{2}$? Tipp: Machen Sie die beiden Brüche zuerst gleichnamig.
+  loesung: |
+    $\frac{1}{3} = \frac{4}{12}$, $\frac{1}{2} = \frac{6}{12}$, also
+    $\frac{5}{12}$
+
 # ---------------------------------------------------------------- 3B ------
 - id: 3B-01
   stufe: 1
@@ -140,11 +167,11 @@ aufgaben:
   raum: 2
   aufgabe: |
     Berechnen Sie und kürzen Sie, falls möglich.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $\dfrac{2}{7} + \dfrac{3}{7}$
       \part $\dfrac{5}{9} - \dfrac{2}{9}$
       \part $\dfrac{3}{10} + \dfrac{9}{10}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $\frac{5}{7}$ \quad b) $\frac{1}{3}$ \quad c) $\frac{6}{5}$
   fehler:
@@ -158,11 +185,11 @@ aufgaben:
   raum: 2.5
   aufgabe: |
     Berechnen Sie und kürzen Sie, falls möglich.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $\dfrac{1}{2} + \dfrac{1}{3}$
       \part $\dfrac{3}{4} - \dfrac{1}{6}$
       \part $\dfrac{2}{5} + \dfrac{1}{10}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $\frac{5}{6}$ \quad b) $\frac{7}{12}$ \quad c) $\frac{1}{2}$
   fehler:
@@ -177,11 +204,11 @@ aufgaben:
   raum: 3
   aufgabe: |
     Berechnen Sie und kürzen Sie, falls möglich.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $\dfrac{2}{5} + \dfrac{1}{3}$
       \part $\dfrac{5}{6} - \dfrac{3}{8}$
       \part $\dfrac{1}{4} + \dfrac{1}{6} - \dfrac{1}{3}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $\frac{11}{15}$ \quad b) $\frac{11}{24}$ \quad c) $\frac{1}{12}$
   weg: |
@@ -199,11 +226,11 @@ aufgaben:
   raum: 2.5
   aufgabe: |
     Berechnen Sie und kürzen Sie, falls möglich.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $\dfrac{2}{3} \cdot \dfrac{3}{5}$
       \part $4 \cdot \dfrac{3}{8}$
       \part $\dfrac{5}{6} \cdot \dfrac{9}{10}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $\frac{2}{5}$ \quad b) $\frac{3}{2}$ \quad c) $\frac{3}{4}$
   fehler:
@@ -217,11 +244,11 @@ aufgaben:
   raum: 2.5
   aufgabe: |
     Berechnen Sie.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $\dfrac{3}{4} \geteilt \dfrac{3}{8}$
       \part $\dfrac{2}{5} \geteilt 4$
       \part $6 \geteilt \dfrac{3}{4}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $2$ \quad b) $\frac{1}{10}$ \quad c) $8$
   fehler:
@@ -237,10 +264,10 @@ aufgaben:
   raum: 3
   aufgabe: |
     Vereinfachen Sie die Doppelbrüche.
-    \begin{multicols}{2}\begin{parts}
+    \begin{teile}(2)
       \part $\dfrac{\;\frac{2}{3}\;}{\;\frac{4}{9}\;}$
       \part $\dfrac{\;\frac{1}{2} + \frac{1}{3}\;}{\;\frac{1}{6}\;}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $\frac{3}{2}$ \quad b) $5$
   weg: |
@@ -282,13 +309,37 @@ aufgaben:
   raum: 3
   aufgabe: |
     Berechnen Sie und kürzen Sie, falls möglich.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $\dfrac{2}{5} + \dfrac{1}{6}$
       \part $\dfrac{7}{9} \cdot \dfrac{3}{14}$
       \part $\dfrac{2}{3} \geteilt \dfrac{5}{6}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $\frac{17}{30}$ \quad b) $\frac{1}{6}$ \quad c) $\frac{4}{5}$
+
+- id: 3B-10
+  stufe: 2
+  typ: Text
+  modul: "3.2"
+  raum: 2
+  aufgabe: |
+    Ein Glas fasst $\frac{3}{10}$ Liter. Wie viele Gläser kann man mit
+    $\frac{3}{2}$ Litern füllen?
+  loesung: |
+    $\frac{3}{2} \geteilt \frac{3}{10} = \frac{3}{2} \cdot \frac{10}{3} = 5$ Gläser
+
+- id: 3B-11
+  stufe: 2
+  typ: Fehlersuche
+  modul: "3.2"
+  raum: 1.5
+  aufgabe: |
+    Ben rechnet: \ $\dfrac{3}{4} \geteilt 2 = \dfrac{3}{2}$. \ Was ist falsch?
+    Prüfen Sie mit einer Überlegung.
+  loesung: |
+    Die Hälfte von $\frac{3}{4}$ ist kleiner als $\frac{3}{4}$, aber
+    $\frac{3}{2}$ ist grösser. Richtig: $\frac{3}{4} \cdot \frac{1}{2} =
+    \frac{3}{8}$.
 
 # ---------------------------------------------------------------- 3C ------
 - id: 3C-01
@@ -299,11 +350,11 @@ aufgaben:
   raum: 3
   aufgabe: |
     Fassen Sie zusammen und vereinfachen Sie.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $\dfrac{a}{3} + \dfrac{b}{4}$
       \part $\dfrac{x}{6} - \dfrac{x}{8}$
       \part $\dfrac{2}{x} + \dfrac{3}{x}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $\frac{4a + 3b}{12}$ \quad b) $\frac{x}{24}$ \quad c) $\frac{5}{x}$
   weg: |
@@ -321,11 +372,11 @@ aufgaben:
   raum: 2
   aufgabe: |
     Kürzen Sie so weit wie möglich.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $\dfrac{6a}{9}$
       \part $\dfrac{4x}{8x}$
       \part $\dfrac{15ab}{5b}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $\frac{2a}{3}$ \quad b) $\frac{1}{2}$ \quad c) $3a$
 
@@ -336,11 +387,11 @@ aufgaben:
   raum: 2.5
   aufgabe: |
     Berechnen Sie und kürzen Sie so weit wie möglich.
-    \begin{multicols}{3}\begin{parts}
+    \begin{teile}(3)
       \part $\dfrac{a}{b} \cdot \dfrac{b}{c}$
       \part $\dfrac{3x}{4} \cdot \dfrac{2}{x}$
       \part $\dfrac{2a}{5} \geteilt \dfrac{4a}{15}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $\frac{a}{c}$ \quad b) $\frac{3}{2}$ \quad c) $\frac{3}{2}$
 
@@ -365,7 +416,7 @@ aufgaben:
     das nicht so. Zahlenprobe bei a): Für $x = 5$ ist links $2$, rechts $6$.
   fehler:
     - antwort: 'a) oder d) als richtig angekreuzt'
-      hinweis: 'Aus Summen darf nicht gekürzt werden. Zahlenprobe machen. Modul 3.2.'
+      hinweis: 'Aus Summen darf nicht gekürzt werden. Zahlenprobe machen. Modul 3.4.'
 
 - id: 3C-05
   stufe: 3
@@ -374,10 +425,10 @@ aufgaben:
   raum: 3
   aufgabe: |
     Fassen Sie zusammen.
-    \begin{multicols}{2}\begin{parts}
+    \begin{teile}(2)
       \part $\dfrac{1}{x} + \dfrac{1}{2x}$
       \part $\dfrac{x}{2} + \dfrac{x + 1}{3}$
-    \end{parts}\end{multicols}
+    \end{teile}
   loesung: |
     a) $\frac{3}{2x}$ \quad b) $\frac{5x + 2}{6}$
   weg: |
@@ -406,10 +457,55 @@ aufgaben:
   raum: 3
   aufgabe: |
     Vereinfachen Sie.
-    \begin{multicols}{3}\begin{parts}
-      \part $\dfrac{x}{2} + \dfrac{x}{5}$
-      \part $\dfrac{4a}{6}$
-      \part $\dfrac{3}{a} \cdot \dfrac{a}{9}$
-    \end{parts}\end{multicols}
+    \begin{teile}(3)
+      \part $\dfrac{x}{2} + \dfrac{x}{7}$
+      \part $\dfrac{10a}{15}$
+      \part $\dfrac{2}{a} \cdot \dfrac{a}{8}$
+    \end{teile}
   loesung: |
-    a) $\frac{7x}{10}$ \quad b) $\frac{2a}{3}$ \quad c) $\frac{1}{3}$
+    a) $\frac{9x}{14}$ \quad b) $\frac{2a}{3}$ \quad c) $\frac{1}{4}$
+
+- id: 3C-08
+  stufe: 2
+  typ: Umkehrung
+  modul: "3.4"
+  raum: 1.5
+  aufgabe: |
+    Ergänzen Sie.
+    \begin{teile}(3)
+      \part $\dfrac{a}{4} = \dfrac{\kaestchen}{12}$
+      \part $\dfrac{2}{x} = \dfrac{6}{\kaestchen}$
+      \part $\dfrac{3}{y} = \dfrac{\kaestchen}{y^2}$
+    \end{teile}
+  loesung: |
+    a) $3a$ \quad b) $3x$ \quad c) $3y$
+
+- id: 3C-09
+  stufe: 2
+  typ: Verständnis
+  modul: "3.4"
+  raum: 1.5
+  aufgabe: |
+    Für welche Zahl ist der Term nicht definiert?
+    \begin{teile}(3)
+      \part $\dfrac{5}{x - 3}$
+      \part $\dfrac{1}{2x}$
+      \part $\dfrac{x}{x + 4}$
+    \end{teile}
+  loesung: |
+    a) $x = 3$ \quad b) $x = 0$ \quad c) $x = -4$ \ (dort wäre der Nenner $0$)
+
+- id: 3C-10
+  stufe: 3
+  typ: Verständnis
+  modul: "3.4"
+  raum: 2
+  aufgabe: |
+    Richtig oder falsch? Prüfen Sie mit Zahlen.
+    \begin{teile}(3)
+      \part $\dfrac{a}{2} + \dfrac{a}{2} = a$
+      \part $\dfrac{a}{2} + \dfrac{b}{2} = \dfrac{a + b}{4}$
+      \part $\dfrac{a}{b} \cdot \dfrac{b}{a} = 1$
+    \end{teile}
+  loesung: |
+    a) richtig \quad b) falsch: $\frac{a + b}{2}$ \quad c) richtig (für $a, b \neq 0$)

@@ -26,6 +26,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape  # noqa: E40
 import blaetter  # noqa: E402
 import daten  # noqa: E402
 import latex  # noqa: E402
+import ueberschneidung  # noqa: E402
 
 REPO = daten.REPO
 HIER = Path(__file__).resolve().parent
@@ -186,6 +187,8 @@ def main():
         sys.exit(f"{len(d.fehler)} Fehler in den Daten. Nichts gebaut.")
     print(f"Daten in Ordnung: {len(d.module)} Module im Katalog, "
           f"{sum(1 for m in d.module.values() if m.datei)} mit Datei, {len(d.aufgaben)} Aufgaben.")
+    for h in ueberschneidung.pruefe(d.aufgaben):
+        print(f"Hinweis: wie in der Standortbestimmung: {h}")
     if args.pruefen:
         return
 

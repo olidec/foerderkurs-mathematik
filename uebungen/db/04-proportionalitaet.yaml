@@ -1,0 +1,434 @@
+# ===========================================================================
+# Strang 4: Proportionalität und Prozent
+# ---------------------------------------------------------------------------
+# Felder:  4A multiplikativ denken, Dreisatz   4B Prozentrechnen
+#          4C Wachstumsfaktor, umgekehrt proportional
+# Aufbau einer Aufgabe: siehe Seite «Mitwirken» oder SPEC.md, Abschnitt 6
+# ===========================================================================
+strang: 4
+titel: Proportionalität und Prozent
+aufgaben:
+
+# ---------------------------------------------------------------- 4A ------
+- id: 4A-01
+  stufe: 1
+  typ: Routine
+  modul: "4.1"
+  raum: 3
+  aufgabe: |
+    Berechnen Sie.
+    \begin{parts}
+      \part $4$ Brötchen kosten CHF $3.60$. Was kosten $7$ Brötchen?
+      \part $2$\,kg Äpfel kosten CHF $5.80$. Was kosten $5$\,kg?
+      \part $8$ Liter Benzin kosten CHF $14.80$. Was kosten $3$ Liter?
+    \end{parts}
+  loesung: |
+    a) CHF $6.30$ \quad b) CHF $14.50$ \quad c) CHF $5.55$
+
+- id: 4A-02
+  stufe: 1
+  typ: Routine
+  modul: "4.1"
+  raum: 1
+  aufgabe: |
+    Für einen Kuchen braucht man pro $2$ Personen $150$\,g Mehl. Ergänzen Sie.
+    \begin{center}
+    \renewcommand{\arraystretch}{1.5}
+    \begin{tabular}{|l|c|c|c|c|c|}
+      \hline
+      Personen & $2$ & $4$ & $6$ & $10$ & \hspace{1cm} \\ \hline
+      Mehl (g) & $150$ & \hspace{1cm} & \hspace{1cm} & \hspace{1cm} & $1200$ \\ \hline
+    \end{tabular}
+    \end{center}
+  loesung: |
+    $300$\,g, \ $450$\,g, \ $750$\,g; \ $1200$\,g reichen für $16$ Personen
+
+- id: 4A-03
+  stufe: 2
+  typ: Verständnis
+  modul: "4.1"
+  raum: 2
+  aufgabe: |
+    Proportional oder nicht? Begründen Sie kurz.
+    \begin{parts}
+      \part Anzahl Kinokarten und Gesamtpreis
+      \part Seitenlänge eines Quadrats und seine Fläche
+      \part Volumen von Wasser (in Litern) und seine Masse (in kg)
+      \part Anzahl Personen, die ein Zimmer streichen, und die Dauer
+    \end{parts}
+  loesung: |
+    a) ja \quad b) nein (doppelte Seite, vierfache Fläche) \quad c) ja \quad
+    d) nein (mehr Personen, kürzere Zeit)
+
+- id: 4A-04
+  stufe: 2
+  typ: Fehlersuche
+  modul: "4.1"
+  raum: 2
+  aufgabe: |
+    Für $4$ Personen braucht ein Rezept $3$ Eier. Jonas rechnet für $10$
+    Personen: «$6$ Personen mehr, also $6$ Eier mehr: $9$ Eier.» Was ist falsch?
+    Wie viele Eier braucht es?
+  loesung: |
+    Jonas denkt additiv. Pro Person $\frac{3}{4}$ Ei, für $10$ Personen
+    $7.5$, also etwa $8$ Eier.
+  fehler:
+    - antwort: '$9$'
+      hinweis: 'Additives Denken: Es geht nicht um «wie viele mehr», sondern um «wie viel Mal so viel». Modul 4.1, Beispiel 1.'
+
+- id: 4A-05
+  stufe: 2
+  typ: Text
+  modul: "4.1"
+  raum: 2
+  aufgabe: |
+    Eine Velofahrerin fährt gleichmässig. In $15$ Minuten legt sie $4$\,km
+    zurück. Wie weit kommt sie in $1$ Stunde und $15$ Minuten?
+  loesung: |
+    $75$ Minuten sind $5$-mal $15$ Minuten: $5 \cdot 4 = 20$\,km
+
+- id: 4A-06
+  stufe: 2
+  typ: Umkehrung
+  modul: "4.1"
+  raum: 2
+  aufgabe: |
+    Ein Drucker druckt $18$ Seiten in $45$ Sekunden. Wie lange braucht er für
+    $30$ Seiten?
+  loesung: |
+    $1$ Seite: $2.5$\,s; \ $30$ Seiten: $75$\,s $= 1$\,min $15$\,s
+
+- id: 4A-07
+  stufe: 3
+  typ: Text
+  modul: "4.1"
+  raum: 2.5
+  aufgabe: |
+    Für $1$ Euro bekommt man CHF $0.94$.
+    \begin{parts}
+      \part Wie viele Franken sind $50$ Euro?
+      \part Wie viele Euro bekommt man für CHF $75.20$?
+    \end{parts}
+  loesung: |
+    a) CHF $47$ \quad b) $75.20 \geteilt 0.94 = 80$ Euro
+
+- id: 4A-08
+  stufe: 2
+  typ: Verständnis
+  modul: "4.1"
+  raum: 2
+  aufgabe: |
+    Sirup wird im Verhältnis $1 : 7$ gemischt ($1$ Teil Sirup, $7$ Teile
+    Wasser). Wie viel Sirup braucht man für $2$ Liter Getränk?
+  loesung: |
+    $2$ Liter sind $8$ Teile, $1$ Teil ist $0.25$ Liter Sirup.
+  fehler:
+    - antwort: '$\frac{2}{7}$ Liter'
+      hinweis: 'Das Getränk besteht aus $1 + 7 = 8$ Teilen, nicht aus $7$.'
+
+- id: 4A-09
+  stufe: 3
+  typ: Text
+  modul: "4.1"
+  raum: 2.5
+  aufgabe: |
+    Packung A: $750$\,g Müesli für CHF $4.20$. Packung B: $1.2$\,kg für
+    CHF $6.50$. Welche Packung ist günstiger? Vergleichen Sie den Preis pro kg.
+  loesung: |
+    A: CHF $5.60$ pro kg, B: etwa CHF $5.42$ pro kg. B ist günstiger.
+
+- id: 4A-10
+  stufe: 2
+  typ: Verständnis
+  modul: "4.1"
+  raum: 2
+  aufgabe: |
+    Pflanze A wächst von $6$\,cm auf $9$\,cm, Pflanze B von $20$\,cm auf
+    $24$\,cm. Welche ist stärker gewachsen? Geben Sie zwei Antworten: eine
+    additive und eine multiplikative.
+  loesung: |
+    additiv: B ($+4$\,cm gegenüber $+3$\,cm); multiplikativ: A ($\cdot 1.5$
+    gegenüber $\cdot 1.2$)
+
+- id: 4A-11
+  stufe: 1
+  typ: Check
+  modul: "4.1"
+  raum: 1.5
+  aufgabe: |
+    $5$ Hefte kosten CHF $8.50$. Was kosten $3$ Hefte?
+  loesung: |
+    $1$ Heft CHF $1.70$, $3$ Hefte CHF $5.10$
+
+# ---------------------------------------------------------------- 4B ------
+- id: 4B-01
+  stufe: 1
+  typ: Routine
+  modul: "4.2"
+  raum: 1
+  aufgabe: |
+    Schreiben Sie als Dezimalzahl.
+    \begin{teile}(4)
+      \part $25\,\%$
+      \part $7\,\%$
+      \part $120\,\%$
+      \part $0.5\,\%$
+    \end{teile}
+  loesung: |
+    a) $0.25$ \quad b) $0.07$ \quad c) $1.2$ \quad d) $0.005$
+  fehler:
+    - antwort: '$0.7$ bei b)'
+      hinweis: 'Prozent heisst Hundertstel: $7\,\% = \frac{7}{100} = 0.07$. Modul 3.3.'
+
+- id: 4B-02
+  stufe: 1
+  typ: Routine
+  modul: "4.2"
+  raum: 2
+  aufgabe: |
+    Berechnen Sie.
+    \begin{teile}(2)
+      \part $30\,\%$ von $150$
+      \part $5\,\%$ von CHF $260$
+      \part $75\,\%$ von $48$
+      \part $110\,\%$ von $30$
+    \end{teile}
+  loesung: |
+    a) $45$ \quad b) CHF $13$ \quad c) $36$ \quad d) $33$
+
+- id: 4B-03
+  stufe: 2
+  typ: Routine
+  modul: "4.2"
+  raum: 2
+  aufgabe: |
+    Wie viel Prozent sind das?
+    \begin{teile}(3)
+      \part $12$ von $48$
+      \part $7$ von $20$
+      \part $45$ von $300$
+    \end{teile}
+  loesung: |
+    a) $25\,\%$ \quad b) $35\,\%$ \quad c) $15\,\%$
+
+- id: 4B-04
+  stufe: 2
+  typ: Routine
+  modul: "4.2"
+  raum: 2
+  aufgabe: |
+    Berechnen Sie den neuen Wert mit einem Faktor.
+    \begin{teile}(3)
+      \part $200$ plus $15\,\%$
+      \part $64$ minus $25\,\%$
+      \part $50$ plus $8\,\%$
+    \end{teile}
+  loesung: |
+    a) $200 \cdot 1.15 = 230$ \quad b) $64 \cdot 0.75 = 48$ \quad c) $50 \cdot 1.08 = 54$
+
+- id: 4B-05
+  stufe: 2
+  typ: Umkehrung
+  modul: "4.2"
+  raum: 2.5
+  aufgabe: |
+    \begin{parts}
+      \part Nach $30\,\%$ Rabatt kostet eine Jacke CHF $140$. Was kostete sie
+            vorher?
+      \part $20\,\%$ einer Strecke sind $36$\,km. Wie lang ist die ganze
+            Strecke?
+    \end{parts}
+  loesung: |
+    a) $0.7 \cdot x = 140$, \ $x = 200$: CHF $200$ \quad b) $36 \geteilt 0.2 = 180$\,km
+  fehler:
+    - antwort: 'CHF $182$ bei a)'
+      hinweis: 'Die $30\,\%$ beziehen sich auf den alten Preis. Nach dem Rabatt bleiben $70\,\%$. Modul 4.2, Beispiel 2.'
+
+- id: 4B-06
+  stufe: 2
+  typ: Text
+  modul: "4.2"
+  raum: 2
+  aufgabe: |
+    \begin{parts}
+      \part Eine Klasse wächst von $20$ auf $24$ Schülerinnen und Schüler. Um
+            wie viel Prozent?
+      \part Ein Preis sinkt von CHF $80$ auf CHF $68$. Um wie viel Prozent?
+    \end{parts}
+  loesung: |
+    a) $\frac{4}{20} = 20\,\%$ Zunahme \quad b) $\frac{12}{80} = 15\,\%$ Abnahme
+
+- id: 4B-07
+  stufe: 3
+  typ: Fehlersuche
+  modul: "4.2"
+  raum: 2
+  aufgabe: |
+    Ein Laden erhöht einen Preis um $25\,\%$ und senkt ihn später um $25\,\%$.
+    Lena sagt: «Jetzt ist er wieder gleich.» Prüfen Sie mit CHF $80$.
+  loesung: |
+    $80 \to 100 \to 75$. Der Preis ist tiefer, weil die Senkung vom höheren
+    Preis berechnet wird.
+
+- id: 4B-08
+  stufe: 2
+  typ: Text
+  modul: "4.2"
+  raum: 2
+  aufgabe: |
+    In der Schweiz beträgt die Mehrwertsteuer auf den meisten Waren
+    $8.1\,\%$. Ein Velo kostet ohne Mehrwertsteuer CHF $500$. Was kostet es mit
+    Mehrwertsteuer?
+  loesung: |
+    $500 \cdot 1.081 = 540.50$, also CHF $540.50$
+
+- id: 4B-09
+  stufe: 3
+  typ: Verständnis
+  modul: "4.2"
+  raum: 2
+  aufgabe: |
+    In einer Umfrage steigt die Zustimmung von $40\,\%$ auf $50\,\%$. Um wie
+    viele Prozentpunkte ist sie gestiegen? Um wie viel Prozent?
+  loesung: |
+    um $10$ Prozentpunkte; um $\frac{10}{40} = 25\,\%$
+
+- id: 4B-10
+  stufe: 1
+  typ: Check
+  modul: "4.2"
+  raum: 1.5
+  aufgabe: |
+    a) $20\,\%$ von $45$ \quad b) $9$ von $36$ in Prozent \quad
+    c) Faktor für $-10\,\%$
+  loesung: |
+    a) $9$ \quad b) $25\,\%$ \quad c) $0.9$
+
+# ---------------------------------------------------------------- 4C ------
+- id: 4C-01
+  stufe: 1
+  typ: Routine
+  modul: "4.3"
+  raum: 1
+  aufgabe: |
+    Geben Sie den Wachstumsfaktor an.
+    \begin{teile}(4)
+      \part $+3\,\%$
+      \part $-12\,\%$
+      \part $+150\,\%$
+      \part $-0.5\,\%$
+    \end{teile}
+  loesung: |
+    a) $1.03$ \quad b) $0.88$ \quad c) $2.5$ \quad d) $0.995$
+
+- id: 4C-02
+  stufe: 2
+  typ: Routine
+  modul: "4.3"
+  raum: 2
+  aufgabe: |
+    CHF $2000$ werden zu $3\,\%$ Zins angelegt. Der Zins wird jedes Jahr
+    dazugezählt. Wie viel Geld ist es nach $5$ Jahren?
+  loesung: |
+    $2000 \cdot 1.03^5 \approx 2318.55$, also CHF $2318.55$
+
+- id: 4C-03
+  stufe: 2
+  typ: Text
+  modul: "4.3"
+  raum: 2
+  aufgabe: |
+    Algen bedecken $500$\,m$^2$ eines Teichs. Nach einer Behandlung nimmt die
+    Fläche jede Woche um $20\,\%$ ab. Wie gross ist sie nach $3$ Wochen?
+  loesung: |
+    $500 \cdot 0.8^3 = 256$\,m$^2$
+
+- id: 4C-04
+  stufe: 2
+  typ: Verständnis
+  modul: "4.3"
+  raum: 2
+  aufgabe: |
+    Ein Preis steigt um $30\,\%$ und sinkt danach um $30\,\%$. Um wie viel
+    Prozent hat er sich insgesamt verändert? Rechnen Sie mit Faktoren.
+  loesung: |
+    $1.3 \cdot 0.7 = 0.91$: insgesamt $9\,\%$ tiefer
+
+- id: 4C-05
+  stufe: 2
+  typ: Routine
+  modul: "4.3"
+  raum: 2
+  aufgabe: |
+    $6$ gleich starke Pumpen leeren ein Becken in $10$ Stunden. Wie lange
+    brauchen $4$ Pumpen? Wie lange $15$ Pumpen?
+  loesung: |
+    Produkt $60$ «Pumpenstunden»: $4$ Pumpen $15$\,h, $15$ Pumpen $4$\,h
+  fehler:
+    - antwort: '$6\frac{2}{3}$\,h bei 4 Pumpen'
+      hinweis: 'Weniger Pumpen brauchen länger: umgekehrt proportional. Modul 4.3, Beispiel 3.'
+
+- id: 4C-06
+  stufe: 2
+  typ: Text
+  modul: "4.3"
+  raum: 2
+  aufgabe: |
+    Für eine Strecke von $240$\,km braucht man bei $80$\,km/h $3$ Stunden. Wie
+    lange braucht man bei $60$\,km/h? Bei $120$\,km/h?
+  loesung: |
+    $4$\,h \quad und \quad $2$\,h
+
+- id: 4C-07
+  stufe: 3
+  typ: Verständnis
+  modul: "4.3"
+  raum: 2
+  aufgabe: |
+    Proportional, umgekehrt proportional oder keines von beiden?
+    \begin{center}
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabular}{l|cccc}
+      $x$          & $1$  & $2$  & $3$  & $4$ \\ \hline
+      a) \ $y$     & $12$ & $6$  & $4$  & $3$ \\
+      b) \ $y$     & $5$  & $10$ & $15$ & $20$ \\
+      c) \ $y$     & $3$  & $5$  & $7$  & $9$
+    \end{tabular}
+    \end{center}
+  loesung: |
+    a) umgekehrt proportional ($x \cdot y = 12$) \quad b) proportional
+    ($\frac{y}{x} = 5$) \quad c) keines (linear, $y = 2x + 1$)
+
+- id: 4C-08
+  stufe: 3
+  typ: Text
+  modul: "4.3"
+  raum: 3
+  aufgabe: |
+    Eine Stadt wächst jedes Jahr um $2\,\%$. Nach wie vielen Jahren hat sich die
+    Einwohnerzahl ungefähr verdoppelt? Probieren Sie mit dem Taschenrechner.
+  loesung: |
+    $1.02^{35} \approx 2.0$: nach etwa $35$ Jahren
+
+- id: 4C-09
+  stufe: 2
+  typ: Fehlersuche
+  modul: "4.3"
+  raum: 2
+  aufgabe: |
+    Ein Auto verliert jedes Jahr $10\,\%$ an Wert. Tim sagt: «Nach $5$ Jahren
+    hat es $50\,\%$ verloren.» Stimmt das?
+  loesung: |
+    Nein: $0.9^5 \approx 0.59$. Das Auto hat noch etwa $59\,\%$ seines Werts,
+    hat also etwa $41\,\%$ verloren.
+
+- id: 4C-10
+  stufe: 1
+  typ: Check
+  modul: "4.3"
+  raum: 1.5
+  aufgabe: |
+    a) Faktor für $-15\,\%$ \quad b) $5$ Personen brauchen $12$ Tage. Wie lange
+    brauchen $6$ Personen?
+  loesung: |
+    a) $0.85$ \quad b) $10$ Tage
