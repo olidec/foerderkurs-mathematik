@@ -1,0 +1,491 @@
+# ===========================================================================
+# Strang 1: Zahlen und Stellenwert
+# ---------------------------------------------------------------------------
+# Felder:  1A Dezimalzahlen verstehen   1B Runden und Überschlagen
+#          1C Zehnerpotenzen
+# Aufbau einer Aufgabe: siehe Seite «Mitwirken» oder SPEC.md, Abschnitt 6
+# ===========================================================================
+strang: 1
+titel: Zahlen und Stellenwert
+aufgaben:
+
+# ---------------------------------------------------------------- 1A ------
+- id: 1A-01
+  stufe: 1
+  typ: Routine
+  modul: "1.1"
+  raum: 2
+  aufgabe: |
+    \begin{parts}
+      \part Welche Ziffer steht an der Hundertstelstelle von $52.637$?
+      \part Welche Ziffer steht an der Zehntelstelle von $0.091$?
+      \part Schreiben Sie als Dezimalzahl: $3$ Einer und $4$ Hundertstel.
+      \part Schreiben Sie als Dezimalzahl: $7$ Zehntel und $2$ Tausendstel.
+    \end{parts}
+  loesung: |
+    a) $3$ \quad b) $0$ \quad c) $3.04$ \quad d) $0.702$
+  fehler:
+    - antwort: '$3.4$ bei c)'
+      hinweis: 'Die Hundertstel stehen an der zweiten Stelle nach dem Punkt. Die Zehntelstelle braucht eine $0$. Modul 1.1.'
+
+- id: 1A-02
+  stufe: 1
+  typ: Routine
+  modul: "1.1"
+  raum: 1.5
+  aufgabe: |
+    Setzen Sie $<$, $>$ oder $=$ ein.
+    \begin{multicols}{4}\begin{parts}
+      \part $0.8 \ \kaestchen\ 0.75$
+      \part $1.09 \ \kaestchen\ 1.1$
+      \part $0.30 \ \kaestchen\ 0.3$
+      \part $2.005 \ \kaestchen\ 2.05$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $>$ \quad b) $<$ \quad c) $=$ \quad d) $<$
+  fehler:
+    - antwort: '$<$ bei a)'
+      hinweis: 'Mit $0$ auffüllen: $0.80$ und $0.75$. Mehr Ziffern heisst nicht grösser. Modul 1.1, Beispiel 1.'
+
+- id: 1A-03
+  stufe: 2
+  typ: Routine
+  modul: "1.1"
+  raum: 1.5
+  aufgabe: |
+    Ordnen Sie der Grösse nach, beginnend mit der kleinsten Zahl.
+    \[ 1.2 \qquad 1.02 \qquad 1.202 \qquad 1.22 \qquad 1.021 \]
+  loesung: |
+    $1.02 < 1.021 < 1.2 < 1.202 < 1.22$
+
+- id: 1A-04
+  stufe: 2
+  typ: Verständnis
+  modul: "1.1"
+  raum: 1
+  aufgabe: |
+    Welche Zahlen sind mit $A$, $B$ und $C$ markiert?
+    \begin{center}
+    \begin{tikzpicture}[x=12cm]
+      \draw[thick] (0,0) -- (1,0);
+      \foreach \i in {0,...,10} \draw (\i/10,0.12) -- (\i/10,-0.12);
+      \node[below, font=\small] at (0,-0.15) {$2$};
+      \node[below, font=\small] at (1,-0.15) {$3$};
+      \foreach \x/\n in {0.3/A, 0.75/B, 0.95/C}
+        \draw[->, thick] (\x,0.8) node[above, font=\small] {$\n$} -- (\x,0.15);
+    \end{tikzpicture}
+    \end{center}
+  loesung: |
+    $A = 2.3$, \ $B = 2.75$, \ $C = 2.95$
+
+- id: 1A-05
+  stufe: 2
+  typ: Verständnis
+  modul: "1.1"
+  raum: 1.5
+  aufgabe: |
+    Finden Sie eine Zahl, die zwischen den beiden Zahlen liegt.
+    \begin{multicols}{3}\begin{parts}
+      \part $0.7$ und $0.8$
+      \part $3.19$ und $3.2$
+      \part $0.001$ und $0.002$
+    \end{parts}\end{multicols}
+  loesung: |
+    zum Beispiel a) $0.75$ \quad b) $3.195$ \quad c) $0.0015$
+  fehler:
+    - antwort: '«gibt es nicht» bei b) oder c)'
+      hinweis: 'Zwischen zwei Dezimalzahlen liegen immer weitere. Hängen Sie eine Stelle an: $3.190$ und $3.200$. Modul 1.1, Beispiel 3.'
+
+- id: 1A-06
+  stufe: 1
+  typ: Routine
+  modul: "1.1"
+  raum: 2
+  aufgabe: |
+    Berechnen Sie im Kopf.
+    \begin{multicols}{3}\begin{parts}
+      \part $0.63 \cdot 10$
+      \part $0.63 \geteilt 10$
+      \part $4.5 \cdot 1000$
+      \part $7 \geteilt 100$
+      \part $0.2 \cdot 100$
+      \part $56 \geteilt 1000$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $6.3$ \quad b) $0.063$ \quad c) $4500$ \quad d) $0.07$ \quad e) $20$ \quad f) $0.056$
+  fehler:
+    - antwort: '$0.630$ bei a) oder $4.5000$ bei c)'
+      hinweis: 'Eine Null anhängen funktioniert nur bei natürlichen Zahlen. Die Ziffern rücken nach links. Modul 1.1, Beispiel 4.'
+
+- id: 1A-07
+  stufe: 2
+  typ: Fehlersuche
+  modul: "1.1"
+  raum: 2
+  aufgabe: |
+    Leon sagt: «$3.14$ ist kleiner als $3.1$, weil Hundertstel kleiner sind als
+    Zehntel.» Stimmt das? Erklären Sie mit dem Stellenwert.
+  loesung: |
+    Nein: $3.14 > 3.10$. Beide haben $1$ Zehntel, $3.14$ hat zusätzlich $4$ Hundertstel.
+  weg: |
+    Mit $0$ auffüllen: $3.10 < 3.14$. Leon verwechselt den Wert einer Stelle mit
+    dem Wert der Zahl.
+
+- id: 1A-08
+  stufe: 2
+  typ: Umkehrung
+  modul: "1.1"
+  raum: 1.5
+  aufgabe: |
+    Ergänzen Sie.
+    \begin{multicols}{3}\begin{parts}
+      \part $\kaestchen \cdot 100 = 47$
+      \part $\kaestchen \geteilt 10 = 0.08$
+      \part $3.6 \cdot \kaestchen = 3600$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $0.47$ \quad b) $0.8$ \quad c) $1000$
+
+- id: 1A-09
+  stufe: 3
+  typ: Verständnis
+  modul: "1.1"
+  raum: 2
+  aufgabe: |
+    \begin{parts}
+      \part Wie viele Zahlen mit genau zwei Stellen nach dem Punkt liegen
+            zwischen $0.4$ und $0.5$?
+      \part Und wie viele Zahlen insgesamt?
+    \end{parts}
+  loesung: |
+    a) $9$ ($0.41$ bis $0.49$) \quad b) unendlich viele
+
+- id: 1A-10
+  stufe: 2
+  typ: Text
+  modul: "1.1"
+  raum: 2
+  aufgabe: |
+    Beim $100$-m-Lauf erreichen vier Läuferinnen diese Zeiten:
+    \[ \text{Ana } 12.08\,\text{s} \qquad \text{Ben } 12.8\,\text{s} \qquad
+       \text{Cleo } 12.18\,\text{s} \qquad \text{Dario } 12.1\,\text{s} \]
+    Erstellen Sie die Rangliste. Die kürzeste Zeit gewinnt.
+  loesung: |
+    1.\ Ana ($12.08$), 2.\ Dario ($12.1$), 3.\ Cleo ($12.18$), 4.\ Ben ($12.8$)
+
+- id: 1A-11
+  stufe: 1
+  typ: Check
+  modul: "1.1"
+  raum: 2
+  aufgabe: |
+    \begin{parts}
+      \part Ordnen Sie: \ $0.6$, \ $0.06$, \ $0.66$, \ $0.606$
+      \part Berechnen Sie: \ $0.4 \cdot 10$ \ und \ $0.4 \geteilt 10$
+      \part Nennen Sie eine Zahl zwischen $1.5$ und $1.6$.
+    \end{parts}
+  loesung: |
+    a) $0.06 < 0.6 < 0.606 < 0.66$ \quad b) $4$; \ $0.04$ \quad c) z.\,B.\ $1.55$
+
+# ---------------------------------------------------------------- 1B ------
+- id: 1B-01
+  stufe: 1
+  typ: Routine
+  modul: "1.2"
+  raum: 2
+  aufgabe: |
+    Runden Sie auf die angegebene Stelle.
+    \begin{multicols}{2}\begin{parts}
+      \part $4.367$ auf Zehntel
+      \part $12.849$ auf Hundertstel
+      \part $0.0752$ auf Hundertstel
+      \part $6.95$ auf Zehntel
+      \part $38\,512$ auf Tausender
+      \part $0.996$ auf Hundertstel
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $4.4$ \quad b) $12.85$ \quad c) $0.08$ \quad d) $7.0$ \quad e) $39\,000$ \quad f) $1.00$
+  fehler:
+    - antwort: '$4.3$ bei a) oder $12.84$ bei b)'
+      hinweis: 'Abgeschnitten statt gerundet. Die Ziffer nach der Rundungsstelle entscheidet. Modul 1.2.'
+    - antwort: '$6.10$ bei d)'
+      hinweis: '$9 + 1 = 10$ gibt einen Übertrag: $6.95 \approx 7.0$.'
+
+- id: 1B-02
+  stufe: 1
+  typ: Routine
+  modul: "1.2"
+  raum: 1
+  aufgabe: |
+    Runden Sie auf Einer.
+    \begin{multicols}{4}\begin{parts}
+      \part $2.5$
+      \part $9.49$
+      \part $99.5$
+      \part $0.49$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $3$ \quad b) $9$ \quad c) $100$ \quad d) $0$
+
+- id: 1B-03
+  stufe: 2
+  typ: Verständnis
+  modul: "1.2"
+  raum: 1.5
+  aufgabe: |
+    Überschlagen Sie, und kreuzen Sie das plausible Ergebnis an.
+    \begin{parts}
+      \part $0.33 \cdot 912$ \hfill \wahl{$3$}\quad\wahl{$30$}\quad\wahlr{$300$}\quad\wahl{$3000$}
+      \part $7.9 \cdot 0.51$ \hfill \wahl{$0.4$}\quad\wahlr{$4$}\quad\wahl{$40$}\quad\wahl{$400$}
+      \part $59.6 \geteilt 3.1$ \hfill \wahl{$2$}\quad\wahlr{$20$}\quad\wahl{$200$}\quad\wahl{$2000$}
+    \end{parts}
+  loesung: |
+    a) $300$ ($\frac{1}{3}$ von $900$) \quad b) $4$ ($8 \cdot 0.5$) \quad c) $20$ ($60 \geteilt 3$)
+
+- id: 1B-04
+  stufe: 2
+  typ: Routine
+  modul: "1.2"
+  raum: 2
+  aufgabe: |
+    Überschlagen Sie. Schreiben Sie die gerundete Rechnung auf.
+    \begin{multicols}{3}\begin{parts}
+      \part $4.85 \cdot 19.6$
+      \part $302 \geteilt 5.9$
+      \part $0.198 \cdot 51$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $5 \cdot 20 = 100$ \quad b) $300 \geteilt 6 = 50$ \quad c) $0.2 \cdot 50 = 10$
+
+- id: 1B-05
+  stufe: 2
+  typ: Fehlersuche
+  modul: "1.2"
+  raum: 2
+  aufgabe: |
+    Welche Taschenrechnerergebnisse können nicht stimmen? Entscheiden Sie mit
+    einem Überschlag.
+    \begin{parts}
+      \part Tom: \ $6.2 \cdot 0.48 = 29.76$
+      \part Mia: \ $84 \geteilt 0.42 = 20$
+      \part Ali: \ $3.9 \cdot 21 = 81.9$
+    \end{parts}
+  loesung: |
+    a) falsch ($6 \cdot 0.5 = 3$; richtig $2.976$) \quad b) falsch (durch eine Zahl
+    kleiner als $1$ wird es grösser; richtig $200$) \quad c) plausibel ($4 \cdot 20 = 80$)
+
+- id: 1B-06
+  stufe: 1
+  typ: Routine
+  modul: "1.2"
+  raum: 1
+  aufgabe: |
+    Runden Sie auf $5$ Rappen.
+    \quad CHF $23.42$ \quad CHF $23.48$ \quad CHF $7.97$ \quad CHF $0.33$
+  loesung: |
+    CHF $23.40$ \quad CHF $23.50$ \quad CHF $7.95$ \quad CHF $0.35$
+
+- id: 1B-07
+  stufe: 2
+  typ: Verständnis
+  modul: "1.2"
+  raum: 2
+  aufgabe: |
+    Runden Sie $2.3448$ auf eine Dezimalstelle. Erklären Sie, warum $2.4$
+    falsch ist.
+  loesung: |
+    $2.3$. Für Zehntel zählt nur die Ziffer danach, eine $4$. Wer $2.4$ erhält,
+    hat in Etappen gerundet ($2.345 \to 2.35 \to 2.4$).
+
+- id: 1B-08
+  stufe: 3
+  typ: Umkehrung
+  modul: "1.2"
+  raum: 2
+  aufgabe: |
+    Eine Zahl mit zwei Stellen nach dem Punkt wurde auf Zehntel gerundet. Das
+    Ergebnis ist $4.3$. Welches ist die kleinste, welches die grösste Zahl, die
+    in Frage kommt?
+  loesung: |
+    kleinste $4.25$, grösste $4.34$
+
+- id: 1B-09
+  stufe: 2
+  typ: Text
+  modul: "1.2"
+  raum: 2.5
+  aufgabe: |
+    \begin{parts}
+      \part Ein Tisch ist $1.23$\,m lang und $0.82$\,m breit. Wie gross ist
+            seine Fläche, sinnvoll gerundet?
+      \part $23$ Personen fahren mit Kleinbussen mit je $9$ Plätzen. Wie viele
+            Busse braucht es?
+    \end{parts}
+  loesung: |
+    a) $1.0086 \approx 1.0$\,m$^2$ \quad b) $3$ Busse ($23 \geteilt 9 \approx 2.6$, aufrunden)
+
+- id: 1B-10
+  stufe: 3
+  typ: Text
+  modul: "1.2"
+  raum: 3
+  aufgabe: |
+    Schätzen Sie: Wie viele Schritte braucht man ungefähr, um von Basel nach
+    Zürich zu gehen? Die Strecke beträgt etwa $85$\,km. Schreiben Sie Ihre
+    Annahmen auf.
+  loesung: |
+    Bei etwa $0.7$\,m pro Schritt: $85\,000 \geteilt 0.7 \approx 120\,000$ Schritte
+    (jede begründete Schätzung zwischen etwa $100\,000$ und $150\,000$ ist gut).
+
+- id: 1B-11
+  stufe: 1
+  typ: Check
+  modul: "1.2"
+  raum: 2
+  aufgabe: |
+    \begin{parts}
+      \part Runden Sie $5.678$ auf Hundertstel und $0.0349$ auf Hundertstel.
+      \part Überschlagen Sie $0.52 \cdot 39$.
+    \end{parts}
+  loesung: |
+    a) $5.68$; \ $0.03$ \quad b) $0.5 \cdot 40 = 20$
+
+# ---------------------------------------------------------------- 1C ------
+- id: 1C-01
+  stufe: 1
+  typ: Routine
+  modul: "1.3"
+  raum: 1.5
+  aufgabe: |
+    Schreiben Sie als Dezimalzahl.
+    \begin{multicols}{4}\begin{parts}
+      \part $10^4$
+      \part $10^{-3}$
+      \part $4.2 \cdot 10^3$
+      \part $7 \cdot 10^{-2}$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $10\,000$ \quad b) $0.001$ \quad c) $4200$ \quad d) $0.07$
+  fehler:
+    - antwort: '$-1000$ bei b)'
+      hinweis: 'Ein negativer Exponent heisst «geteilt durch», nicht «negativ»: $10^{-3} = \frac{1}{1000}$. Modul 1.3.'
+
+- id: 1C-02
+  stufe: 1
+  typ: Routine
+  modul: "1.3"
+  raum: 1.5
+  aufgabe: |
+    Schreiben Sie in wissenschaftlicher Schreibweise.
+    \begin{multicols}{4}\begin{parts}
+      \part $56\,000\,000$
+      \part $0.00083$
+      \part $900$
+      \part $0.5$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $5.6 \cdot 10^7$ \quad b) $8.3 \cdot 10^{-4}$ \quad c) $9 \cdot 10^2$ \quad d) $5 \cdot 10^{-1}$
+
+- id: 1C-03
+  stufe: 2
+  typ: Verständnis
+  modul: "1.3"
+  raum: 2
+  aufgabe: |
+    Ist das die wissenschaftliche Schreibweise? Wenn nicht, korrigieren Sie.
+    \begin{multicols}{3}\begin{parts}
+      \part $34 \cdot 10^5$
+      \part $0.7 \cdot 10^{-2}$
+      \part $2.5 \cdot 10^{-3}$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) nein: $3.4 \cdot 10^6$ \quad b) nein: $7 \cdot 10^{-3}$ \quad c) ja
+
+- id: 1C-04
+  stufe: 2
+  typ: Routine
+  modul: "1.3"
+  raum: 2.5
+  aufgabe: |
+    Berechnen Sie. Geben Sie das Ergebnis in wissenschaftlicher Schreibweise an.
+    \begin{multicols}{2}\begin{parts}
+      \part $(3 \cdot 10^4) \cdot (2 \cdot 10^5)$
+      \part $(5 \cdot 10^3) \cdot (4 \cdot 10^{-1})$
+      \part $10^8 \geteilt 10^3$
+      \part $(8 \cdot 10^6) \geteilt (2 \cdot 10^2)$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $6 \cdot 10^9$ \quad b) $2 \cdot 10^3$ \quad c) $10^5$ \quad d) $4 \cdot 10^4$
+  fehler:
+    - antwort: '$6 \cdot 10^{20}$ bei a)'
+      hinweis: 'Exponenten werden beim Multiplizieren addiert: $10^4 \cdot 10^5 = 10^9$.'
+
+- id: 1C-05
+  stufe: 2
+  typ: Verständnis
+  modul: "1.3"
+  raum: 1.5
+  aufgabe: |
+    Ordnen Sie der Grösse nach, beginnend mit der kleinsten Zahl.
+    \[ 2 \cdot 10^{-3} \qquad 3 \cdot 10^{-4} \qquad 1 \cdot 10^{-2} \qquad 9 \cdot 10^{-4} \]
+  loesung: |
+    $3 \cdot 10^{-4} < 9 \cdot 10^{-4} < 2 \cdot 10^{-3} < 1 \cdot 10^{-2}$
+
+- id: 1C-06
+  stufe: 2
+  typ: Routine
+  modul: "1.3"
+  raum: 2
+  aufgabe: |
+    Rechnen Sie um und schreiben Sie mit Zehnerpotenzen.
+    \begin{parts}
+      \part $3.5$ Gigabyte in Byte
+      \part $250$ Mikrometer ($\mu$m) in Meter
+      \part $0.04$\,km in Millimeter
+    \end{parts}
+  loesung: |
+    a) $3.5 \cdot 10^9$ Byte \quad b) $2.5 \cdot 10^{-4}$\,m \quad c) $4 \cdot 10^4$\,mm
+
+- id: 1C-07
+  stufe: 2
+  typ: Fehlersuche
+  modul: "1.3"
+  raum: 2
+  aufgabe: |
+    Ben hat gerechnet. Finden Sie die Fehler.
+    \[ \text{a)}\ \ 6 \cdot 10^{-3} = -6000 \qquad\qquad \text{b)}\ \ 10^3 \cdot 10^4 = 10^{12} \]
+  loesung: |
+    a) $6 \cdot 10^{-3} = 0.006$ (klein, aber positiv) \quad b) $10^7$ (Exponenten addieren)
+
+- id: 1C-08
+  stufe: 3
+  typ: Text
+  modul: "1.3"
+  raum: 2.5
+  aufgabe: |
+    Auf der Erde leben etwa $8 \cdot 10^9$ Menschen, in der Schweiz etwa
+    $9 \cdot 10^6$. Wie viel Mal so viele Menschen leben auf der Erde?
+  loesung: |
+    $\frac{8 \cdot 10^9}{9 \cdot 10^6} \approx 0.9 \cdot 10^3 \approx 900$-mal
+
+- id: 1C-09
+  stufe: 1
+  typ: Verständnis
+  modul: "1.3"
+  raum: 1
+  aufgabe: |
+    Der Taschenrechner zeigt \texttt{2.7E-4} und \texttt{6.1E7}. Schreiben Sie
+    beide Zahlen als Dezimalzahl.
+  loesung: |
+    $0.00027$ \quad und \quad $61\,000\,000$
+
+- id: 1C-10
+  stufe: 3
+  typ: Text
+  modul: "1.3"
+  raum: 2.5
+  aufgabe: |
+    Ein Wassertropfen hat ein Volumen von etwa $5 \cdot 10^{-2}$\,ml. Wie viele
+    Tropfen sind in einem Liter?
+  loesung: |
+    $1000 \geteilt (5 \cdot 10^{-2}) = 2 \cdot 10^4 = 20\,000$ Tropfen

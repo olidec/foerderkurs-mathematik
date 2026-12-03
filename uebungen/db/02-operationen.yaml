@@ -1,0 +1,510 @@
+# ===========================================================================
+# Strang 2: Operationen und Rechenreihenfolge
+# ---------------------------------------------------------------------------
+# Felder:  2A Bedeutung der Operationen, negative Zahlen ordnen
+#          2B Rechenreihenfolge, negative Zahlen, Quadrate und Wurzeln
+#          2C dasselbe mit Variablen
+# Aufbau einer Aufgabe: siehe Seite «Mitwirken» oder SPEC.md, Abschnitt 6
+# ===========================================================================
+strang: 2
+titel: Operationen und Rechenreihenfolge
+aufgaben:
+
+# ---------------------------------------------------------------- 2A ------
+- id: 2A-01
+  stufe: 1
+  typ: Routine
+  modul: "2.2"
+  raum: 1.5
+  aufgabe: |
+    Ordnen Sie der Grösse nach, beginnend mit der kleinsten Zahl.
+    \[ -2.5 \qquad 1 \qquad -3 \qquad 0 \qquad -0.5 \qquad -2 \]
+  loesung: |
+    $-3 < -2.5 < -2 < -0.5 < 0 < 1$
+  fehler:
+    - antwort: '$-2.5$ links von $-3$'
+      hinweis: 'Je weiter links auf der Zahlengeraden, desto kleiner. $-2.5$ liegt zwischen $-3$ und $-2$. Modul 2.2.'
+
+- id: 2A-02
+  stufe: 1
+  typ: Text
+  modul: "2.2"
+  raum: 2
+  aufgabe: |
+    \begin{parts}
+      \part Am Morgen ist es $-4\,^\circ$C. Bis am Mittag steigt die Temperatur
+            um $7$ Grad. Wie warm ist es am Mittag?
+      \part Es ist $2\,^\circ$C, und die Temperatur sinkt um $5$ Grad. Wie warm
+            ist es danach?
+      \part Wie gross ist der Unterschied zwischen $-6\,^\circ$C und $4\,^\circ$C?
+    \end{parts}
+  loesung: |
+    a) $3\,^\circ$C \quad b) $-3\,^\circ$C \quad c) $10$ Grad
+
+- id: 2A-03
+  stufe: 2
+  typ: Verständnis
+  modul: "2.3"
+  raum: 1
+  aufgabe: |
+    Grösser oder kleiner als $80$? Entscheiden Sie, ohne zu rechnen.
+    \begin{multicols}{4}\begin{parts}
+      \part $80 \cdot 0.95$
+      \part $80 \geteilt 0.4$
+      \part $80 \cdot 1.5$
+      \part $80 \geteilt 2.5$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) kleiner \quad b) grösser \quad c) grösser \quad d) kleiner
+  fehler:
+    - antwort: 'kleiner bei b)'
+      hinweis: 'Durch eine Zahl kleiner als $1$ dividieren macht grösser: $0.4$ passt mehr als $80$-mal in $80$. Modul 2.3.'
+
+- id: 2A-04
+  stufe: 2
+  typ: Text
+  modul: "2.3"
+  raum: 1.5
+  aufgabe: |
+    Ein Band von $4.8$\,m Länge wird in Stücke von $0.6$\,m geschnitten.
+    Welche Rechnung beantwortet die Frage, wie viele Stücke entstehen?
+    \begin{center}
+    \wahl{$4.8 \cdot 0.6$}\quad \wahlr{$4.8 \geteilt 0.6$}\quad
+    \wahl{$0.6 \geteilt 4.8$}\quad \wahl{$4.8 - 0.6$}
+    \end{center}
+  loesung: |
+    $4.8 \geteilt 0.6 = 8$ Stücke
+  quelle: angepasst aus der früheren Standortbestimmung (2.1)
+
+- id: 2A-05
+  stufe: 2
+  typ: Verständnis
+  modul: "2.3"
+  raum: 3
+  aufgabe: |
+    Erfinden Sie zu jeder Rechnung eine kurze Geschichte aus dem Alltag.
+    \begin{parts}
+      \part $3 \cdot 0.5$
+      \part $6 \geteilt 0.5$
+    \end{parts}
+  loesung: |
+    zum Beispiel: a) Drei Flaschen mit je $0.5$ Liter enthalten $1.5$ Liter.
+    \quad b) $6$ Liter werden in Flaschen zu $0.5$ Liter abgefüllt: $12$ Flaschen.
+
+- id: 2A-06
+  stufe: 1
+  typ: Routine
+  modul: "2.2"
+  raum: 1.5
+  aufgabe: |
+    \begin{parts}
+      \part Welche Zahl ist um $6$ kleiner als $2$?
+      \part Welche Zahl ist um $4$ grösser als $-7$?
+      \part Welche Zahl liegt genau in der Mitte zwischen $-3$ und $5$?
+    \end{parts}
+  loesung: |
+    a) $-4$ \quad b) $-3$ \quad c) $1$
+
+- id: 2A-07
+  stufe: 2
+  typ: Fehlersuche
+  modul: "2.2"
+  raum: 1.5
+  aufgabe: |
+    Sara sagt: «$-5$ ist grösser als $-2$, weil $5$ grösser ist als $2$.»
+    Erklären Sie Sara ihren Fehler.
+  loesung: |
+    $-5$ liegt weiter links auf der Zahlengeraden, also ist $-5 < -2$. (Wer
+    CHF $5$ Schulden hat, hat weniger als wer CHF $2$ Schulden hat.)
+
+- id: 2A-08
+  stufe: 2
+  typ: Text
+  modul: "2.3"
+  raum: 2.5
+  aufgabe: |
+    Welche Rechnung passt? Schreiben Sie sie auf und berechnen Sie.
+    \begin{parts}
+      \part $1$\,kg Tomaten kostet CHF $4.20$. Was kosten $0.75$\,kg?
+      \part $5$ Liter Saft werden in Flaschen zu $0.75$ Liter abgefüllt. Wie
+            viele Flaschen werden voll?
+      \part Ein Lift fährt vom Stock $-2$ in den Stock $5$. Wie viele Stockwerke
+            fährt er?
+    \end{parts}
+  loesung: |
+    a) $4.20 \cdot 0.75 = 3.15$, CHF $3.15$ \quad
+    b) $5 \geteilt 0.75 \approx 6.7$, also $6$ volle Flaschen \quad
+    c) $5 - (-2) = 7$ Stockwerke
+
+- id: 2A-09
+  stufe: 3
+  typ: Verständnis
+  modul: "2.3"
+  raum: 2
+  aufgabe: |
+    \begin{parts}
+      \part Für welche positiven Zahlen $x$ ist $10 \cdot x$ kleiner als $10$?
+      \part Für welche positiven Zahlen $x$ ist $10 \geteilt x$ grösser als $10$?
+    \end{parts}
+  loesung: |
+    a) für $x < 1$ \quad b) für $x < 1$ (also $0 < x < 1$)
+
+- id: 2A-10
+  stufe: 1
+  typ: Check
+  modul: "2.2"
+  raum: 1.5
+  aufgabe: |
+    \begin{parts}
+      \part Ordnen Sie: \ $-1$, \ $-4$, \ $2$, \ $-1.5$
+      \part Ist $35 \geteilt 0.7$ grösser oder kleiner als $35$?
+    \end{parts}
+  loesung: |
+    a) $-4 < -1.5 < -1 < 2$ \quad b) grösser ($50$)
+
+# ---------------------------------------------------------------- 2B ------
+- id: 2B-01
+  stufe: 1
+  typ: Routine
+  modul: "2.1"
+  raum: 2
+  aufgabe: |
+    Berechnen Sie.
+    \begin{multicols}{3}\begin{parts}
+      \part $7 + 3 \cdot 4$
+      \part $30 - 12 \geteilt 3$
+      \part $5 \cdot 4 - 2 \cdot 3$
+      \part $48 \geteilt 6 \geteilt 2$
+      \part $2 \cdot (9 - 4) + 1$
+      \part $36 \geteilt 4 \cdot 3$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $19$ \quad b) $26$ \quad c) $14$ \quad d) $4$ \quad e) $11$ \quad f) $27$
+  fehler:
+    - antwort: '$40$ bei a)'
+      hinweis: 'Punkt vor Strich: zuerst $3 \cdot 4$. Modul 2.1.'
+    - antwort: '$3$ bei f)'
+      hinweis: 'Mal und durch sind gleichrangig: von links nach rechts. Modul 2.1, Beispiel 2.'
+
+- id: 2B-02
+  stufe: 2
+  typ: Routine
+  modul: "2.1"
+  raum: 2
+  aufgabe: |
+    Berechnen Sie.
+    \begin{multicols}{3}\begin{parts}
+      \part $5 \cdot 3^2$
+      \part $(5 \cdot 3)^2$
+      \part $-3^2$
+      \part $(-3)^2$
+      \part $2^3 \cdot 2$
+      \part $20 - 4^2$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $45$ \quad b) $225$ \quad c) $-9$ \quad d) $9$ \quad e) $16$ \quad f) $4$
+  fehler:
+    - antwort: '$225$ bei a)'
+      hinweis: 'Potenzen vor Punktrechnung: zuerst $3^2 = 9$, dann mal $5$.'
+
+- id: 2B-03
+  stufe: 1
+  typ: Routine
+  modul: "2.2"
+  raum: 2
+  aufgabe: |
+    Berechnen Sie.
+    \begin{multicols}{3}\begin{parts}
+      \part $-8 + 13$
+      \part $-6 - 7$
+      \part $9 - 15$
+      \part $-4 + (-9)$
+      \part $3 - (-11)$
+      \part $-10 - (-4)$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $5$ \quad b) $-13$ \quad c) $-6$ \quad d) $-13$ \quad e) $14$ \quad f) $-6$
+  fehler:
+    - antwort: '$13$ bei b)'
+      hinweis: '«Minus und minus gibt plus» gilt nur beim Multiplizieren und Dividieren. Modul 2.2, Beispiel 1.'
+
+- id: 2B-04
+  stufe: 1
+  typ: Routine
+  modul: "2.2"
+  raum: 2
+  aufgabe: |
+    Berechnen Sie.
+    \begin{multicols}{3}\begin{parts}
+      \part $(-7) \cdot 6$
+      \part $(-8) \cdot (-5)$
+      \part $42 \geteilt (-6)$
+      \part $(-36) \geteilt (-9)$
+      \part $(-1) \cdot (-2) \cdot (-3)$
+      \part $(-2)^3$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $-42$ \quad b) $40$ \quad c) $-7$ \quad d) $4$ \quad e) $-6$ \quad f) $-8$
+
+- id: 2B-05
+  stufe: 2
+  typ: Routine
+  modul: "2.2"
+  raum: 2.5
+  aufgabe: |
+    Berechnen Sie.
+    \begin{multicols}{2}\begin{parts}
+      \part $12 - 4 \cdot (-2)$
+      \part $(-3) \cdot 5 + 8$
+      \part $20 \geteilt (-4) - 3$
+      \part $(-2) \cdot (6 - 9)$
+      \part $(-2)^2 \cdot 3$
+      \part $-2^2 \cdot 3$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $20$ \quad b) $-7$ \quad c) $-8$ \quad d) $6$ \quad e) $12$ \quad f) $-12$
+
+- id: 2B-06
+  stufe: 2
+  typ: Fehlersuche
+  modul: "2.1"
+  raum: 2
+  aufgabe: |
+    Lina hat gerechnet. Finden Sie die Fehler und rechnen Sie richtig.
+    \[ \text{a)}\ \ 6 + 4 \cdot 2 = 20 \qquad\quad \text{b)}\ \ 36 \geteilt 6 \cdot 2 = 3
+       \qquad\quad \text{c)}\ \ 15 - 5 + 2 = 8 \]
+  loesung: |
+    a) $14$ (Punkt vor Strich) \quad b) $12$ (von links nach rechts) \quad
+    c) $12$ (von links nach rechts, nicht «plus vor minus»)
+
+- id: 2B-07
+  stufe: 2
+  typ: Umkehrung
+  modul: "2.1"
+  raum: 2
+  aufgabe: |
+    Setzen Sie Klammern so, dass die Gleichung stimmt.
+    \begin{multicols}{3}\begin{parts}
+      \part $3 + 5 \cdot 2 - 1 = 15$
+      \part $24 \geteilt 6 - 2 = 6$
+      \part $2 \cdot 3^2 = 36$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $(3 + 5) \cdot 2 - 1$ \quad b) $24 \geteilt (6 - 2)$ \quad c) $(2 \cdot 3)^2$
+
+- id: 2B-08
+  stufe: 2
+  typ: Routine
+  modul: "2.4"
+  raum: 2
+  aufgabe: |
+    Berechnen Sie ohne Taschenrechner.
+    \begin{multicols}{5}\begin{parts}
+      \part $13^2$
+      \part $0.6^2$
+      \part $\sqrt{144}$
+      \part $\sqrt{0.09}$
+      \part $\sqrt{16 + 9}$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $169$ \quad b) $0.36$ \quad c) $12$ \quad d) $0.3$ \quad e) $5$
+  fehler:
+    - antwort: '$3.6$ bei b) oder $7$ bei e)'
+      hinweis: '$0.6 \cdot 0.6 = 0.36$. Und die Wurzel aus einer Summe ist nicht die Summe der Wurzeln. Modul 2.4.'
+
+- id: 2B-09
+  stufe: 3
+  typ: Verständnis
+  modul: "2.4"
+  raum: 2
+  aufgabe: |
+    Zwischen welchen zwei natürlichen Zahlen liegt die Wurzel? Schätzen Sie
+    auf eine Dezimalstelle.
+    \begin{multicols}{3}\begin{parts}
+      \part $\sqrt{30}$
+      \part $\sqrt{90}$
+      \part $\sqrt{200}$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $5$ und $6$, $\approx 5.5$ \quad b) $9$ und $10$, $\approx 9.5$ \quad
+    c) $14$ und $15$, $\approx 14.1$
+
+- id: 2B-10
+  stufe: 3
+  typ: Text
+  modul: "2.1"
+  raum: 2
+  aufgabe: |
+    Lea kauft $3$ Hefte zu je CHF $2.50$ und einen Stift zu CHF $4$. Sie
+    bezahlt mit einer Zwanzigernote. Schreiben Sie \textbf{eine} Rechnung für
+    das Rückgeld und berechnen Sie es.
+  loesung: |
+    $20 - (3 \cdot 2.50 + 4) = 8.50$, also CHF $8.50$
+  fehler:
+    - antwort: '$20 - 3 \cdot 2.50 + 4 = 16.50$'
+      hinweis: 'Ohne Klammer wird der Stift dazugezählt statt abgezogen.'
+
+- id: 2B-11
+  stufe: 1
+  typ: Check
+  modul: "2.1"
+  raum: 1.5
+  aufgabe: |
+    Berechnen Sie: \quad a) $10 - 2 \cdot 3$ \quad b) $-5 - 4$ \quad
+    c) $(-6) \cdot (-2)$ \quad d) $-4^2$
+  loesung: |
+    a) $4$ \quad b) $-9$ \quad c) $12$ \quad d) $-16$
+
+# ---------------------------------------------------------------- 2C ------
+- id: 2C-01
+  stufe: 1
+  typ: Routine
+  modul: "2.2"
+  raum: 1.5
+  aufgabe: |
+    Berechnen Sie für $a = -3$ und $b = 2$.
+    \begin{multicols}{5}\begin{parts}
+      \part $a + b$
+      \part $a - b$
+      \part $a \cdot b$
+      \part $b - a$
+      \part $-a$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $-1$ \quad b) $-5$ \quad c) $-6$ \quad d) $5$ \quad e) $3$
+
+- id: 2C-02
+  stufe: 2
+  typ: Routine
+  modul: "2.1"
+  raum: 2.5
+  aufgabe: |
+    Berechnen Sie für $x = -1$ und $y = 4$. Setzen Sie negative Zahlen in
+    Klammern ein.
+    \begin{multicols}{5}\begin{parts}
+      \part $x^2$
+      \part $-x^2$
+      \part $3x + y$
+      \part $x \cdot y^2$
+      \part $(x \cdot y)^2$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $1$ \quad b) $-1$ \quad c) $1$ \quad d) $-16$ \quad e) $16$
+  quelle: angepasst aus der früheren Standortbestimmung (2.5)
+  fehler:
+    - antwort: '$-1$ bei a)'
+      hinweis: 'Ohne Klammer eingesetzt: $-1^2$ statt $(-1)^2$. Modul 5.1, Beispiel 1.'
+    - antwort: '$16$ bei d)'
+      hinweis: 'Nur $y$ wird quadriert: $(-1) \cdot 4^2 = -16$.'
+
+- id: 2C-03
+  stufe: 2
+  typ: Verständnis
+  modul: "2.1"
+  raum: 1.5
+  aufgabe: |
+    Welche Terme haben für alle $x$ denselben Wert wie $3 \cdot (x - 2)$?
+    Kreuzen Sie an.
+    \begin{center}
+    \wahl{$3x - 2$}\quad \wahlr{$3x - 6$}\quad \wahlr{$(-3) \cdot (2 - x)$}\quad
+    \wahlr{$(x - 2) \cdot 3$}\quad \wahl{$3 \cdot (2 - x)$}
+    \end{center}
+  loesung: |
+    $3x - 6$, \ $(-3) \cdot (2 - x)$, \ $(x - 2) \cdot 3$
+  quelle: angepasst aus der früheren Standortbestimmung (2.6)
+
+- id: 2C-04
+  stufe: 2
+  typ: Fehlersuche
+  modul: "2.2"
+  raum: 2
+  aufgabe: |
+    Finden Sie die Fehler. Prüfen Sie mit einer Zahl.
+    \[ \text{a)}\ \ -(x - 4) = -x - 4 \qquad\quad \text{b)}\ \ (-a)^2 = -a^2 \]
+  loesung: |
+    a) $-x + 4$ (z.\,B.\ $x = 1$: $3$ statt $-5$) \quad b) $a^2$ (z.\,B.\ $a = 2$:
+    $4$ statt $-4$)
+
+- id: 2C-05
+  stufe: 2
+  typ: Routine
+  modul: "2.4"
+  raum: 2
+  aufgabe: |
+    Vereinfachen Sie ($a$ und $x$ sind positiv).
+    \begin{multicols}{4}\begin{parts}
+      \part $\sqrt{9a^2}$
+      \part $(2x)^2$
+      \part $(-3y)^2$
+      \part $-(3y)^2$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $3a$ \quad b) $4x^2$ \quad c) $9y^2$ \quad d) $-9y^2$
+  fehler:
+    - antwort: '$2x^2$ bei b)'
+      hinweis: 'Die Klammer wird ganz quadriert: $(2x)^2 = 2x \cdot 2x = 4x^2$.'
+
+- id: 2C-06
+  stufe: 3
+  typ: Verständnis
+  modul: "2.4"
+  raum: 2.5
+  aufgabe: |
+    Gilt $(a - b)^2 = (b - a)^2$ für alle Zahlen $a$ und $b$? Begründen Sie.
+  loesung: |
+    Ja: $b - a = -(a - b)$, und beim Quadrieren fällt das Vorzeichen weg.
+  quelle: frühere Standortbestimmung (2.6)
+
+- id: 2C-07
+  stufe: 2
+  typ: Verständnis
+  modul: "2.2"
+  raum: 1.5
+  aufgabe: |
+    \begin{parts}
+      \part Für welche Zahlen $x$ ist $-x$ positiv?
+      \part Ist $-x$ immer eine negative Zahl? Begründen Sie mit einem Beispiel.
+    \end{parts}
+  loesung: |
+    a) für $x < 0$ \quad b) nein: für $x = -5$ ist $-x = 5$
+
+- id: 2C-08
+  stufe: 2
+  typ: Routine
+  modul: "2.1"
+  raum: 2
+  aufgabe: |
+    Schreiben Sie als Term.
+    \begin{parts}
+      \part das Quadrat der Summe von $a$ und $3$
+      \part die Summe aus dem Quadrat von $a$ und $3$
+      \part das Doppelte von $x$, vermindert um $5$, und das Ganze quadriert
+    \end{parts}
+  loesung: |
+    a) $(a + 3)^2$ \quad b) $a^2 + 3$ \quad c) $(2x - 5)^2$
+
+- id: 2C-09
+  stufe: 3
+  typ: Umkehrung
+  modul: "2.4"
+  raum: 1.5
+  aufgabe: |
+    Welche Zahlen $x$ erfüllen die Gleichung?
+    \begin{multicols}{3}\begin{parts}
+      \part $x^2 = 49$
+      \part $x^2 = 0.25$
+      \part $x^2 = -4$
+    \end{parts}\end{multicols}
+  loesung: |
+    a) $7$ und $-7$ \quad b) $0.5$ und $-0.5$ \quad c) keine (Quadrate sind nie negativ)
+
+- id: 2C-10
+  stufe: 1
+  typ: Check
+  modul: "2.2"
+  raum: 1.5
+  aufgabe: |
+    Berechnen Sie für $x = -2$: \quad a) $x^2$ \quad b) $-x$ \quad c) $5 - x$
+    \quad d) $3 \cdot x^2$
+  loesung: |
+    a) $4$ \quad b) $2$ \quad c) $7$ \quad d) $12$
