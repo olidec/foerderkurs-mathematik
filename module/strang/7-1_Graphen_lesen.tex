@@ -1,0 +1,248 @@
+% @id: 7.1
+% @kurz: Koordinaten, Werte ablesen, steigend und fallend, Höhe und Steigung, Graph ist kein Bild
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+% leeres Achsenkreuz für kleine Skizzen: \achsen{Breite}{Höhe}{x-Name}{y-Name}
+\newcommand{\achsen}[4]{%
+  \draw[->, thick] (0,0) -- (#1,0) node[below left, font=\scriptsize] {#3};
+  \draw[->, thick] (0,0) -- (0,#2) node[above right, font=\scriptsize] {#4};}
+
+\begin{document}
+
+\modul{7.1}{Graphen lesen}
+  {Punkte im Koordinatensystem angeben, Werte aus einem Graphen ablesen und
+   beschreiben, was ein Graph über eine Situation aussagt.}
+
+\begin{wann}
+Wenn Sie bei Punkten wie $\pkt{3}{-2}$ nicht sicher sind, wohin sie gehören.
+Oder wenn Sie einen Graphen in einer Zeitung, in Geographie oder in Physik
+sehen und nicht wissen, was er erzählt.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  4 min & Einstieg: die Badewanne, Geschichte zu zweit erzählen \\
+  3 min & Merkkasten \\
+  4 min & Beispiele 2 und 3 \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 1 und 4 lesen die Schülerinnen und Schüler selbst.
+\textbf{Verknüpfung:} Standortbestimmung 7A und 7B; Übungsfelder 7A und 7B;
+weiter mit 7.2.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+Der Graph zeigt die Wasserhöhe in einer Badewanne. Erzählen Sie, was in den
+Abschnitten A bis F passiert.
+\begin{center}
+\begin{tikzpicture}[x=0.32cm, y=0.06cm]
+  \draw[gray!30, xstep=5, ystep=10] (0,0) grid (35,50);
+  \draw[->, thick] (0,0) -- (36.5,0) node[right, font=\small] {Zeit (min)};
+  \draw[->, thick] (0,0) -- (0,55) node[above, font=\small] {Wasserhöhe (cm)};
+  \foreach \t in {0,5,...,35} \node[below, font=\scriptsize] at (\t,0) {$\t$};
+  \foreach \h in {10,20,...,50} \node[left, font=\scriptsize] at (0,\h) {$\h$};
+  \draw[very thick, fkblau] (0,0) -- (8,30) -- (10,30) -- (11,40) -- (24,40)
+    -- (25,30) -- (33,0);
+  \foreach \x/\y/\l in {4/15/A, 9/30/B, 10.5/35/C, 17.5/40/D, 24.5/35/E, 29/15/F}
+    \node[font=\small\bfseries, fkrot, above left] at (\x,\y) {\l};
+\end{tikzpicture}
+\end{center}
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+A: Wasser läuft ein. B: Hahn zu. C: Jemand steigt ein (das Wasser steigt
+schnell). D: baden. E: aussteigen. F: Wasser läuft ab. Typische
+Schwierigkeiten: C und E werden als «Wasser läuft schnell ein/aus» gedeutet;
+dann fragen, warum der Wechsel so plötzlich ist. Wichtig: Steile Abschnitte
+bedeuten schnelle Änderung, flache bedeuten keine Änderung.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\begin{itemize}
+  \item \textbf{Koordinaten} $\pkt{x}{y}$: zuerst $x$ (nach rechts oder links),
+        dann $y$ (nach oben oder unten). Der Punkt $\pkt{0}{0}$ ist der
+        Ursprung.
+  \item Ein Graph zeigt, wie eine Grösse von einer anderen abhängt. Zu jeder
+        Achse gehören eine \textbf{Grösse} und eine \textbf{Einheit}.
+  \item \textbf{Steigend}: Die Grösse nimmt zu. \textbf{Fallend}: Sie nimmt ab.
+        \textbf{Waagrecht}: Sie bleibt gleich.
+  \item \textbf{Steiler} heisst: Die Grösse ändert sich \emph{schneller}. Die
+        \textbf{Höhe} eines Punktes sagt, wie gross die Grösse \emph{ist}; die
+        \textbf{Steigung}, wie schnell sie sich \emph{ändert}.
+\end{itemize}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Punkte in allen vier Quadranten]
+\begin{center}
+\begin{tikzpicture}[scale=0.42]
+  \draw[gray!35] (-5,-4) grid (5,4);
+  \draw[->, thick] (-5.4,0) -- (5.6,0) node[right] {$x$};
+  \draw[->, thick] (0,-4.4) -- (0,4.6) node[above] {$y$};
+  \foreach \t in {-4,-2,2,4} \node[below, font=\scriptsize] at (\t,0) {$\t$};
+  \foreach \t in {-2,2} \node[left, font=\scriptsize] at (0,\t) {$\t$};
+  \foreach \x/\y/\n in {4/2/P, -3/1/Q, -2/-3/R, 1/-2/S, 0/3/T}
+    \fill (\x,\y) circle (5pt) node[above right, font=\small] {$\n$};
+\end{tikzpicture}
+\end{center}
+$P\pkt{4}{2}$, \ $Q\pkt{-3}{1}$, \ $R\pkt{-2}{-3}$, \ $S\pkt{1}{-2}$, \
+$T\pkt{0}{3}$ \quad ($T$ liegt auf der $y$-Achse, darum ist $x = 0$.)
+\end{beispiel}
+
+\begin{beispiel}[2: Werte ablesen]
+Im Einstieg: Nach $5$ Minuten ist das Wasser etwa $19$\,cm hoch. Die Wanne ist
+nach $33$ Minuten leer. Die Höhe von $40$\,cm bleibt $13$ Minuten lang gleich
+(von Minute $11$ bis $24$).
+\end{beispiel}
+
+\begin{beispiel}[3: Höhe oder Steigung?]
+Lea und Mia laufen. Mia hat einen Vorsprung von $1$\,km.
+\begin{center}
+\begin{tikzpicture}[x=0.45cm, y=1.1cm]
+  \draw[gray!30, xstep=2, ystep=0.5] (0,0) grid (10,3);
+  \draw[->, thick] (0,0) -- (11,0) node[right, font=\small] {Zeit (min)};
+  \draw[->, thick] (0,0) -- (0,3.3) node[above, font=\small] {Strecke (km)};
+  \foreach \t in {0,2,...,10} \node[below, font=\scriptsize] at (\t,0) {$\t$};
+  \foreach \s in {1,2,3} \node[left, font=\scriptsize] at (0,\s) {$\s$};
+  \draw[very thick, fkblau] (0,0) -- (10,2.5) node[right, font=\small] {Lea};
+  \draw[very thick, fkgruen] (0,1) -- (10,2.9) node[right, font=\small] {Mia};
+\end{tikzpicture}
+\end{center}
+Mias Graph liegt immer \emph{höher}: Sie ist immer weiter vorne. Leas Graph ist
+\emph{steiler}: Sie ist schneller und holt auf.
+
+\falsch\quad «Mia ist schneller, weil ihr Graph höher liegt.»
+\end{beispiel}
+
+\begin{beispiel}[4: Ein Graph ist kein Bild]
+Ein Velo fährt über einen Hügel: zuerst bergauf, dann bergab.
+\begin{center}
+\begin{tikzpicture}[x=0.55cm, y=0.55cm]
+  \fill[fkgruen!25] (0,0) -- (1,0) .. controls (3,3.5) and (5,3.5) .. (7,0) -- (8,0) -- cycle;
+  \draw[thick, fkgruen!70!black] (0,0) -- (1,0) .. controls (3,3.5) and (5,3.5) .. (7,0) -- (8,0);
+  \node[font=\small] at (4,-0.7) {der Hügel};
+\end{tikzpicture}
+\qquad\qquad
+\begin{tikzpicture}[x=0.55cm, y=0.55cm]
+  \achsen{8.5}{3.6}{Zeit}{Geschwindigkeit}
+  \draw[very thick, fkblau] (0,2) -- (1,2) .. controls (2,0.6) and (3,0.6) .. (4,0.7)
+    .. controls (5,1.5) and (6,3) .. (7,3.1) -- (8,2.4);
+  \node[font=\small] at (4,-0.7) {Geschwindigkeit};
+\end{tikzpicture}
+\end{center}
+Bergauf wird das Velo langsamer, bergab schneller. Der
+Geschwindigkeitsgraph sieht \emph{nicht} aus wie der Hügel.
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Beispiel 3 und 4 zeigen die beiden typischen Fehlvorstellungen: Höhe statt
+Steigung lesen (Standortbestimmung 7B) und den Graphen als Bild der Situation
+deuten. Bei Beispiel 1 auf Punkte auf den Achsen achten (Standortbestimmung
+7A).
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Zeichnen Sie ein Koordinatensystem ($x$ und $y$ jeweils von $-5$ bis
+$5$) und tragen Sie die Punkte ein: \quad $A\pkt{2}{-4}$, \ $B\pkt{-4}{2}$, \
+$C\pkt{-3}{0}$, \ $D\pkt{0}{-1}$. \ Welche zwei Punkte liegen auf einer Achse?
+\begin{solution}
+  $C$ liegt auf der $x$-Achse, $D$ auf der $y$-Achse.
+\end{solution}
+\kurz{$C$ auf der $x$-Achse, $D$ auf der $y$-Achse}
+\raum{5cm}
+
+\question Der Graph zeigt die Temperatur an einem Frühlingstag.
+\begin{center}
+\begin{tikzpicture}[x=0.42cm, y=0.22cm]
+  \draw[gray!30, xstep=2, ystep=2] (0,-4) grid (24,14);
+  \draw[->, thick] (0,0) -- (25,0) node[right, font=\small] {Uhrzeit (h)};
+  \draw[->, thick] (0,-4) -- (0,15) node[above, font=\small] {Temperatur ($^\circ$C)};
+  \foreach \t in {0,4,...,24} \node[below, font=\scriptsize] at (\t,0) {$\t$};
+  \foreach \c in {-4,4,8,12} \node[left, font=\scriptsize] at (0,\c) {$\c$};
+  \draw[very thick, fkrot] (0,0) .. controls (3,-3) and (5,-4) .. (6,-3)
+    .. controls (9,2) and (12,12) .. (15,12) .. controls (18,12) and (21,5) .. (24,2);
+\end{tikzpicture}
+\end{center}
+\begin{parts}
+  \part Wann war es am kältesten, wann am wärmsten? Wie warm war es jeweils
+        ungefähr?
+  \part In welchem Zeitraum lag die Temperatur unter $0\,^\circ$C?
+  \part Wann stieg die Temperatur am schnellsten?
+\end{parts}
+\begin{solution}
+  a) am kältesten um ca.\ $5$ bis $6$ Uhr, ca.\ $-3\,^\circ$C; am wärmsten um
+  ca.\ $15$ Uhr, ca.\ $12\,^\circ$C \quad
+  b) von Mitternacht bis ca.\ $8$ Uhr \quad
+  c) am Vormittag, ca.\ zwischen $9$ und $12$ Uhr (dort ist der Graph am
+  steilsten)
+\end{solution}
+\kurz{a) ca.\ 5–6 Uhr, ca.\ $-3\,^\circ$C; ca.\ 15 Uhr, ca.\ $12\,^\circ$C \quad b) bis ca.\ 8 Uhr \quad c) ca.\ 9–12 Uhr (steilster Teil)}
+\raum{2.5cm}
+
+\question Welcher Graph passt zu welcher Situation? Begründen Sie.
+\begin{parts}
+  \part Eine Kerze brennt gleichmässig ab (Höhe der Kerze).
+  \part Ein Ball wird senkrecht hochgeworfen (Höhe des Balls).
+  \part Ein Glas wird gleichmässig mit Wasser gefüllt (Wasserhöhe).
+\end{parts}
+\begin{center}
+\begin{tikzpicture}[x=0.5cm, y=0.5cm]
+  \achsen{5}{4}{Zeit}{Höhe}
+  \draw[very thick, fkblau] (0,0.2) -- (4.5,3.5);
+  \node[font=\small] at (2.5,-1.7) {Graph I};
+\end{tikzpicture}
+\qquad
+\begin{tikzpicture}[x=0.5cm, y=0.5cm]
+  \achsen{5}{4}{Zeit}{Höhe}
+  \draw[very thick, fkblau] (0,0.3) parabola bend (2.2,3.4) (4.4,0.3);
+  \node[font=\small] at (2.5,-1.7) {Graph II};
+\end{tikzpicture}
+\qquad
+\begin{tikzpicture}[x=0.5cm, y=0.5cm]
+  \achsen{5}{4}{Zeit}{Höhe}
+  \draw[very thick, fkblau] (0,3.3) -- (4.5,0.4);
+  \node[font=\small] at (2.5,-1.7) {Graph III};
+\end{tikzpicture}
+\end{center}
+\begin{solution}
+  a) III (die Höhe nimmt gleichmässig ab) \quad b) II (zuerst steigt der Ball,
+  dann fällt er) \quad c) I (die Höhe nimmt gleichmässig zu)
+\end{solution}
+\kurz{a) III \quad b) II \quad c) I}
+\raum{2cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Graphen lesen Sie in Geographie (Klimadiagramme), in Biologie (Wachstum), in
+Physik (Weg und Geschwindigkeit), in Wirtschaft (Kurse) und in jeder Zeitung.
+Wie man den Graphen eines Zusammenhangs selbst zeichnet und mit einer
+Gleichung beschreibt, zeigt Modul 7.2.
+\end{ausblick}
+
+\begin{exitfrage}
+Was bedeutet bei einem Weg-Zeit-Graphen ein waagrechter Abschnitt, was ein
+besonders steiler?
+\ifprintanswers\par\medskip\textbf{Lösung:} waagrecht: stehen bleiben (der Weg
+ändert sich nicht); steil: schnell bewegen.
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

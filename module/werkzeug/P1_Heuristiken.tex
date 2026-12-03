@@ -1,0 +1,187 @@
+% @id: P1
+% @kurz: Skizze und Tabelle, einfacher machen, systematisch probieren, rückwärts arbeiten, Muster suchen
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\werkzeug{P1}{Einfache Heuristiken}
+  {bei einer unbekannten Aufgabe eine passende Strategie wählen, statt
+   aufzugeben oder zu raten.}
+
+\begin{wann}
+Wenn Sie vor einer Aufgabe sitzen und kein Verfahren kennt, das passt. Oder
+wenn Sie bei Textaufgaben nicht wissen, wie Sie anfangen sollen.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  3 min & Einstieg: Handschläge, zuerst allein versuchen \\
+  3 min & Merkkasten: vier Phasen, fünf Strategien \\
+  5 min & Beispiel 1 gemeinsam, Beispiele 2 und 3 kurz zeigen \\
+  1 min & Auftrag: Übungen, bei jeder Aufgabe die Strategie notieren
+\end{tabular}
+
+\textbf{Hintergrund:} Die Strategien («Heuristiken») gehen auf G.~Pólya
+zurück. Sie wirken nur, wenn sie immer wieder benannt werden: Bei späteren
+Aufgaben fragen «Welche Strategie haben Sie verwendet?». \textbf{Verknüpfung:}
+9.1, 9.2 (Tabelle, Skizze), L4 («Wenn ich nicht weiterkomme»), P2.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+An einem Fest begrüssen sich $10$ Personen, indem jede jeder anderen genau
+einmal die Hand schüttelt. Wie viele Handschläge sind das?
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+Häufige Antworten: $100$ ($10 \cdot 10$), $90$ (jede Person schüttelt $9$
+Hände, doppelt gezählt) und $45$ (richtig). Nicht auflösen, sondern nach den
+Wegen fragen. Wer mit $2$, $3$, $4$ Personen angefangen hat, hat schon zwei
+Strategien verwendet: \emph{einfacher machen} und \emph{Muster suchen}.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\textbf{Vier Phasen} beim Problemlösen:
+\emph{verstehen} (Was ist gegeben, was gesucht?) $\to$ \emph{planen} (Welche
+Strategie?) $\to$ \emph{ausführen} $\to$ \emph{zurückschauen} (Stimmt das
+Ergebnis? Geht es einfacher?)
+
+\textbf{Fünf Strategien} für die Planung:
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4cm}>{\raggedright\arraybackslash}p{9.2cm}@{}}
+  \textbf{Skizze oder Tabelle} & Angaben ordnen, sichtbar machen \\
+  \textbf{Einfacher machen}    & kleinere Zahlen, weniger Teile, ein Spezialfall \\
+  \textbf{Systematisch probieren} & Werte einsetzen, geordnet in einer Tabelle,
+                                   und sich dem Ziel nähern \\
+  \textbf{Rückwärts arbeiten}  & vom Ergebnis zum Anfang zurückrechnen \\
+  \textbf{Muster suchen}       & mehrere Fälle notieren und eine Regel erkennen
+\end{tabular}
+\end{center}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Einfacher machen und ein Muster suchen]
+Handschläge bei wenigen Personen:
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{l|cccccc}
+  Personen     & $2$ & $3$ & $4$ & $5$  & $6$  & $\ldots$ \\ \hline
+  Handschläge  & $1$ & $3$ & $6$ & $10$ & $15$ & $\ldots$ \\
+  dazu kommen  &     & $+2$ & $+3$ & $+4$ & $+5$ &
+\end{tabular}
+\end{center}
+Die neue Person schüttelt allen anderen die Hand. Für $10$ Personen:
+$1 + 2 + 3 + \ldots + 9 = 45$ Handschläge.
+
+Zurückschauen: Jede der $10$ Personen schüttelt $9$ Hände, das sind $90$;
+jeder Handschlag ist dabei doppelt gezählt: $90 \geteilt 2 = 45$ \checkmark
+\end{beispiel}
+
+\begin{beispiel}[2: Rückwärts arbeiten]
+«Ich denke mir eine Zahl, verdopple sie, subtrahiere $5$ und teile durch $3$.
+Ich erhalte $7$.»
+
+Rückwärts, jede Operation umgekehrt: \ $7 \cdot 3 = 21$, \ $21 + 5 = 26$, \
+$26 \geteilt 2 = 13$. Die Zahl ist $13$.
+\end{beispiel}
+
+\begin{beispiel}[3: Systematisch probieren]
+Auf einem Hof gibt es Hühner und Kaninchen, zusammen $20$ Köpfe und $56$
+Beine.
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{ccc}
+  Kaninchen & Hühner & Beine \\ \hline
+  $0$  & $20$ & $40$ \\
+  $5$  & $15$ & $50$ \\
+  $8$  & $12$ & $56$ \ \checkmark
+\end{tabular}
+\end{center}
+Jedes Kaninchen statt eines Huhns bringt $2$ Beine mehr. Von $40$ bis $56$
+fehlen $16$ Beine, also $8$ Kaninchen.
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Beispiel 3 lässt sich auch mit einer Gleichung lösen (Modul 9.2). Es lohnt
+sich, beide Wege zu zeigen: Systematisches Probieren ist kein «schlechteres»
+Verfahren, sondern oft der Weg zur Gleichung, weil die Tabelle zeigt, wie die
+Grössen zusammenhängen.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+Lösen Sie die Aufgaben und notieren Sie jeweils, welche Strategie Sie
+verwendet haben.
+
+\begin{questions}
+
+\question Eine Schnecke sitzt am Boden eines $10$\,m tiefen Brunnens. Jeden
+Tag klettert sie $3$\,m hinauf, jede Nacht rutscht sie $2$\,m hinunter. An
+welchem Tag erreicht sie den Rand?
+\begin{solution}
+  Skizze oder Tabelle: Nach jedem ganzen Tag (mit Nacht) ist sie $1$\,m
+  höher. Nach $7$ Tagen und Nächten ist sie auf $7$\,m, am 8.\ Tag klettert
+  sie auf $10$\,m. Sie erreicht den Rand am 8.\ Tag (nicht am 10.).
+\end{solution}
+\kurz{am 8.\ Tag (Skizze oder Tabelle)}
+\raum{2.5cm}
+
+\question Ich denke mir eine Zahl, addiere $4$, multipliziere mit $3$ und
+subtrahiere $10$. Ich erhalte $32$. Welche Zahl habe ich gedacht?
+\begin{solution}
+  Rückwärts: $32 + 10 = 42$, \ $42 \geteilt 3 = 14$, \ $14 - 4 = 10$. Die
+  Zahl ist $10$.
+\end{solution}
+\kurz{$10$ (rückwärts arbeiten)}
+\raum{1.6cm}
+
+\question Wie viele Diagonalen hat ein Achteck? Tipp: Beginnen Sie mit
+einfacheren Vielecken.
+\begin{solution}
+  Viereck $2$, Fünfeck $5$, Sechseck $9$, Siebeneck $14$, Achteck $20$. Jede
+  Ecke ist mit $n - 3$ anderen durch eine Diagonale verbunden, jede Diagonale
+  wird doppelt gezählt: $\frac{8 \cdot 5}{2} = 20$.
+\end{solution}
+\kurz{$20$ (einfacher machen, Muster suchen)}
+\raum{3cm}
+
+\question In einem Kino kosten Tickets für Kinder CHF $10$ und für Erwachsene
+CHF $15$. Für $12$ Tickets bezahlt eine Gruppe CHF $145$. Wie viele
+Erwachsene sind dabei?
+\begin{solution}
+  Systematisch probieren: $12$ Kinder kosten $120$; jeder Erwachsene statt
+  eines Kindes kostet $5$ mehr. Es fehlen $25$, also $5$ Erwachsene (und
+  $7$ Kinder): $5 \cdot 15 + 7 \cdot 10 = 145$ \checkmark
+\end{solution}
+\kurz{$5$ Erwachsene (systematisch probieren)}
+\raum{2.5cm}
+
+\end{questions}
+
+\begin{transfer}
+Heuristiken helfen überall, wo es kein fertiges Rezept gibt: in Physik
+(Skizze, Spezialfall), beim Programmieren (ein kleines Beispiel zuerst), beim
+Planen eines Projekts (vom Abgabetermin rückwärts). Wer eine Strategie benennen
+kann, bleibt seltener stecken.
+\end{transfer}
+
+\begin{exitfrage}
+Welche der fünf Strategien hat Ihnen heute am meisten geholfen? Bei welcher
+Art von Aufgabe würden Sie sie wieder verwenden?
+\ifprintanswers\par\medskip\textbf{Erwartet:} eine benannte Strategie und
+eine konkrete Aufgabenart.
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

@@ -1,0 +1,235 @@
+% @id: 7.2
+% @kurz: Lineare Zusammenhänge als Situation, Tabelle, Graph und Gleichung; Steigung und Startwert
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\modul{7.2}{Tabelle, Graph, Gleichung}
+  {einen linearen Zusammenhang als Tabelle, Graph und Gleichung darstellen und
+   Steigung und Startwert in der Situation deuten.}
+
+\begin{wann}
+Wenn Sie zu einer Situation eine Tabelle, einen Graphen oder eine Formel
+aufstellen sollen und nicht wissen, wie die drei zusammenhängen. Oder wenn Sie
+bei $y = 3x + 6$ nicht sagen können, was die $3$ und die $6$ bedeuten.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  2 min & Einstieg: Taxi, Tabelle ergänzen lassen \\
+  4 min & Merkkasten und Beispiel 1 (vier Darstellungen) \\
+  5 min & Beispiele 2 und 3 \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 4 liest man selbst. \textbf{Verknüpfung:} Übungsfelder 7B und 7C;
+Voraussetzungen: 4.1, 5.1, 7.1; der Schnittpunkt zweier Geraden knüpft an S3
+(Handyabos) an.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+Ein Taxi kostet CHF $6$ Grundtaxe und CHF $3$ pro Kilometer. Ergänzen Sie
+die Tabelle. Wie viel kostet eine Fahrt von $x$ Kilometern?
+\begin{center}
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|c|c|}
+  \hline
+  Strecke $x$ (km) & $0$ & $1$ & $2$ & $3$ & $10$ & $x$ \\ \hline
+  Preis $y$ (CHF)  & \hspace{0.7cm} & \hspace{0.7cm} & \hspace{0.7cm} &
+                     \hspace{0.7cm} & \hspace{0.7cm} & \hspace{1.6cm} \\ \hline
+\end{tabular}
+\end{center}
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+$6$, $9$, $12$, $15$, $36$, $3x + 6$. Die meisten füllen die Tabelle
+schrittweise aus (immer $+3$) und haben bei $10$\,km Mühe, wenn sie nicht zur
+Formel wechseln. Wer $3x$ schreibt, hat die Grundtaxe vergessen; Rückbezug zu
+Modul 4.1, Beispiel 4.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+Ein Zusammenhang ist \textbf{linear}, wenn die eine Grösse bei jedem gleichen
+Schritt der anderen um \emph{denselben} Betrag zu- oder abnimmt. Sein Graph ist
+eine Gerade, seine Gleichung hat die Form
+\[ y = m \cdot x + q \]
+\begin{itemize}
+  \item $q$ ist der \textbf{Startwert}: der Wert von $y$ bei $x = 0$. Dort
+        schneidet die Gerade die $y$-Achse.
+  \item $m$ ist die \textbf{Steigung}: So viel ändert sich $y$, wenn $x$ um
+        $1$ grösser wird. Ist $m$ negativ, fällt die Gerade.
+\end{itemize}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Eine Situation, vier Darstellungen]
+\begin{center}
+\begin{tabular}{@{}p{6.4cm}@{\qquad}p{6.4cm}@{}}
+  \textbf{Situation:} Taxi, CHF $6$ Grundtaxe und CHF $3$ pro km. \par
+  \medskip
+  \textbf{Tabelle:} \par
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{l|cccc}
+    $x$ (km)  & $0$ & $1$ & $2$  & $3$ \\ \hline
+    $y$ (CHF) & $6$ & $9$ & $12$ & $15$
+  \end{tabular}
+  \par\medskip
+  \textbf{Gleichung:} \ $y = 3x + 6$ \par
+  Steigung $m = 3$: CHF $3$ pro km. \par
+  Startwert $q = 6$: die Grundtaxe.
+  &
+  \textbf{Graph:} \par\smallskip
+  \begin{tikzpicture}[x=0.9cm, y=0.15cm]
+    \draw[gray!30, xstep=1, ystep=3] (0,0) grid (5,21);
+    \draw[->, thick] (0,0) -- (5.5,0) node[right, font=\scriptsize] {$x$ (km)};
+    \draw[->, thick] (0,0) -- (0,23) node[above, font=\scriptsize] {$y$ (CHF)};
+    \foreach \t in {0,...,5} \node[below, font=\scriptsize] at (\t,0) {$\t$};
+    \foreach \s in {6,12,18} \node[left, font=\scriptsize] at (0,\s) {$\s$};
+    \draw[very thick, fkblau] (0,6) -- (5,21);
+    \draw[fkrot, thick] (1,9) -- (2,9) node[midway, below, font=\scriptsize] {$1$}
+                        -- (2,12) node[midway, right, font=\scriptsize] {$3$};
+    \fill[fkgruen] (0,6) circle (2.5pt);
+  \end{tikzpicture}
+\end{tabular}
+\end{center}
+Das rote Steigungsdreieck zeigt $m$: $1$ km nach rechts, CHF $3$ nach oben.
+Der grüne Punkt zeigt $q$.
+\end{beispiel}
+
+\begin{beispiel}[2: Vom Graphen zur Gleichung]
+Eine Gerade geht durch $\pkt{0}{-2}$ und $\pkt{4}{6}$.
+\begin{itemize}
+  \item Startwert: Bei $x = 0$ ist $y = -2$, also $q = -2$.
+  \item Steigung: Von $x = 0$ bis $x = 4$ steigt $y$ von $-2$ auf $6$, also
+        um $8$. Pro Schritt: $m = \frac{8}{4} = 2$.
+\end{itemize}
+Gleichung: \ $y = 2x - 2$. \ Probe mit $\pkt{4}{6}$: $2 \cdot 4 - 2 = 6$
+\checkmark
+\end{beispiel}
+
+\begin{beispiel}[3: Fallende Gerade]
+Eine Kerze ist $20$\,cm hoch und brennt pro Stunde $1.5$\,cm ab. Höhe $h$ nach
+$t$ Stunden:
+\[ h = -1.5t + 20 \qquad\text{oder}\qquad h = 20 - 1.5t \]
+Die Steigung ist negativ: Die Höhe nimmt ab. Die Kerze ist abgebrannt, wenn
+$h = 0$: \ $20 - 1.5t = 0$, \ $t = 13.\overline{3}$, also nach etwa $13$
+Stunden und $20$ Minuten.
+\end{beispiel}
+
+\begin{beispiel}[4: Proportional ist ein Spezialfall]
+Ist $q = 0$, geht die Gerade durch den Ursprung: $y = m \cdot x$. Das ist ein
+proportionaler Zusammenhang wie in Modul 4.1, z.\,B.\ $y = 3.50 \cdot x$ für
+Äpfel zu CHF $3.50$ pro kg.
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Wichtig ist der ständige Wechsel zwischen den Darstellungen und der Rückbezug
+auf die Situation: «Was bedeutet die $3$ beim Taxi?» Die Bezeichnungen $m$
+und $q$ entsprechen den in der Schweiz verbreiteten; manche Lehrmittel
+verwenden $y = kx + d$ oder $y = mx + b$.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{schreibweisen}
+\begin{itemize}
+  \item In anderen Lehrmitteln: $y = kx + d$, $y = ax + b$ oder (englisch)
+        $y = mx + b$. Die Bedeutung ist gleich: Steigung mal $x$ plus
+        Startwert.
+  \item Auf Englisch: \emph{slope} oder \emph{gradient} (Steigung),
+        \emph{$y$-intercept} (Startwert), \emph{linear function}.
+  \item Statt $y$ schreibt man oft $f(x)$: $f(x) = 3x + 6$. Das liest man
+        «$f$ von $x$».
+\end{itemize}
+\end{schreibweisen}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Ein Schwimmbad-Abo kostet CHF $40$ Grundgebühr und CHF $5$ pro
+Eintritt.
+\begin{parts}
+  \part Erstellen Sie eine Tabelle für $0$ bis $4$ Eintritte.
+  \part Geben Sie eine Gleichung an ($x$: Anzahl Eintritte, $y$: Kosten in
+        CHF).
+  \part Was kosten $12$ Eintritte? Wie viele Eintritte bekommt man für CHF
+        $115$?
+\end{parts}
+\begin{solution}
+  a) $40$, $45$, $50$, $55$, $60$ \quad b) $y = 5x + 40$ \quad
+  c) CHF $100$; \ $5x + 40 = 115$, \ $x = 15$ Eintritte
+\end{solution}
+\kurz{a) $40$, $45$, $50$, $55$, $60$ \quad b) $y = 5x + 40$ \quad c) CHF $100$; $15$ Eintritte}
+\raum{3.5cm}
+
+\question Geben Sie die Gleichungen der beiden Geraden an.
+\begin{center}
+\begin{tikzpicture}[scale=0.45]
+  \draw[gray!35] (-1,-4) grid (6,6);
+  \draw[->, thick] (-1.4,0) -- (6.6,0) node[right] {$x$};
+  \draw[->, thick] (0,-4.4) -- (0,6.6) node[above] {$y$};
+  \foreach \t in {2,4} \node[below, font=\scriptsize] at (\t,0) {$\t$};
+  \foreach \t in {-2,2,4} \node[left, font=\scriptsize] at (0,\t) {$\t$};
+  \draw[very thick, fkblau] (-1,-4) -- (4,6) node[right] {$g$};
+  \draw[very thick, fkrot] (-1,5.5) -- (6,2) node[right] {$h$};
+\end{tikzpicture}
+\end{center}
+\begin{solution}
+  $g$: durch $\pkt{0}{-2}$ und $\pkt{2}{2}$, also $y = 2x - 2$ \quad
+  $h$: durch $\pkt{0}{5}$ und $\pkt{2}{4}$, also $y = -0.5x + 5$
+\end{solution}
+\kurz{$g$: $y = 2x - 2$ \quad $h$: $y = -0.5x + 5$}
+\raum{2cm}
+
+\question Ist der Zusammenhang linear? Falls ja, geben Sie die Gleichung an.
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{l|ccccc}
+  a) \quad $x$ & $0$ & $1$ & $2$ & $3$ & $4$ \\
+  \phantom{a) \quad} $y$ & $7$ & $5$ & $3$ & $1$ & $-1$
+\end{tabular}
+\qquad\qquad
+\begin{tabular}{l|ccccc}
+  b) \quad $x$ & $0$ & $1$ & $2$ & $3$ & $4$ \\
+  \phantom{b) \quad} $y$ & $1$ & $2$ & $4$ & $8$ & $16$
+\end{tabular}
+\end{center}
+\begin{solution}
+  a) linear, $y = -2x + 7$ \quad b) nicht linear: Die Zunahmen sind $1$, $2$,
+  $4$, $8$, nicht immer gleich (der Wert verdoppelt sich jeweils).
+\end{solution}
+\kurz{a) linear, $y = -2x + 7$ \quad b) nicht linear (Zunahme nicht konstant)}
+\raum{2cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Lineare Funktionen sind das erste grosse Thema der Funktionenlehre am
+Gymnasium. Sie beschreiben Tarife, gleichförmige Bewegungen in der Physik und
+viele Näherungen in den Naturwissenschaften. Wo sich zwei Geraden schneiden,
+sind zwei Tarife gleich teuer (siehe S3, Handyabos).
+\end{ausblick}
+
+\begin{exitfrage}
+Was bedeuten in $y = 4x + 10$ die Zahlen $4$ und $10$, wenn $y$ die Kosten
+eines Velo-Verleihs in CHF und $x$ die Anzahl Stunden ist?
+\ifprintanswers\par\medskip\textbf{Lösung:} $4$: CHF $4$ pro Stunde
+(Steigung); $10$: CHF $10$ Grundgebühr (Startwert).
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

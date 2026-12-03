@@ -1,0 +1,193 @@
+% @id: 9.1
+% @kurz: Grössen mit Einheiten, Zeit und Geschwindigkeit, Einheiten umrechnen, überflüssige Angaben
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\modul{9.1}{Sachaufgaben mit Grössen}
+  {Sachaufgaben mit Zeiten, Geschwindigkeiten und anderen Grössen lösen, dabei
+   die Einheiten mitführen und richtig umrechnen.}
+
+\begin{wann}
+Wenn Sie bei Zeiten nicht sicher sind, ob $1.5$\,h eine Stunde und $50$ Minuten
+oder eine Stunde und $30$ Minuten sind. Oder wenn bei Textaufgaben die
+Einheiten durcheinandergeraten.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  3 min & Einstieg: Zug Basel--Zürich \\
+  3 min & Merkkasten \\
+  5 min & Beispiele 1 bis 3 \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 4 und die anderen Schreibweisen lesen die Schülerinnen und Schüler
+selbst. \textbf{Verknüpfung:} Übungsfelder 9A und 9B; Voraussetzungen: 4.1
+(Dreisatz), 1.2 (Runden), S3 (Antwortsätze); Vertiefung zu Einheiten in 8.1.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+Ein Zug fährt um 7:42 Uhr in Basel ab und braucht für die $90$\,km bis Zürich
+$54$ Minuten. Unterwegs hält er zweimal.
+\begin{enumerate}
+  \item Wann kommt er in Zürich an?
+  \item Wie schnell fährt er im Durchschnitt (in km/h)?
+\end{enumerate}
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+1) 8:36 Uhr. Häufig: «7:96 Uhr». 2) $100$\,km/h. Häufige Fehler: $90
+\geteilt 54 \approx 1.67$ (ohne Einheit, eigentlich km/min) oder $54$\,min $=
+0.54$\,h, was $166.7$\,km/h ergibt. Die beiden Halte sind überflüssig. Die
+Plausibilität («Fährt ein Intercity $167$\,km/h im Durchschnitt?») hilft,
+Fehler zu entdecken.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\begin{itemize}
+  \item Eine \textbf{Grösse} besteht aus Zahl und Einheit: $90$\,km,
+        $54$\,min. Führen Sie die Einheiten in jeder Rechnung mit.
+  \item Vor dem Rechnen die Einheiten \textbf{passend machen}: Wer km/h
+        will, rechnet mit km und h.
+  \item \textbf{Zeit} rechnet nicht mit $10$ und $100$, sondern mit $60$:
+        $1\,\text{h} = 60\,\text{min}$, \ $0.1\,\text{h} = 6\,\text{min}$, \
+        $0.5\,\text{h} = 30\,\text{min}$.
+  \item \textbf{Geschwindigkeit} $=$ Strecke $\geteilt$ Zeit, \quad
+        $v = \dfrac{s}{t}$.
+  \item Angaben, die man nicht braucht, durchstreichen. Am Schluss prüfen:
+        Ist das Ergebnis plausibel?
+\end{itemize}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Dezimale Stunden und Minuten]
+\[ 1.5\,\text{h} = 1\,\text{h}\ 30\,\text{min} \qquad
+   2.25\,\text{h} = 2\,\text{h}\ 15\,\text{min} \qquad
+   45\,\text{min} = \tfrac{45}{60}\,\text{h} = 0.75\,\text{h} \]
+\falsch\quad $1.5$\,h $= 1$\,h $50$\,min \qquad \falsch\quad $54$\,min $=
+0.54$\,h
+\end{beispiel}
+
+\begin{beispiel}[2: Geschwindigkeit mit Einheiten]
+$90$\,km in $54$\,min. Zuerst die Zeit in Stunden: $54$\,min $=
+\frac{54}{60}$\,h $= 0.9$\,h.
+\[ v = \frac{90\,\text{km}}{0.9\,\text{h}} = 100\,\frac{\text{km}}{\text{h}} \]
+Oder mit dem Dreisatz: in $54$\,min $90$\,km, in $6$\,min $10$\,km, in
+$60$\,min $100$\,km.
+\end{beispiel}
+
+\begin{beispiel}[3: Flächeneinheiten]
+$1\,\text{m} = 100\,\text{cm}$, aber $1\,\text{m}^2 = 100\,\text{cm} \cdot
+100\,\text{cm} = 10\,000\,\text{cm}^2$.
+
+\falsch\quad $3\,\text{m}^2 = 300\,\text{cm}^2$ \quad (richtig:
+$30\,000\,\text{cm}^2$)
+\end{beispiel}
+
+\begin{beispiel}[4: Uhrzeiten rechnen]
+7:42 Uhr $+ 54$\,min: \ bis 8:00 Uhr sind es $18$\,min, dann bleiben noch
+$36$\,min. Ankunft: 8:36 Uhr.
+
+\falsch\quad 7:96 Uhr \quad (Minuten wie Dezimalstellen behandelt)
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Die Umrechnung zwischen Dezimalstunden und Minuten ist eine der häufigsten
+Fehlerquellen in Physik und Geographie. Der Taschenrechner zeigt
+Dezimalstunden; viele Schülerinnen und Schüler lesen die Stellen nach dem Punkt
+als Minuten. Die Flächen- und Volumeneinheiten werden in Modul 8.1 vertieft.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{schreibweisen}
+\begin{itemize}
+  \item Uhrzeiten schreibt man in der Schweiz meist mit Punkt (7.42 Uhr), in
+        diesem Kurs mit Doppelpunkt (7:42 Uhr), um sie von Dezimalzahlen zu
+        unterscheiden. Zeitdauern schreibt man besser mit Einheiten: $1$\,h
+        $30$\,min.
+  \item Geschwindigkeiten: km/h, m/s; $1$\,m/s $= 3.6$\,km/h. Auf Englisch:
+        \emph{speed}, \emph{mph} (miles per hour; $1$ mile $\approx
+        1.6$\,km).
+\end{itemize}
+\end{schreibweisen}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Schreiben Sie um.
+\begin{multicols}{3}
+\begin{parts}
+  \part $2.5$\,h in h und min
+  \part $1.2$\,h in min
+  \part $40$\,min in h
+  \part $3$\,h $45$\,min in h
+  \part $2.5$\,m$^2$ in cm$^2$
+  \part $5$\,dm$^3$ in Liter
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $2$\,h $30$\,min \quad b) $72$\,min \quad c) $\frac{2}{3}$\,h $\approx
+  0.67$\,h \quad d) $3.75$\,h \quad e) $25\,000$\,cm$^2$ \quad f) $5$\,Liter
+\end{solution}
+\kurz{a) $2$\,h $30$\,min \quad b) $72$\,min \quad c) $\frac{2}{3}$\,h $\approx 0.67$\,h \quad d) $3.75$\,h \quad e) $25\,000$\,cm$^2$ \quad f) $5$\,l}
+\raum{2.5cm}
+
+\question Eine Velofahrerin fährt $27$\,km in $1$\,h $30$\,min. Wie hoch ist
+ihre Durchschnittsgeschwindigkeit? Wie lange braucht sie bei gleichem Tempo
+für $45$\,km?
+\begin{solution}
+  $v = 27 \geteilt 1.5 = 18$\,km/h; \ $45 \geteilt 18 = 2.5$\,h $= 2$\,h
+  $30$\,min
+\end{solution}
+\kurz{$18$\,km/h; \ $2$\,h $30$\,min}
+\raum{2.5cm}
+
+\question Streichen Sie zuerst die Angaben durch, die Sie nicht brauchen, und
+lösen Sie dann.
+
+Ein Schulzimmer ist $9$\,m lang, $7$\,m breit und $3$\,m hoch. Es hat $3$
+Fenster und $24$ Plätze. Der Boden soll mit Platten von $50$\,cm $\times$
+$50$\,cm belegt werden. Wie viele Platten braucht es mindestens?
+\begin{solution}
+  Überflüssig: Höhe, Fenster, Plätze. Fläche $9 \cdot 7 = 63$\,m$^2$; eine
+  Platte $0.5 \cdot 0.5 = 0.25$\,m$^2$; $63 \geteilt 0.25 = 252$ Platten.
+  (Oder: $18$ Platten der Länge nach, $14$ der Breite nach, $18 \cdot 14 =
+  252$.)
+\end{solution}
+\kurz{$252$ Platten (Höhe, Fenster und Plätze sind überflüssig)}
+\raum{3cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Rechnen mit Grössen ist das tägliche Brot der Naturwissenschaften: In Physik
+und Chemie gehört zu jeder Zahl eine Einheit, und die Einheit zeigt oft, ob
+eine Formel richtig angewendet wurde. Auch in Geographie (Massstab,
+Bevölkerungsdichte) und im Alltag (Fahrpläne, Rezepte) brauchen Sie es ständig.
+\end{ausblick}
+
+\begin{exitfrage}
+Ein Wanderweg ist $10$\,km lang. Sie gehen mit $4$\,km/h und starten um
+9:15 Uhr. Wann kommen Sie an?
+\ifprintanswers\par\medskip\textbf{Lösung:} $10 \geteilt 4 = 2.5$\,h $= 2$\,h
+$30$\,min, Ankunft 11:45 Uhr
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}
