@@ -164,6 +164,30 @@ in the teacher version.
   *Bruchstelle* is the lowest level not solved securely.
 - Teacher version contains solutions and interpretation notes
   («Interpretation:» = which misconception an error indicates).
+- Source: `standortbestimmung/standortbestimmung.tex`. Version-dependent
+  content via `\nachVersion{V1}{V2}{V3}{V4}` (abbreviated `\nv`); items are
+  labelled by field with `\feldaufgabe{3A}`, interpretation notes with
+  `\deutung{…}` inside `solution`. A scoring sheet (8 strands × A/B,
+  Bruchstelle column) is the last page.
+
+  | Field | Item (target misconception) |
+  |---|---|
+  | 1A | order decimals; number halfway between («more digits = bigger») |
+  | 1B | round to 2 decimals; plausible estimate (truncating, place value) |
+  | 2A | bigger/smaller than N without calculating («multiplying makes bigger») |
+  | 2B | order of operations, powers, negatives |
+  | 3A | compare fractions; complete an equivalent fraction |
+  | 3B | four fraction operations (adding numerators and denominators) |
+  | 4A | unit price; recipe scaling (additive thinking) |
+  | 4B | percentage of an amount; percent up and back down (base value) |
+  | 5A | matchstick pattern → term; compare n+a with bn (variable as fixed number) |
+  | 5B | simplify terms (2a+3b = 5ab, a²+a² = a⁴) |
+  | 6A | missing number box; compensation statement («=» as result) |
+  | 6B | three linear equations incl. 3x = 0 |
+  | 7A | read coordinates incl. a point on an axis |
+  | 7B | distance–time graph (height vs. steepness) |
+  | 9A | «times as many» in both directions (keyword strategy) |
+  | 9B | verbal expressions → one calculation (structure, order) |
 - A progress template (`kurs/fortschritt.tex`) lets teachers record all four
   results per student. Teachers keep this themselves; no student data in the
   repository or on the website.
@@ -381,7 +405,7 @@ via pull request.
 
 ## 11. Open points
 
-- Selection of the 16 Standortbestimmung items and their four versions
+- Timing of the Standortbestimmung (45 min) to be confirmed in the first run
 - Final weighting rule for mixed sets
 - Sources of existing exercise material to collate
 - Course title (working title for now)

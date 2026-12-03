@@ -37,7 +37,7 @@
 % Notation
 % ---------------------------------------------------------------------------
 \newcommand{\geteilt}{\mathbin{:}}
-\newcommand{\pkt}[2]{(#1\,|\,#2)}
+\newcommand{\pkt}[2]{({#1}\,|\,{#2})}
 \newcommand{\kaestchen}{\fbox{\rule{0pt}{1.1em}\hspace{1.6em}}}
 \newcommand{\umf}[1]{\qquad\big|\;#1}
 \newcommand{\bruchabstand}{\setlength{\itemsep}{2.5ex}}
@@ -144,6 +144,31 @@
 \newcommand{\uebungsblatt}[2]{%
   \fk@kopf{Übungsblatt}{}{#1}%
   \ifx\relax#2\relax\else\vspace{-1ex}\begin{center}\small\color{fkgrau}#2\end{center}\fi}
+
+% Kopf der Standortbestimmung (Version aus \version{n})
+\newcommand{\fk@monat}{\nachVersion{August}{November}{Februar}{Mai}}
+\newcommand{\standortkopf}{%
+  \pagestyle{headandfoot}
+  \firstpageheader{\kurs}{}{\ifprintanswers\textcolor{fkrot}{\textbf{Lehrpersonenversion}}\fi}
+  \runningheader{\kurs}{Standortbestimmung, Version \fk@version}{\ifprintanswers\textcolor{fkrot}{Lehrperson}\fi}
+  \firstpageheadrule\runningheadrule
+  \footer{}{Seite \thepage\ von \numpages}{}
+  \begin{center}
+    {\LARGE\bfseries Standortbestimmung Mathematik}\\[0.6ex]
+    {\large\color{fkblau}Version \fk@version\ (\fk@monat)}
+  \end{center}
+  \ifprintanswers\else
+    \medskip\noindent
+    \begin{tabular}{@{}p{0.55\textwidth}l@{}}
+      \textbf{Name:} \makebox[6cm]{\hrulefill} & \textbf{Klasse:} \makebox[2.5cm]{\hrulefill}
+    \end{tabular}\par\medskip
+  \fi}
+% Aufgabe mit fester Bezeichnung (z.B. 3A) statt fortlaufender Nummer
+\newcommand{\feldaufgabe}[1]{%
+  \needspace{9\baselineskip}%
+  \renewcommand{\questionlabel}{\textbf{#1}}\question}
+% Hinweis zur Deutung einer Antwort (nur Lehrpersonenversion, in solution)
+\newcommand{\deutung}[1]{\par\smallskip\textit{Interpretation:} #1}
 
 % Abschnittsüberschrift
 \newcommand{\abschnitt}[1]{\par\needspace{5\baselineskip}\medskip
