@@ -21,17 +21,17 @@ zugang:
 
 # Impressum (Seite impressum.html). Leere Felder erscheinen als «[bitte ergänzen]».
 impressum:
-  verantwortlich: ""   # Name der verantwortlichen Person(en)
-  institution: ""      # z. B. Schule
-  adresse: ""          # Strasse, PLZ Ort; Zeilen mit | trennen
-  email: ""            # Kontaktadresse
-  lizenz: ""           # z. B. CC BY-SA 4.0; leer = alle Rechte vorbehalten
+  verantwortlich: "Oliver De Capitani" # Name der verantwortlichen Person(en)
+  institution: "Gymnasium Muttenz" # z. B. Schule
+  adresse: "Gründenstrasse 30 | 4132 Muttenz" # Strasse, PLZ Ort; Zeilen mit | trennen
+  email: "" # Kontaktadresse
+  lizenz: "" # z. B. CC BY-SA 4.0; leer = alle Rechte vorbehalten
 
 # Gemischte Übungen
 mischserien:
-  ab_woche: 6          # erste Woche mit gemischten Übungen
-  aufgaben: 7          # Aufgaben pro Serie
+  ab_woche: 6 # erste Woche mit gemischten Übungen
+  aufgaben: 7 # Aufgaben pro Serie
   versionen: [A, B]
-  anteil_neu: 0.5      # Anteil aus den drei zuletzt behandelten Modulen
-  zuletzt: 3           # wie viele Module als «zuletzt behandelt» gelten
+  anteil_neu: 0.5 # Anteil aus den drei zuletzt behandelten Modulen
+  zuletzt: 3 # wie viele Module als «zuletzt behandelt» gelten
   niveaus: [A, B, C]
