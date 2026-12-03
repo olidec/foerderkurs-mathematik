@@ -1,0 +1,256 @@
+% @id: 3.1
+% @kurz: Bruch als Anteil, als Zahl auf dem Zahlenstrahl und als Division; vergleichen, erweitern, kürzen
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\modul{3.1}{Brüche als Zahlen}
+  {Brüche als Zahlen verstehen, sie auf dem Zahlenstrahl einordnen und
+   vergleichen, ohne zu rechnen.}
+
+\begin{wann}
+Wenn Sie nicht sicher sagen können, ob $\frac{3}{5}$ oder $\frac{3}{8}$
+grösser ist. Oder wenn Brüche für Sie «Teile einer Pizza» sind, aber keine
+Zahlen, mit denen man rechnen kann.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  3 min & Einstieg: verdeckt antworten, dann Begründungen sammeln \\
+  4 min & Merkkasten: drei Sichtweisen, Erweitern und Kürzen \\
+  4 min & Beispiele 1 und 2 (Vergleichsstrategien) \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 3 und die anderen Schreibweisen lesen die Schülerinnen und Schüler
+selbst. \textbf{Verknüpfung:} Standortbestimmung 3A; Übungsfeld 3A; weiter
+mit Modul 3.2.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+\begin{enumerate}
+  \item Welcher Bruch ist grösser: \ $\dfrac{3}{5}$ \ oder \ $\dfrac{3}{8}$?
+  \item Markieren Sie $\dfrac{5}{4}$ ungefähr auf dem Zahlenstrahl.
+        \begin{center}
+        \begin{tikzpicture}[x=5cm]
+          \draw[thick, ->] (0,0) -- (2.15,0);
+          \foreach \x in {0,1,2} {
+            \draw (\x,0.15) -- (\x,-0.15);
+            \node[below] at (\x,-0.15) {$\x$};
+          }
+          \ifprintanswers
+            \fill[fkrot] (1.25,0) circle (2.5pt)
+              node[above=3pt] {$\frac{5}{4}$};
+          \fi
+        \end{tikzpicture}
+        \end{center}
+\end{enumerate}
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+\textbf{1)} Wer $\frac{3}{8}$ wählt, vergleicht den Nenner wie eine natürliche
+Zahl: «$8$ ist grösser als $5$». Richtig ist $\frac{3}{5}$: Fünftel sind
+grösser als Achtel.
+
+\textbf{2)} Viele zögern, weil ein Bruch für sie ein Teil «von einem Ganzen»
+und darum kleiner als $1$ ist. Andere setzen $\frac{5}{4}$ zwischen $4$ und
+$5$ oder in die Nähe von $0.5$. Die Aufgabe zeigt, ob Brüche als Zahlen
+verstanden werden.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+Ein Bruch wie $\dfrac{3}{4}$ lässt sich auf drei Arten lesen:
+\begin{itemize}
+  \item \textbf{als Anteil:} $3$ von $4$ gleich grossen Teilen eines Ganzen;
+  \item \textbf{als Zahl:} ein Punkt auf dem Zahlenstrahl, zwischen $0$ und
+        $1$ (Brüche können auch grösser als $1$ sein: $\frac{5}{4}$);
+  \item \textbf{als Division:} $\dfrac{3}{4} = 3 \geteilt 4 = 0.75$.
+\end{itemize}
+\textbf{Erweitern und Kürzen:} Zähler und Nenner mit derselben Zahl
+multiplizieren oder durch dieselbe Zahl dividieren. Der Wert bleibt gleich:
+\[ \frac{2}{3} = \frac{2 \cdot 4}{3 \cdot 4} = \frac{8}{12} \qquad\qquad
+   \frac{15}{20} = \frac{15 \geteilt 5}{20 \geteilt 5} = \frac{3}{4} \]
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Brüche vergleichen, ohne zu rechnen]
+\begin{itemize}
+  \item \textbf{Gleicher Zähler:} $\frac{3}{5} > \frac{3}{8}$, denn Fünftel
+        sind grösser als Achtel. Je grösser der Nenner, desto kleiner die
+        Teile.
+  \item \textbf{Gleicher Nenner:} $\frac{5}{9} > \frac{4}{9}$, denn es sind
+        mehr gleich grosse Teile.
+  \item \textbf{Vergleich mit $\frac{1}{2}$:} $\frac{4}{9} < \frac{1}{2} <
+        \frac{5}{8}$, denn $4$ ist weniger als die Hälfte von $9$, und $5$
+        ist mehr als die Hälfte von $8$.
+  \item \textbf{Abstand zu $1$:} $\frac{7}{8}$ oder $\frac{8}{9}$? Bei
+        $\frac{7}{8}$ fehlt $\frac{1}{8}$ bis zum Ganzen, bei $\frac{8}{9}$
+        nur $\frac{1}{9}$. Also ist $\frac{8}{9}$ grösser.
+\end{itemize}
+\falsch\quad «$\frac{3}{8}$ ist grösser als $\frac{3}{5}$, weil $8$ grösser
+ist als $5$.»
+\end{beispiel}
+
+\begin{beispiel}[2: Brüche auf dem Zahlenstrahl]
+\begin{center}
+\begin{tikzpicture}[x=6cm]
+  \draw[thick, ->] (0,0) -- (2.1,0);
+  \foreach \i in {0,...,8} \draw (\i/4,0.12) -- (\i/4,-0.12);
+  \foreach \x/\t in {0/0, 1/1, 2/2} \node[below] at (\x,-0.15) {$\t$};
+  \foreach \x/\t in {0.25/\frac{1}{4}, 0.5/\frac{2}{4}, 0.75/\frac{3}{4},
+                     1.25/\frac{5}{4}, 1.5/\frac{6}{4}, 1.75/\frac{7}{4}}
+    \node[above] at (\x,0.12) {$\t$};
+  \node[below, font=\small, fkgrau] at (0.5,-0.15) {$=\frac{1}{2}$};
+  \node[below, font=\small, fkgrau] at (1.5,-0.15) {$=1\frac{1}{2}$};
+\end{tikzpicture}
+\end{center}
+Von $0$ bis $1$ sind es vier Viertel, also ist $\frac{4}{4} = 1$, und
+$\frac{5}{4}$ liegt ein Viertel rechts von $1$.
+\end{beispiel}
+
+\begin{beispiel}[3: Ein Bruch ist eine Division]
+\[ \frac{3}{4} = 3 \geteilt 4 = 0.75 \qquad \frac{1}{5} = 0.2 \qquad
+   \frac{7}{2} = 3.5 \qquad \frac{2}{3} = 0.666\ldots \]
+Darum kann man jeden Bruch mit dem Taschenrechner in eine Dezimalzahl
+umwandeln: Zähler durch Nenner.
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Beispiel 1 enthält die vier Vergleichsstrategien der Standortbestimmung 3A.
+Wichtig ist der Hinweis, dass das Gleichnamigmachen immer funktioniert, aber
+oft unnötig ist. Wer mit den Strategien vergleicht, zeigt Zahlverständnis;
+wer nur gleichnamig macht, wendet ein Verfahren an. Beides ist zulässig,
+aber nur das Erste hilft beim Überschlagen.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{schreibweisen}
+\begin{itemize}
+  \item Auf einer Zeile schreibt man \texttt{3/4}. Achtung bei längeren
+        Ausdrücken: \texttt{1/2x} kann $\frac{1}{2}x$ oder $\frac{1}{2x}$
+        bedeuten. Klammern schaffen Klarheit (siehe Modul 2.1).
+  \item Brüche grösser als $1$ schreibt man manchmal als \emph{gemischte
+        Zahl}: $\frac{7}{4} = 1\frac{3}{4}$. Am Gymnasium verwendet man fast
+        immer $\frac{7}{4}$, weil $1\frac{3}{4}$ leicht mit $1 \cdot
+        \frac{3}{4}$ verwechselt wird.
+  \item Auf Englisch: \emph{numerator} (Zähler), \emph{denominator} (Nenner),
+        «three quarters» oder «three fourths» für $\frac{3}{4}$.
+\end{itemize}
+\end{schreibweisen}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Welcher Bruch ist grösser? Begründen Sie, \textbf{ohne} gleichnamig
+zu machen.
+\begin{multicols}{4}
+\begin{parts}
+  \part $\dfrac{2}{7}$ oder $\dfrac{2}{9}$
+  \part $\dfrac{5}{11}$ oder $\dfrac{7}{11}$
+  \part $\dfrac{3}{7}$ oder $\dfrac{5}{9}$
+  \part $\dfrac{9}{10}$ oder $\dfrac{11}{12}$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $\frac{2}{7}$ (Siebtel sind grösser als Neuntel) \quad
+  b) $\frac{7}{11}$ (mehr Elftel) \quad
+  c) $\frac{5}{9}$ ($\frac{3}{7} < \frac{1}{2} < \frac{5}{9}$) \quad
+  d) $\frac{11}{12}$ (kleinerer Abstand zu $1$)
+\end{solution}
+\kurz{a) $\frac{2}{7}$ \quad b) $\frac{7}{11}$ \quad c) $\frac{5}{9}$ \quad d) $\frac{11}{12}$}
+\raum{2.4cm}
+
+\question Ordnen Sie die Zahlen den Buchstaben auf dem Zahlenstrahl zu.
+\[ \frac{1}{2} \qquad \frac{3}{2} \qquad \frac{1}{3} \qquad \frac{4}{3}
+   \qquad 0.75 \]
+\begin{center}
+\begin{tikzpicture}[x=6cm]
+  \draw[thick, ->] (0,0) -- (2.1,0);
+  \foreach \x in {0,1,2} {
+    \draw (\x,0.15) -- (\x,-0.15);
+    \node[below] at (\x,-0.15) {$\x$};
+  }
+  \foreach \x/\n in {0.3333/A, 0.5/B, 0.75/C, 1.3333/D, 1.5/E}
+    \draw[->, fkblau, thick] (\x,0.8) node[above, font=\small] {$\n$} -- (\x,0.12);
+\end{tikzpicture}
+\end{center}
+\begin{solution}
+  $A = \frac{1}{3}$, \ $B = \frac{1}{2}$, \ $C = 0.75$, \ $D = \frac{4}{3}$,
+  \ $E = \frac{3}{2}$
+\end{solution}
+\kurz{$A = \frac{1}{3}$, \ $B = \frac{1}{2}$, \ $C = 0.75$, \ $D = \frac{4}{3}$, \ $E = \frac{3}{2}$}
+
+\question Ergänzen Sie.
+\begin{multicols}{4}
+\begin{parts}
+  \part $\dfrac{3}{5} = \dfrac{\kaestchen}{20}$
+  \part $\dfrac{18}{24} = \dfrac{3}{\kaestchen}$
+  \part $\dfrac{\kaestchen}{6} = \dfrac{10}{12}$
+  \part $\dfrac{1}{2} = \dfrac{7}{\kaestchen}$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $12$ \quad b) $4$ \quad c) $5$ \quad d) $14$
+\end{solution}
+\kurz{a) $12$ \quad b) $4$ \quad c) $5$ \quad d) $14$}
+\raum{1.2cm}
+
+\question Schreiben Sie als Dezimalzahl.
+\begin{multicols}{5}
+\begin{parts}
+  \part $\dfrac{1}{4}$
+  \part $\dfrac{3}{10}$
+  \part $\dfrac{2}{5}$
+  \part $\dfrac{9}{4}$
+  \part $\dfrac{1}{8}$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $0.25$ \quad b) $0.3$ \quad c) $0.4$ \quad d) $2.25$ \quad e) $0.125$
+\end{solution}
+\kurz{a) $0.25$ \quad b) $0.3$ \quad c) $0.4$ \quad d) $2.25$ \quad e) $0.125$}
+\raum{1.2cm}
+
+\question Ben sagt: «$\dfrac{3}{4}$ und $\dfrac{4}{5}$ sind gleich gross,
+weil bei beiden genau ein Teil fehlt.» Stimmt das? Begründen Sie.
+\begin{solution}
+  Nein. Bei $\frac{3}{4}$ fehlt ein Viertel, bei $\frac{4}{5}$ ein Fünftel.
+  Ein Fünftel ist kleiner als ein Viertel, also ist $\frac{4}{5}$ näher bei
+  $1$ und grösser: $\frac{4}{5} = 0.8 > 0.75 = \frac{3}{4}$.
+\end{solution}
+\kurz{Nein: Bei $\frac{4}{5}$ fehlt nur ein Fünftel, also ist $\frac{4}{5} > \frac{3}{4}$.}
+\zeilen{2cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Brüche stecken in Prozenten ($\frac{1}{4} = 25\,\%$), in Massstäben, in
+Wahrscheinlichkeiten und in fast jeder Formel der Physik. Und Terme mit
+Brüchen wie $\frac{x}{2} + \frac{x}{3}$ funktionieren genau wie Brüche mit
+Zahlen. Wie man mit Brüchen rechnet, zeigt Modul 3.2.
+\end{ausblick}
+
+\begin{exitfrage}
+Ordnen Sie der Grösse nach: \quad $\dfrac{2}{5} \qquad \dfrac{2}{3}
+\qquad \dfrac{1}{2}$
+\ifprintanswers\par\medskip\textbf{Lösung:}
+$\frac{2}{5} < \frac{1}{2} < \frac{2}{3}$
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

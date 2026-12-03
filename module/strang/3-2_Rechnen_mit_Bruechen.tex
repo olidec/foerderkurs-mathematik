@@ -1,0 +1,234 @@
+% @id: 3.2
+% @kurz: Gleichnamig machen, multiplizieren, dividieren; ganze Zahl mal Bruch
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+\usepackage{cancel}
+
+% Streifen mit n Teilen, davon k gefärbt: \streifen{n}{k}{Farbe}
+\newcommand{\streifen}[3]{%
+  \begin{tikzpicture}[x=0.7cm, y=0.55cm]
+    \fill[#3] (0,0) rectangle (#2,1);
+    \foreach \i in {1,...,#1} \draw (\i-1,0) rectangle (\i,1);
+  \end{tikzpicture}}
+
+\begin{document}
+
+\modul{3.2}{Rechnen mit Brüchen}
+  {Brüche addieren, subtrahieren, multiplizieren und dividieren und das
+   Ergebnis mit einem Überschlag prüfen.}
+
+\begin{wann}
+Wenn Sie die Regeln für Brüche verwechseln: Wann braucht es einen gemeinsamen
+Nenner, wann nicht? Oder wenn Sie bei Gleichungen und Formeln mit Brüchen
+stecken bleiben.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  3 min & Einstieg: Behauptung prüfen lassen \\
+  5 min & Merkkasten: die vier Regeln, mit Beispiel 1 (Streifen) \\
+  3 min & Beispiele 2 und 3 \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 4 und die anderen Schreibweisen lesen die Schülerinnen und Schüler
+selbst. \textbf{Verknüpfung:} Standortbestimmung 3B; Übungsfeld 3B;
+Voraussetzung: Modul 3.1 (Erweitern und Kürzen).
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+Tim behauptet: \quad $\dfrac{1}{2} + \dfrac{1}{3} = \dfrac{2}{5}$
+
+Ohne zu rechnen: Kann das stimmen? Vergleichen Sie das Ergebnis mit
+$\frac{1}{2}$.
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+Die Pointe: $\frac{2}{5}$ ist kleiner als $\frac{1}{2}$. Wenn man zu
+$\frac{1}{2}$ etwas dazuzählt, muss das Ergebnis aber grösser sein. Tim hat
+Zähler und Nenner getrennt addiert, als wären es zwei natürliche Zahlen. Die
+Überschlagsfrage «Muss das Ergebnis grösser oder kleiner sein?» ist das
+wichtigste Werkzeug dieses Moduls.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{5.4cm}l@{}}
+  \textbf{Addieren und Subtrahieren}
+    & zuerst gleichnamig machen, dann die Zähler addieren; der Nenner bleibt
+    & $\dfrac{2}{3} + \dfrac{1}{4} = \dfrac{8}{12} + \dfrac{3}{12} = \dfrac{11}{12}$ \\
+  \textbf{Multiplizieren}
+    & Zähler mal Zähler, Nenner mal Nenner; kein gemeinsamer Nenner nötig
+    & $\dfrac{3}{4} \cdot \dfrac{2}{5} = \dfrac{3 \cdot 2}{4 \cdot 5} = \dfrac{6}{20} = \dfrac{3}{10}$ \\
+  \textbf{Dividieren}
+    & mit dem Kehrwert des zweiten Bruchs multiplizieren
+    & $\dfrac{2}{5} \geteilt \dfrac{3}{4} = \dfrac{2}{5} \cdot \dfrac{4}{3} = \dfrac{8}{15}$ \\
+  \textbf{Ganze Zahl mal Bruch}
+    & nur den Zähler multiplizieren, denn $3 = \frac{3}{1}$
+    & $3 \cdot \dfrac{2}{7} = \dfrac{3}{1} \cdot \dfrac{2}{7} = \dfrac{6}{7}$
+\end{tabular}
+
+\smallskip
+Am Schluss kürzen. Beim Multiplizieren darf man schon \emph{vor} dem
+Ausrechnen kürzen.
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Warum braucht es beim Addieren einen gemeinsamen Nenner?]
+Halbe und Drittel kann man nicht direkt zusammenzählen, weil die Teile
+verschieden gross sind. In Sechstel zerlegt geht es:
+\begin{center}
+\begin{tabular}{rcl}
+  $\frac{1}{2} = \frac{3}{6}$ & & \streifen{6}{3}{fkblau!35} \\[0.3ex]
+  $\frac{1}{3} = \frac{2}{6}$ & & \streifen{6}{2}{fkgruen!35} \\[0.3ex]
+  $\frac{1}{2} + \frac{1}{3} = \frac{5}{6}$ & & \streifen{6}{5}{fkorange!35}
+\end{tabular}
+\end{center}
+\falsch\quad $\dfrac{1}{2} + \dfrac{1}{3} = \dfrac{2}{5}$ \quad (Zähler und
+Nenner getrennt addiert; das Ergebnis wäre kleiner als $\frac{1}{2}$)
+\end{beispiel}
+
+\begin{beispiel}[2: Ganze Zahl mal Bruch]
+$3 \cdot \dfrac{2}{7}$ heisst: dreimal zwei Siebtel, also sechs Siebtel.
+\[ 3 \cdot \frac{2}{7} = \frac{2}{7} + \frac{2}{7} + \frac{2}{7} = \frac{6}{7} \]
+\falsch\quad $3 \cdot \dfrac{2}{7} = \dfrac{6}{21}$ \quad (Zähler und Nenner
+multipliziert; das ist Erweitern, der Wert bliebe $\frac{2}{7}$)
+\end{beispiel}
+
+\begin{beispiel}[3: Vor dem Multiplizieren kürzen]
+\[ \frac{4}{9} \cdot \frac{3}{8}
+   = \frac{\overset{1}{\cancel{4}} \cdot \overset{1}{\cancel{3}}}
+          {\underset{3}{\cancel{9}} \cdot \underset{2}{\cancel{8}}}
+   = \frac{1}{6} \]
+$4$ und $8$ teilt man durch $4$, $3$ und $9$ durch $3$. Die Zahlen bleiben
+klein, und das Ergebnis ist schon gekürzt.
+\end{beispiel}
+
+\begin{beispiel}[4: Warum dividiert man mit dem Kehrwert?]
+$3 \geteilt \frac{1}{4}$ fragt: Wie oft passt ein Viertel in $3$? In jedes
+Ganze passen $4$ Viertel, also in $3$ Ganze $12$:
+\[ 3 \geteilt \frac{1}{4} = 3 \cdot 4 = 12 \]
+Durch einen Bruch kleiner als $1$ zu dividieren, macht das Ergebnis grösser.
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Die Fehler in Beispiel 1 und 2 sind die häufigsten der Standortbestimmung
+(3B\,a und d). Beide entstehen, wenn Regeln vermischt werden: In Beispiel 1
+wird die «Multiplikationsregel» auf das Addieren übertragen, in Beispiel 2
+das Erweitern auf das Multiplizieren. Beispiel 4 knüpft an die
+Standortbestimmung 2A an («Dividieren verkleinert»).
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{schreibweisen}
+\begin{itemize}
+  \item Viele Lehrmittel schreiben für die Division einen Doppelbruch:
+        $\dfrac{\;\frac{2}{5}\;}{\;\frac{3}{4}\;} = \frac{2}{5} \geteilt
+        \frac{3}{4}$.
+  \item Der Taschenrechner kann mit Brüchen rechnen (Bruchtaste) und zeigt das
+        Ergebnis gekürzt. Nützlich zum Kontrollieren, aber an Prüfungen ohne
+        Taschenrechner müssen Sie es selbst können.
+  \item Auf Englisch heisst der Kehrwert \emph{reciprocal}; die Regel lautet
+        oft «keep, change, flip».
+\end{itemize}
+\end{schreibweisen}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Berechnen Sie und kürzen Sie so weit wie möglich.
+\begin{multicols}{3}
+\begin{parts}
+  \bruchabstand
+  \part $\dfrac{3}{8} + \dfrac{1}{8}$
+  \part $\dfrac{1}{4} + \dfrac{1}{6}$
+  \part $\dfrac{5}{6} - \dfrac{1}{4}$
+  \part $\dfrac{2}{3} \cdot \dfrac{6}{7}$
+  \part $\dfrac{5}{8} \cdot \dfrac{4}{15}$
+  \part $\dfrac{3}{4} \geteilt \dfrac{1}{2}$
+  \part $\dfrac{4}{9} \geteilt \dfrac{2}{3}$
+  \part $5 \cdot \dfrac{3}{10}$
+  \part $2 \geteilt \dfrac{1}{3}$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $\frac{1}{2}$ \quad b) $\frac{5}{12}$ \quad c) $\frac{7}{12}$ \quad
+  d) $\frac{4}{7}$ \quad e) $\frac{1}{6}$ \quad f) $\frac{3}{2}$ \quad
+  g) $\frac{2}{3}$ \quad h) $\frac{3}{2}$ \quad i) $6$
+\end{solution}
+\kurz{a) $\frac{1}{2}$ \quad b) $\frac{5}{12}$ \quad c) $\frac{7}{12}$ \quad d) $\frac{4}{7}$ \quad e) $\frac{1}{6}$ \quad f) $\frac{3}{2}$ \quad g) $\frac{2}{3}$ \quad h) $\frac{3}{2}$ \quad i) $6$}
+\raum{3.5cm}
+
+\question Ist das Ergebnis grösser oder kleiner als $1$? Entscheiden Sie
+\textbf{ohne} zu rechnen.
+\begin{multicols}{4}
+\begin{parts}
+  \part $\dfrac{2}{3} + \dfrac{1}{2}$
+  \part $\dfrac{2}{3} \cdot \dfrac{1}{2}$
+  \part $\dfrac{2}{3} \geteilt \dfrac{1}{2}$
+  \part $\dfrac{1}{3} + \dfrac{1}{4}$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) grösser ($\frac{2}{3}$ ist schon mehr als die Hälfte) \quad
+  b) kleiner (die Hälfte von $\frac{2}{3}$) \quad
+  c) grösser ($\frac{1}{2}$ passt mehr als einmal in $\frac{2}{3}$) \quad
+  d) kleiner (beide kleiner als $\frac{1}{2}$)
+\end{solution}
+\kurz{a) grösser \quad b) kleiner \quad c) grösser \quad d) kleiner}
+
+\question Ein Rezept für $4$ Personen braucht $\frac{3}{4}$ Liter Milch.
+Wie viel Milch braucht man für $6$ Personen?
+\begin{solution}
+  Für eine Person $\frac{3}{4} \geteilt 4 = \frac{3}{16}$ Liter, für sechs
+  Personen $6 \cdot \frac{3}{16} = \frac{18}{16} = \frac{9}{8}$ Liter
+  ($1.125$ Liter). Oder: $6$ Personen sind $\frac{3}{2}$-mal so viele, also
+  $\frac{3}{2} \cdot \frac{3}{4} = \frac{9}{8}$.
+\end{solution}
+\kurz{$\frac{9}{8}$ Liter $= 1.125$ Liter}
+\raum{2.5cm}
+
+\question Mira rechnet: \quad $\dfrac{3}{5} \geteilt \dfrac{3}{10} =
+\dfrac{5}{3} \cdot \dfrac{3}{10} = \dfrac{1}{2}$
+
+Finden Sie den Fehler, rechnen Sie richtig, und prüfen Sie das Ergebnis mit
+einer Überlegung.
+\begin{solution}
+  Mira hat den Kehrwert des \emph{ersten} Bruchs genommen. Richtig:
+  $\frac{3}{5} \cdot \frac{10}{3} = 2$. Prüfung: $\frac{3}{10}$ ist die Hälfte
+  von $\frac{3}{5} = \frac{6}{10}$, passt also zweimal hinein.
+\end{solution}
+\kurz{Kehrwert des zweiten Bruchs: $\frac{3}{5} \cdot \frac{10}{3} = 2$.}
+\raum{2.5cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Mit Brüchen rechnen Sie wieder bei Prozenten, bei Gleichungen wie
+$\frac{x}{2} + \frac{x}{3} = 10$ und bei Termen mit Variablen (Modul 3.4).
+Die Regeln sind dort genau dieselben, nur stehen Buchstaben statt Zahlen.
+\end{ausblick}
+
+\begin{exitfrage}
+Berechnen Sie: \quad $\dfrac{1}{2} + \dfrac{2}{5}$ \quad und \quad
+$\dfrac{1}{2} \cdot \dfrac{2}{5}$
+\ifprintanswers\par\medskip\textbf{Lösung:} $\frac{5}{10} + \frac{4}{10} =
+\frac{9}{10}$ \ und \ $\frac{2}{10} = \frac{1}{5}$
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

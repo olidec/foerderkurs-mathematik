@@ -1,0 +1,232 @@
+% @id: 5.2
+% @kurz: Gleichartige Terme zusammenfassen, multiplizieren, ausmultiplizieren, Minus vor der Klammer
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\modul{5.2}{Terme umformen}
+  {Terme vereinfachen und ausmultiplizieren und eine Umformung mit Zahlen
+   überprüfen.}
+
+\begin{wann}
+Wenn Sie nicht sicher sind, ob $2a + 3b$ dasselbe ist wie $5ab$. Oder wenn
+beim Auflösen von Klammern, besonders mit einem Minus davor, oft ein
+Vorzeichen falsch ist.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  3 min & Einstieg: richtig oder falsch? Mit Zahlen prüfen lassen \\
+  4 min & Merkkasten \\
+  4 min & Beispiele 1 bis 3 \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 4 und die anderen Schreibweisen lesen die Schülerinnen und Schüler
+selbst. \textbf{Verknüpfung:} Standortbestimmung 5B; Übungsfelder 5B und 5C;
+Voraussetzungen: Module 2.1, 2.2 und 5.1; weiter mit Modul 5.3.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+Richtig oder falsch? Setzen Sie für die Variablen Zahlen ein, um es zu prüfen.
+\[ \text{a)}\ \ 2a + 3b = 5ab \qquad\quad
+   \text{b)}\ \ 3 \cdot (x + 4) = 3x + 4 \qquad\quad
+   \text{c)}\ \ a^2 + a^2 = 2a^2 \]
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+a) und b) sind falsch, c) ist richtig. Mit $a = 2$, $b = 1$: $2 \cdot 2 + 3
+\cdot 1 = 7$, aber $5 \cdot 2 \cdot 1 = 10$. Mit $x = 1$: $3 \cdot 5 = 15$,
+aber $3 + 4 = 7$. Wichtig ist die Strategie: \emph{Eine einzige Zahl, bei der
+es nicht stimmt, genügt als Gegenbeispiel.} Stimmt es für eine Zahl, ist das
+noch kein Beweis; für die Kontrolle eigener Umformungen reicht eine «krumme»
+Zahl wie $x = 3$ aber fast immer.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\begin{itemize}
+  \item \textbf{Zusammenfassen} kann man nur \emph{gleichartige} Terme: gleiche
+        Variablen mit gleichen Exponenten.
+        \[ 3a + 5a = 8a \qquad 2a + 3b \ \text{bleibt} \qquad a^2 + a
+           \ \text{bleibt} \]
+  \item \textbf{Multiplizieren:} Zahlen mit Zahlen, Variablen mit Variablen.
+        \[ 3x \cdot 4x = 12x^2 \qquad 2a \cdot 5b = 10ab \]
+  \item \textbf{Ausmultiplizieren:} Jeder Summand in der Klammer wird
+        multipliziert.
+        \[ 3 \cdot (x + 4) = 3x + 12 \qquad x \cdot (x - 2) = x^2 - 2x \]
+  \item \textbf{Minus vor der Klammer:} Beim Weglassen der Klammer kehren
+        sich alle Vorzeichen in der Klammer um.
+        \[ -(a - 5) = -a + 5 \qquad (-2) \cdot (a - 5) = -2a + 10 \]
+  \item \textbf{Kontrolle:} dieselbe Zahl in den Term vorher und nachher
+        einsetzen. Beide Werte müssen gleich sein.
+\end{itemize}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Nur Gleichartiges zusammenfassen]
+\[ 4x + 3 + 2x - 7 = 6x - 4 \]
+Kontrolle mit $x = 3$: \ $12 + 3 + 6 - 7 = 14$ \ und \ $18 - 4 = 14$.
+
+\falsch\quad $2a + 3b = 5ab$ \quad (Kontrolle mit $a = 2$, $b = 1$ ergibt
+$7$ und $10$)
+\end{beispiel}
+
+\begin{beispiel}[2: Ausmultiplizieren als Fläche]
+Das Rechteck hat die Höhe $3$ und die Breite $x + 4$. Seine Fläche ist
+$3 \cdot (x + 4)$, aber auch die Summe der beiden Teilflächen:
+\begin{center}
+\begin{tikzpicture}[x=1cm, y=1cm]
+  \draw[thick, fill=fkblau!15] (0,0) rectangle (4,1.5);
+  \draw[thick, fill=fkgruen!20] (4,0) rectangle (6,1.5);
+  \node at (2,0.75) {$3x$};
+  \node at (5,0.75) {$12$};
+  \node[above] at (2,1.5) {$x$};
+  \node[above] at (5,1.5) {$4$};
+  \node[left] at (0,0.75) {$3$};
+\end{tikzpicture}
+\end{center}
+\[ 3 \cdot (x + 4) = 3x + 12 \]
+\falsch\quad $3 \cdot (x + 4) = 3x + 4$ \quad (nur der erste Summand
+multipliziert; die grüne Fläche fehlt)
+\end{beispiel}
+
+\begin{beispiel}[3: Minus vor der Klammer]
+\[ 10 - (2x - 3) = 10 - 2x + 3 = 13 - 2x \]
+Die Klammer wird als Ganzes abgezogen, also auch die $-3$. Und $-3$
+abziehen heisst $3$ addieren (Modul 2.2).
+
+\falsch\quad $10 - (2x - 3) = 10 - 2x - 3$ \quad (nur das erste Vorzeichen
+umgekehrt)
+\end{beispiel}
+
+\begin{beispiel}[4: Plus und mal bei Potenzen]
+\[ a^2 + a^2 = 2a^2 \qquad a^2 \cdot a^2 = a^4 \qquad a^2 + a
+   \ \text{bleibt} \]
+Zwei Quadrate addiert sind zwei Quadrate, nicht ein Quadrat «hoch vier».
+
+\falsch\quad $a^2 + a^2 = a^4$ \quad (Kontrolle mit $a = 3$: $9 + 9 = 18$,
+aber $3^4 = 81$)
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Die «falsch»-Zeilen in Beispiel 1 und 4 sind die häufigsten Fehler der
+Standortbestimmung 5B. Beispiel 3 ist die häufigste Fehlerquelle beim Lösen
+von Gleichungen (Modul 6.1 und 6.2). Die Kontrolle durch Einsetzen sollte in
+jeder Lektion zu Termen wiederholt werden, bis sie zur Gewohnheit wird.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{schreibweisen}
+\begin{itemize}
+  \item Die Reihenfolge der Summanden spielt keine Rolle: $13 - 2x = -2x
+        + 13$. Üblich ist, die Variablen zuerst zu schreiben, aber beides ist
+        richtig.
+  \item Auf Englisch: \emph{simplify} (vereinfachen), \emph{like terms}
+        (gleichartige Terme), \emph{expand} (ausmultiplizieren).
+  \item Viele Programme und KI-Werkzeuge vereinfachen Terme automatisch.
+        Prüfen Sie die Ausgabe trotzdem mit einer Zahl: Oft ist der Term
+        anders umgeformt, als Sie es erwarten.
+\end{itemize}
+\end{schreibweisen}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Vereinfachen Sie so weit wie möglich.
+\begin{multicols}{3}
+\begin{parts}
+  \part $5a + 2 - 3a + 6$
+  \part $3x + 4y - x + y$
+  \part $2a^2 + 3a - a^2$
+  \part $4b \cdot 3$
+  \part $2x \cdot 5x$
+  \part $3a \cdot 2b \cdot a$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $2a + 8$ \quad b) $2x + 5y$ \quad c) $a^2 + 3a$ \quad d) $12b$ \quad
+  e) $10x^2$ \quad f) $6a^2b$
+\end{solution}
+\kurz{a) $2a + 8$ \quad b) $2x + 5y$ \quad c) $a^2 + 3a$ \quad d) $12b$ \quad e) $10x^2$ \quad f) $6a^2b$}
+\raum{3cm}
+
+\needspace{12\baselineskip}
+\question Multiplizieren Sie aus und vereinfachen Sie.
+\begin{multicols}{2}
+\begin{parts}
+  \part $4 \cdot (x + 3)$
+  \part $(-3) \cdot (2a - 1)$
+  \part $x \cdot (x + 5)$
+  \part $2 \cdot (a + 4) + 3 \cdot (a - 1)$
+  \part $7 - (x + 2)$
+  \part $5x - 2 \cdot (x - 3)$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $4x + 12$ \quad b) $-6a + 3$ \quad c) $x^2 + 5x$ \quad d) $5a + 5$
+  \quad e) $5 - x$ \quad f) $3x + 6$
+\end{solution}
+\kurz{a) $4x + 12$ \quad b) $-6a + 3$ \quad c) $x^2 + 5x$ \quad d) $5a + 5$ \quad e) $5 - x$ \quad f) $3x + 6$}
+\raum{4cm}
+
+\question Richtig oder falsch? Prüfen Sie mit Zahlen und korrigieren Sie, was
+falsch ist.
+\begin{multicols}{2}
+\begin{parts}
+  \part $3a + 2a = 5a$
+  \part $3a \cdot 2a = 6a$
+  \part $2 \cdot (a + b) = 2a + 2b$
+  \part $a + a + a = a^3$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) richtig \quad b) falsch, richtig ist $6a^2$ (mit $a = 2$: $24$ statt
+  $12$) \quad c) richtig \quad d) falsch, richtig ist $3a$ (mit $a = 2$:
+  $6$ statt $8$)
+\end{solution}
+\kurz{a) richtig \quad b) falsch: $6a^2$ \quad c) richtig \quad d) falsch: $3a$}
+\raum{2.5cm}
+
+\question Ben rechnet: \quad $8 - 2 \cdot (x + 1) = 6 \cdot (x + 1) = 6x + 6$
+
+Was hat Ben falsch gemacht? Rechnen Sie richtig und prüfen Sie mit $x = 2$.
+\begin{solution}
+  Ben hat zuerst $8 - 2$ gerechnet, aber Punkt vor Strich verlangt zuerst
+  $2 \cdot (x + 1)$. Richtig: $8 - 2x - 2 = 6 - 2x$. Prüfung mit $x = 2$:
+  $8 - 2 \cdot 3 = 2$ und $6 - 4 = 2$ (Bens Term ergibt $18$).
+\end{solution}
+\kurz{$8 - 2x - 2 = 6 - 2x$ \quad (Punkt vor Strich: zuerst $2 \cdot (x + 1)$)}
+\raum{2.5cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Terme umformen ist das Handwerk für Gleichungen (Modul 6.1), für die
+binomischen Formeln (Modul 5.3) und für jede Formel, die Sie in Physik oder
+Chemie umstellen. Fast alle Fehler dort sind Fehler aus diesem Modul. Die
+umgekehrte Richtung, das \emph{Ausklammern} ($3x + 12 = 3 \cdot (x + 4)$),
+lernen Sie im Gymnasium als Nächstes.
+\end{ausblick}
+
+\begin{exitfrage}
+Vereinfachen Sie: \quad $3 \cdot (2x - 1) - 4x$
+\ifprintanswers\par\medskip\textbf{Lösung:} $6x - 3 - 4x = 2x - 3$
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

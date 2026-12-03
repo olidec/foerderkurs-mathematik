@@ -1,0 +1,256 @@
+% @id: 5.1
+% @kurz: Variable als Platzhalter für Zahlen, Einsetzen, Muster mit Termen beschreiben
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\modul{5.1}{Was ist eine Variable?}
+  {erklären, wofür eine Variable steht, Zahlen in Terme einsetzen und ein
+   Muster mit einem Term beschreiben.}
+
+\begin{wann}
+Wenn Sie sich fragen, was $x$ eigentlich «ist». Oder wenn Sie beim Einsetzen
+von Zahlen in Formeln falsche Ergebnisse erhalten, besonders bei negativen
+Zahlen.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  3 min & Einstieg: Abstimmung, dann mit Zahlen prüfen \\
+  3 min & Merkkasten \\
+  5 min & Beispiele 1 bis 3 \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 4 und die anderen Schreibweisen lesen die Schülerinnen und Schüler
+selbst. \textbf{Verknüpfung:} Standortbestimmung 5A; Übungsfeld 5A; Strang 9
+(Beispiel 3); weiter mit Modul 5.2.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+\begin{enumerate}
+  \item Was ist grösser: \ $4n$ \ oder \ $n + 4$?
+  \item Kann $a + b = a$ sein?
+\end{enumerate}
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+\textbf{1)} Viele antworten sofort «$4n$, weil Malrechnen mehr gibt». Dann mit
+Zahlen prüfen lassen: $n = 1$, $n = 2$, $n = 0$, $n = -1$. Ergebnis: Es hängt
+von $n$ ab. Wer eine feste Antwort gibt, behandelt $n$ wie eine bestimmte
+Zahl.
+
+\textbf{2)} Ja, für $b = 0$. Wer «nein, weil $b$ etwas anderes ist als $a$»
+sagt, deutet Buchstaben als Dinge oder glaubt, verschiedene Buchstaben
+müssten verschiedene Werte haben.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\begin{itemize}
+  \item Eine \textbf{Variable} ist ein Platzhalter für eine \emph{Zahl}. Man
+        kann verschiedene Zahlen einsetzen.
+  \item Ein \textbf{Term} wie $2x + 3$ ist eine Rechenvorschrift: «Nimm die
+        Zahl, verdopple sie, zähle $3$ dazu.» $2x$ bedeutet $2 \cdot x$.
+  \item Derselbe Buchstabe steht in einem Term überall für dieselbe Zahl.
+        Verschiedene Buchstaben \emph{dürfen} denselben Wert haben.
+  \item \textbf{Einsetzen:} Den Buchstaben durch die Zahl \emph{in Klammern}
+        ersetzen und dann nach den Regeln aus Modul 2.1 rechnen.
+\end{itemize}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Einsetzen mit Klammern]
+$T = 2x^2 - 3x$ \quad für $x = 4$ und für $x = -1$:
+\begin{align*}
+  x = 4\colon  &\quad 2 \cdot 4^2 - 3 \cdot 4 = 2 \cdot 16 - 12 = 20 \\
+  x = -1\colon &\quad 2 \cdot (-1)^2 - 3 \cdot (-1) = 2 \cdot 1 + 3 = 5
+\end{align*}
+\falsch\quad $2 \cdot -1^2 - 3 \cdot -1 = -2 + 3 = 1$ \quad (ohne Klammern
+wird nur die $1$ quadriert: $-1^2 = -1$)
+\end{beispiel}
+
+\begin{beispiel}[2: Ein Muster mit einem Term beschreiben]
+Tische werden in einer Reihe zusammengestellt. An jeden Tisch passen oben
+und unten je ein Stuhl, an die Enden der Reihe je ein weiterer.
+\begin{center}
+\begin{tikzpicture}[scale=0.45]
+  \foreach \start/\n/\s/\w in {0/1/4/Tisch, 6/2/6/Tische, 14/3/8/Tische} {
+    \foreach \i in {1,...,\n} {
+      \draw[thick, fill=fkblau!15] (\start+\i*1.5-1.5,0) rectangle (\start+\i*1.5,1.5);
+      \fill (\start+\i*1.5-0.75,2) circle (0.25) (\start+\i*1.5-0.75,-0.5) circle (0.25);
+    }
+    \fill (\start-0.5,0.75) circle (0.25) (\start+\n*1.5+0.5,0.75) circle (0.25);
+    \node[font=\footnotesize, align=center] at (\start+\n*0.75,-1.9) {\n\ \w\\ \s\ Stühle};
+  }
+\end{tikzpicture}
+\end{center}
+\begin{center}
+\begin{tabular}{l|cccccc}
+  Tische $n$  & $1$ & $2$ & $3$ & $4$ & $\ldots$ & $n$ \\ \hline
+  Stühle      & $4$ & $6$ & $8$ & $10$ & $\ldots$ & $2n + 2$
+\end{tabular}
+\end{center}
+Jeder Tisch bringt $2$ Stühle, dazu kommen die $2$ an den Enden. Für
+$20$ Tische: $2 \cdot 20 + 2 = 42$ Stühle.
+\end{beispiel}
+
+\begin{beispiel}[3: Eine Variable steht für eine Zahl, nicht für ein Ding]
+«An einer Schule gibt es sechsmal so viele Schülerinnen und Schüler wie
+Lehrpersonen.» Mit $s$ = Anzahl Schülerinnen und Schüler und $l$ = Anzahl
+Lehrpersonen gilt:
+\[ s = 6 \cdot l \]
+Prüfen: Bei $10$ Lehrpersonen sind es $60$ Schülerinnen und Schüler. Stimmt.
+
+\falsch\quad $6s = l$ \quad («sechs Schüler auf einen Lehrer» wörtlich
+übersetzt; mit Zahlen geprüft: bei $60$ Schülerinnen und Schülern wären es
+$360$ Lehrpersonen)
+\end{beispiel}
+
+\begin{beispiel}[4: Was ist grösser, $4n$ oder $n + 4$?]
+\begin{center}
+\begin{tabular}{c|ccccc}
+  $n$     & $-1$ & $0$ & $1$ & $\frac{4}{3}$ & $2$ \\ \hline
+  $4n$    & $-4$ & $0$ & $4$ & $\frac{16}{3}$ & $8$ \\
+  $n + 4$ & $3$  & $4$ & $5$ & $\frac{16}{3}$ & $6$
+\end{tabular}
+\end{center}
+Für kleine $n$ ist $n + 4$ grösser, für grosse $n$ ist $4n$ grösser. Gleich
+sind sie bei $n = \frac{4}{3}$. Eine Aussage über Terme gilt erst, wenn sie
+für \emph{alle} Zahlen stimmt.
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Beispiel 3 ist ein Klassiker der Forschung: Auch viele Studierende schreiben
+$6s = l$, weil sie den Satz Wort für Wort übersetzen und $s$ als Abkürzung
+für «Schüler» lesen. Die Kontrolle mit Zahlen ist die wirksamste Gegenstrategie
+und wird in Modul S2 wieder aufgenommen. Beispiel 4 löst den Einstieg auf und
+bereitet das Vergleichen von Termen in Strang 7 vor.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{schreibweisen}
+\begin{itemize}
+  \item Den Malpunkt lässt man zwischen Zahl und Variable weg: $3x = 3
+        \cdot x$, \ $ab = a \cdot b$. Am Computer muss man ihn schreiben:
+        \texttt{3*x}.
+  \item Statt «Term» sagt man auch «Ausdruck», auf Englisch
+        \emph{expression}. Eine Variable heisst \emph{variable} oder
+        \emph{unknown}.
+  \item In Formeln haben Variablen oft sprechende Namen: $v$ für die
+        Geschwindigkeit, $A$ für die Fläche. Sie stehen trotzdem für Zahlen
+        (mit Einheiten).
+\end{itemize}
+\end{schreibweisen}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Berechnen Sie den Wert des Terms für $x = 3$ und für $x = -2$.
+\begin{multicols}{3}
+\begin{parts}
+  \part $5x - 4$
+  \part $x^2 + x$
+  \part $10 - 3x$
+  \part $(x + 1)^2$
+  \part $-x^2$
+  \part $\dfrac{x + 7}{x}$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $11$; $-14$ \quad b) $12$; $2$ \quad c) $1$; $16$ \quad
+  d) $16$; $1$ \quad e) $-9$; $-4$ \quad f) $\frac{10}{3}$; $-\frac{5}{2}$
+\end{solution}
+\kurz{a) $11$; $-14$ \quad b) $12$; $2$ \quad c) $1$; $16$ \quad d) $16$; $1$ \quad e) $-9$; $-4$ \quad f) $\frac{10}{3}$; $-\frac{5}{2}$}
+\raum{3.5cm}
+
+\needspace{14\baselineskip}
+\question Quadrate werden aus Plättchen gelegt: ein Rand aus Plättchen um ein
+leeres Feld.
+\begin{center}
+\begin{tikzpicture}[scale=0.32]
+  \foreach \start/\k in {0/3, 5/4, 11/5} {
+    \foreach \i in {1,...,\k} \foreach \j in {1,...,\k} {
+      \pgfmathtruncatemacro{\rand}{(\i==1 || \i==\k || \j==1 || \j==\k) ? 1 : 0}
+      \ifnum\rand=1 \draw[fill=fkorange!40] (\start+\i-1,\j-1) rectangle (\start+\i,\j); \fi
+    }
+  }
+  \node[font=\small] at (1.5,-1.2) {Figur 1};
+  \node[font=\small] at (7,-1.2) {Figur 2};
+  \node[font=\small] at (13.5,-1.2) {Figur 3};
+\end{tikzpicture}
+\end{center}
+\begin{parts}
+  \part Wie viele Plättchen hat Figur 4? Und Figur 10?
+  \part Geben Sie einen Term für die Anzahl Plättchen in Figur $n$ an.
+\end{parts}
+\begin{solution}
+  Figur $n$ ist ein Quadrat mit Seitenlänge $n + 2$; der Rand hat
+  $4(n + 2) - 4 = 4n + 4$ Plättchen. a) Figur 4: $20$, Figur 10: $44$ \quad
+  b) $4n + 4$ (oder gleichwertig, z.\,B.\ $4(n + 1)$)
+\end{solution}
+\kurz{a) $20$; $44$ \quad b) $4n + 4$ (oder gleichwertig)}
+\raum{3cm}
+
+\question Schreiben Sie als Gleichung mit den Variablen $k$ (Kinder) und $e$
+(Erwachsene) und prüfen Sie mit Zahlen.
+\begin{parts}
+  \part In einem Zoo hat es an einem Tag dreimal so viele Kinder wie
+        Erwachsene.
+  \part Es hat $50$ Kinder mehr als Erwachsene.
+\end{parts}
+\begin{solution}
+  a) $k = 3e$ (bei $20$ Erwachsenen $60$ Kinder) \quad
+  b) $k = e + 50$
+\end{solution}
+\kurz{a) $k = 3e$ \quad b) $k = e + 50$}
+\raum{2cm}
+
+\question Gilt die Aussage immer, manchmal oder nie? Geben Sie bei
+«manchmal» ein Beispiel und ein Gegenbeispiel.
+\begin{multicols}{2}
+\begin{parts}
+  \part $a + 5 > a$
+  \part $2a > a$
+  \part $a + b = b + a$
+  \part $a^2 > a$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) immer \quad b) manchmal: stimmt für $a = 3$, nicht für $a = -3$ oder
+  $a = 0$ \quad c) immer \quad d) manchmal: stimmt für $a = 2$, nicht für
+  $a = \frac{1}{2}$ oder $a = 1$
+\end{solution}
+\kurz{a) immer \quad b) manchmal ($a = 3$ ja, $a = -3$ nein) \quad c) immer \quad d) manchmal ($a = 2$ ja, $a = \frac{1}{2}$ nein)}
+\raum{3cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Variablen sind die Sprache der ganzen Mathematik am Gymnasium. Jede Formel in
+Physik oder Chemie ist ein Term, in den Sie Zahlen einsetzen. Wie man Terme
+vereinfacht, zeigt Modul 5.2, wie man Gleichungen löst, Modul 6.1.
+\end{ausblick}
+
+\begin{exitfrage}
+Berechnen Sie $3x^2 - x$ für $x = -2$.
+\ifprintanswers\par\medskip\textbf{Lösung:} $3 \cdot (-2)^2 - (-2) = 12 + 2 =
+14$
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}
