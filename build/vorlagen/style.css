@@ -1,31 +1,43 @@
-/* Kursmaterialien – eine Schrift (Atkinson Hyperlegible), Häuschenpapier als Akzent. */
+/* Kursmaterialien – eine Schrift (Atkinson Hyperlegible).
+   Vier Farben nach Rolle: Module blau, Übungsblätter rot, gemischte Übungen grün,
+   Kurzlösungen orange. Jede Farbe hat auf der ganzen Seite dieselbe Bedeutung. */
 
 :root {
   color-scheme: light;
-  --papier: #fbfcfe;
+  --papier: #f7f9fc;
   --flaeche: #ffffff;
-  --karo: #dde6f1;
   --tinte: #0b3d6b;
+  --kopf: #0b3d6b;
+  --kopf-text: #ffffff;
+  --kopf-leise: #c9dbef;
   --text: #1c2733;
-  --leise: #586878;
-  --linie: #c3d0df;
-  --akzent: #a8701a;
+  --leise: #556575;
+  --linie: #d3dce7;
   --fokus: #1f6fd1;
-  --test: #fdf6e8;
+  --test: #fdf4e3;
+  --fehler: #b3261e;
+
+  /* als Hintergrund mit weisser Schrift lesbar (Kontrast ≥ 4.5:1) */
+  --modul: #1d5fa8;
+  --uebung: #b0362b;
+  --mix: #1b7a55;
+  --kurz: #a85509;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --papier: #121a24;
-    --flaeche: #18222e;
-    --karo: #1e2b3a;
+    --papier: #10171f;
+    --flaeche: #18212c;
     --tinte: #9cc3ef;
+    --kopf: #0e2a47;
+    --kopf-text: #f1f5fa;
+    --kopf-leise: #9fb9d6;
     --text: #e3e9f0;
     --leise: #9aa8b8;
-    --linie: #33465c;
-    --akzent: #e0a94f;
+    --linie: #2e3e50;
     --fokus: #7fb4ff;
     --test: #2a2418;
+    --fehler: #ff8a80;
   }
 }
 
@@ -48,47 +60,60 @@ pre { background: var(--flaeche); border: 1px solid var(--linie); border-radius:
   padding: 0.9rem 1rem; overflow-x: auto; font-size: 0.85rem; line-height: 1.45; }
 
 /* ----------------------------------------------------------------- Kopf */
-.kopf {
-  background-color: var(--flaeche);
-  background-image:
-    linear-gradient(var(--karo) 1px, transparent 1px),
-    linear-gradient(90deg, var(--karo) 1px, transparent 1px);
-  background-size: 20px 20px;
-  border-bottom: 1px solid var(--linie);
+.kopf { background: var(--kopf); color: var(--kopf-text); }
+/* farbiges Band aus den vier Rollenfarben */
+.kopf::after {
+  content: ""; display: block; height: 5px;
+  background: linear-gradient(90deg,
+    var(--modul) 0 25%, var(--uebung) 0 50%, var(--mix) 0 75%, var(--kurz) 0);
 }
-.kopf-inhalt, main, .fuss { max-width: 64rem; margin: 0 auto; padding-left: 1.5rem; padding-right: 1.5rem; }
-.kopf-inhalt { padding-top: 2rem; padding-bottom: 1.1rem; }
-.kurs { margin: 0; color: var(--leise); }
-h1 { color: var(--tinte); font-size: 2.1rem; line-height: 1.15; margin: 0.15rem 0 1rem; }
-nav { display: flex; flex-wrap: wrap; gap: 0.35rem 1.25rem; }
-nav a { font-weight: 700; text-decoration: none; }
+.kopf-inhalt, .nav-inhalt, main, .fuss { max-width: 64rem; margin: 0 auto; padding-left: 1.5rem; padding-right: 1.5rem; }
+.kopf-inhalt { padding-top: 1.8rem; padding-bottom: 0.4rem; }
+.kurs { margin: 0; }
+.kurs a { color: var(--kopf-leise); text-decoration: none; }
+.kurs a:hover { text-decoration: underline; }
+h1 { font-size: 2.1rem; line-height: 1.15; margin: 0.15rem 0 0.9rem; color: var(--kopf-text); }
+nav { border-top: 1px solid rgba(255, 255, 255, 0.15); }
+.nav-inhalt { display: flex; flex-wrap: wrap; gap: 0.2rem 1.4rem; padding-top: 0.6rem; padding-bottom: 0.7rem; }
+nav a { color: var(--kopf-text); font-weight: 700; text-decoration: none; }
 nav a:hover { text-decoration: underline; }
-nav .nebenlink { margin-left: auto; font-weight: 400; color: var(--leise); }
+nav .nebenlink { margin-left: auto; font-weight: 400; color: var(--kopf-leise); }
+nav .nebenlink ~ a { font-weight: 400; color: var(--kopf-leise); }
 
 /* --------------------------------------------------------------- Inhalt */
-main { padding-top: 2rem; padding-bottom: 2rem; }
+main { padding-top: 2.2rem; padding-bottom: 2rem; }
 section { margin-bottom: 2.75rem; }
 h2 { color: var(--tinte); font-size: 1.45rem; margin: 0 0 0.75rem; }
 h3 { color: var(--tinte); font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
-h4 { font-size: 1rem; margin: 1.1rem 0 0.4rem; color: var(--leise); }
-.einleitung { max-width: 42rem; }
+h4 { font-size: 1rem; margin: 1.1rem 0 0.4rem; color: var(--text); }
+.einleitung { max-width: 44rem; }
 .einleitung p { margin: 0 0 0.75rem; }
-.schritte { padding-left: 1.2rem; margin: 0; }
-.schritte li { margin: 0.3rem 0; }
-.hinweis { color: var(--leise); max-width: 42rem; margin: 0 0 1rem; }
+.lead { font-size: 1.1rem; }
+.schritte { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.5rem; }
+.schritte li {
+  background: var(--flaeche); border: 1px solid var(--linie);
+  border-left: 5px solid var(--farbe, var(--tinte)); border-radius: 4px;
+  padding: 0.5rem 0.8rem;
+}
+.rolle-modul { --farbe: var(--modul); }
+.rolle-uebung { --farbe: var(--uebung); }
+.rolle-mix { --farbe: var(--mix); }
+.rolle-kurz { --farbe: var(--kurz); }
+.hinweis { color: var(--leise); max-width: 44rem; margin: 0 0 1rem; }
 .text { max-width: 46rem; }
 .stand { color: var(--leise); font-size: 0.9rem; }
 
 .karten { display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1rem; }
 .karte {
-  background: var(--flaeche); border: 1px solid var(--linie); border-radius: 6px;
-  padding: 1rem 1.1rem 0.9rem;
+  background: var(--flaeche); border: 1px solid var(--linie);
+  border-top: 5px solid var(--modul); border-radius: 6px;
+  padding: 0.9rem 1.1rem 0.9rem;
 }
-.karte h3 { margin: 0 0 0.6rem; font-size: 1.05rem; }
+.karte h3 { margin: 0 0 0.6rem; font-size: 1.05rem; color: var(--text); }
 .nr {
   display: inline-flex; align-items: center; justify-content: center;
-  width: 1.6rem; height: 1.6rem; border-radius: 4px; margin-right: 0.2rem;
-  background: var(--tinte); color: var(--flaeche); font-size: 0.9rem;
+  min-width: 1.6rem; height: 1.6rem; padding: 0 0.3rem; border-radius: 4px; margin-right: 0.25rem;
+  background: var(--modul); color: #fff; font-size: 0.9rem;
 }
 .modulliste { list-style: none; margin: 0 0 0.7rem; padding: 0; }
 .modulliste li { padding: 0.25rem 0; display: grid; grid-template-columns: 2.2rem 1fr; align-items: baseline; }
@@ -99,16 +124,19 @@ h4 { font-size: 1rem; margin: 1.1rem 0 0.4rem; color: var(--leise); }
   font-size: 0.75rem; color: var(--leise); border: 1px solid var(--linie);
   border-radius: 999px; padding: 0 0.5rem; white-space: nowrap;
 }
-.marke.basis { color: var(--akzent); border-color: var(--akzent); }
+.marke.basis { color: var(--kurz); border-color: var(--kurz); }
 .niveaus { margin: 0; display: flex; gap: 0.4rem; align-items: center; }
 .beschriftung { color: var(--leise); font-size: 0.9rem; margin-right: 0.2rem; }
 .chip {
   display: inline-flex; align-items: center; justify-content: center;
   min-width: 2rem; height: 2rem; padding: 0 0.5rem; border-radius: 4px;
-  border: 1px solid var(--tinte); font-weight: 700; text-decoration: none;
+  background: var(--tinte); color: #fff; border: 1px solid var(--tinte);
+  font-weight: 700; text-decoration: none;
 }
-.chip:hover { background: var(--tinte); color: var(--flaeche); }
-.chip.leer { border-color: var(--linie); color: var(--leise); font-weight: 400; }
+.chip.uebung { background: var(--uebung); border-color: var(--uebung); }
+.chip.mix { background: var(--mix); border-color: var(--mix); }
+.chip:hover { filter: brightness(1.15); }
+.chip.leer { background: transparent; border-color: var(--linie); color: var(--leise); font-weight: 400; }
 
 .wochen { list-style: none; padding: 0; margin: 0;
   display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 0.5rem 1rem; }
@@ -135,12 +163,29 @@ h4 { font-size: 1rem; margin: 1.1rem 0 0.4rem; color: var(--leise); }
 .klein { font-size: 0.85rem; color: var(--leise); }
 .block { display: block; }
 
+/* -------------------------------------------------------------- Formular */
+.formular { display: grid; gap: 0.9rem; max-width: 32rem; margin-bottom: 1rem; }
+.formular label { display: grid; gap: 0.25rem; font-weight: 700; }
+.formular input, .formular textarea {
+  font: inherit; font-weight: 400; padding: 0.5rem 0.6rem; border-radius: 4px;
+  border: 1px solid var(--linie); background: var(--flaeche); color: var(--text);
+}
+.versteckt { display: none; }
+.knopf {
+  justify-self: start; font: inherit; font-weight: 700; cursor: pointer;
+  padding: 0.6rem 1.4rem; border-radius: 4px; border: 2px solid var(--tinte);
+  background: var(--tinte); color: var(--flaeche);
+}
+.status { min-height: 1.5em; margin: 0; }
+.status.fehler { color: var(--fehler); }
+
 /* ----------------------------------------------------------------- Fuss */
 .fuss { color: var(--leise); font-size: 0.9rem; padding-top: 1rem; padding-bottom: 2.5rem;
   border-top: 1px solid var(--linie); }
+.fuss p { margin: 0.25rem 0; }
 
 @media (max-width: 40rem) {
-  .kopf-inhalt, main, .fuss { padding-left: 1rem; padding-right: 1rem; }
+  .kopf-inhalt, .nav-inhalt, main, .fuss { padding-left: 1rem; padding-right: 1rem; }
   h1 { font-size: 1.7rem; }
   nav .nebenlink { margin-left: 0; }
   .tabelle .links { white-space: normal; }

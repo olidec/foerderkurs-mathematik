@@ -15,15 +15,15 @@
 
 {% block inhalt %}
 <section class="einleitung">
-  <p>Hier finden Sie alle Erklärungen und Übungen des Kurses. Sie können sie im
+  <p class="lead">Hier finden Sie alle Erklärungen und Übungen des Kurses. Sie können sie im
     Unterricht verwenden oder selbstständig damit arbeiten.</p>
   <ul class="schritte">
-    <li><strong>Module</strong> erklären ein Thema mit Beispielen und kurzen Übungen.</li>
-    <li><strong>Übungsblätter</strong> gibt es pro Thema auf drei Niveaus:
+    <li class="rolle-modul"><strong>Module</strong> erklären ein Thema mit Beispielen und kurzen Übungen.</li>
+    <li class="rolle-uebung"><strong>Übungsblätter</strong> gibt es pro Thema auf drei Niveaus:
       A Grundlagen, B Rechnen mit Zahlen, C Rechnen mit Variablen.</li>
-    <li><strong>Gemischte Übungen</strong> wiederholen alles, was bis zu einer Woche
+    <li class="rolle-mix"><strong>Gemischte Übungen</strong> wiederholen alles, was bis zu einer Woche
       behandelt wurde, in zufälliger Reihenfolge.</li>
-    <li>Die <strong>Kurzlösungen</strong> stehen jeweils am Schluss. Notieren Sie vor dem
+    <li class="rolle-kurz">Die <strong>Kurzlösungen</strong> stehen jeweils am Schluss. Notieren Sie vor dem
       Kontrollieren, wie sicher Sie sich sind.</li>
   </ul>
 </section>
@@ -42,7 +42,7 @@
       <p class="niveaus">
         <span class="beschriftung">Übungen:</span>
         {% for n, link in s.felder.items() %}
-          {% if link %}<a href="{{ basis }}{{ link }}" class="chip" title="{{ niveaus[n] }}">{{ n }}</a>
+          {% if link %}<a href="{{ basis }}{{ link }}" class="chip uebung" title="{{ niveaus[n] }}">{{ n }}</a>
           {% else %}<span class="chip leer" title="{{ niveaus[n] }}: in Vorbereitung">{{ n }}</span>{% endif %}
         {% endfor %}
       </p>
@@ -58,7 +58,7 @@
   <div class="karten">
   {% for g in werkzeug %}
     <article class="karte">
-      <h3>{{ g.titel }}</h3>
+      <h3><span class="nr">{{ g.kuerzel }}</span> {{ g.titel }}</h3>
       <ul class="modulliste">
       {% for m in g.module %}
         <li><span class="id">{{ m.id }}</span> {{ pdflink(m) }}</li>
@@ -77,7 +77,7 @@
   <ul class="wochen">
   {% for w in mix %}
     <li><span class="woche">Woche {{ w.woche }}</span>
-      {% for v, name in w.versionen.items() %}<a href="{{ basis }}pdf/{{ name }}.pdf" class="chip">{{ v }}</a>{% endfor %}
+      {% for v, name in w.versionen.items() %}<a href="{{ basis }}pdf/{{ name }}.pdf" class="chip mix">{{ v }}</a>{% endfor %}
     </li>
   {% endfor %}
   </ul>
@@ -85,4 +85,9 @@
   <p class="hinweis">Noch keine gemischten Übungen vorhanden.</p>
   {% endif %}
 </section>
+{% endblock %}
+
+{% block fusszusatz %}
+<p>Sie unterrichten und möchten Zugang zu den Lehrpersonenmaterialien?
+  <a href="{{ basis }}zugang.html">Zugang anfragen</a></p>
 {% endblock %}

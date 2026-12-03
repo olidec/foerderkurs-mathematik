@@ -1,0 +1,80 @@
+{% extends "basis.html" %}
+{% block titel %}{{ kurstitel }}: Zugang für Lehrpersonen{% endblock %}
+{% block ueberschrift %}Zugang für Lehrpersonen{% endblock %}
+{% block kopfzusatz %}
+  {% if zugang.web3forms_key %}<script src="https://web3forms.com/client/script.js" async defer></script>{% endif %}
+{% endblock %}
+{% block nav %}
+  <a href="{{ basis }}index.html">Material</a>
+  <a href="{{ basis }}lehrpersonen/index.html" class="nebenlink">Zur Anmeldung</a>
+{% endblock %}
+
+{% block inhalt %}
+<section class="einleitung text">
+  <p class="lead">Der Bereich für Lehrpersonen enthält Lösungen, Lehrpersonenversionen,
+    die Standortbestimmung und alle Materialien als .tex-Dateien. Er ist mit einem Passwort
+    geschützt, damit Schülerinnen und Schüler nicht zufällig auf die Lösungen stossen.</p>
+  <p>Wenn Sie den Kurs unterrichten oder die Materialien verwenden möchten, erhalten Sie
+    das Passwort auf Anfrage.</p>
+</section>
+
+{% if zugang.web3forms_key %}
+<section class="text">
+  <h2>Zugang anfragen</h2>
+  <form class="formular" id="zugangsformular" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="{{ zugang.web3forms_key }}">
+    <input type="hidden" name="subject" value="Zugangsanfrage {{ kurstitel }}">
+    <input type="hidden" name="from_name" value="{{ kurstitel }}">
+    <input type="checkbox" name="botcheck" class="versteckt" tabindex="-1" autocomplete="off">
+
+    <label>Name <input type="text" name="name" required autocomplete="name"></label>
+    <label>E-Mail-Adresse <input type="email" name="email" required autocomplete="email"></label>
+    <label>Schule <input type="text" name="schule" required autocomplete="organization"></label>
+    <label>Nachricht <span class="klein">(optional)</span>
+      <textarea name="nachricht" rows="4"></textarea></label>
+
+    <div class="h-captcha" data-captcha="true"></div>
+
+    <button type="submit" class="knopf">Anfrage senden</button>
+    <p class="status" id="formstatus" role="status" aria-live="polite"></p>
+  </form>
+  <p class="klein">Ihre Angaben werden über den Dienst Web3Forms per E-Mail an die
+    Kursverantwortlichen weitergeleitet und nur für die Bearbeitung Ihrer Anfrage verwendet.</p>
+</section>
+
+<script>
+  // Senden ohne Seitenwechsel; ohne JavaScript funktioniert das Formular trotzdem.
+  document.getElementById("zugangsformular").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const form = e.target;
+    const status = document.getElementById("formstatus");
+    const daten = new FormData(form);
+    if (!daten.get("h-captcha-response")) {
+      status.className = "status fehler";
+      status.textContent = "Bitte bestätigen Sie zuerst, dass Sie kein Roboter sind.";
+      return;
+    }
+    status.className = "status";
+    status.textContent = "Die Anfrage wird gesendet …";
+    try {
+      const antwort = await fetch(form.action, { method: "POST", body: daten, headers: { Accept: "application/json" } });
+      const json = await antwort.json();
+      if (!json.success) throw new Error(json.message || antwort.status);
+      form.reset();
+      if (window.hcaptcha) window.hcaptcha.reset();
+      status.textContent = "Vielen Dank. Ihre Anfrage ist angekommen; Sie erhalten das Passwort per E-Mail.";
+    } catch (fehler) {
+      status.className = "status fehler";
+      status.textContent = "Die Anfrage konnte nicht gesendet werden. Bitte schreiben Sie direkt an {{ zugang.email }}.";
+    }
+  });
+</script>
+{% else %}
+<section class="text">
+  <h2>Zugang anfragen</h2>
+  <p>Schreiben Sie eine E-Mail an
+    <a href="mailto:{{ zugang.email }}?subject={{ ('Zugangsanfrage ' ~ kurstitel) | urlencode }}">{{ zugang.email }}</a>
+    mit Ihrem Namen und Ihrer Schule.</p>
+</section>
+{% endif %}
+{% endblock %}

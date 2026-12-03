@@ -16,3 +16,6 @@ __pycache__/
 
 # StatiCrypt
 .staticrypt.json
+
+# Hinweistext für die Passwortseite (erzeugt)
+_passwort_hinweis.txt

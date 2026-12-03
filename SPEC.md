@@ -346,6 +346,23 @@ casual access: everything is public in the repository anyway.
   and standalone `.tex`
 - `foerderkurs.sty` as a separate download
 
+- link to the GitHub repository (`repository` in `kurs/config.yaml`)
+
+### 9.4a Access page (`zugang.html`, open)
+
+Explains the teacher area and how to request the password. Linked from the
+student page footer and from the password prompt. If `zugang.web3forms_key`
+is set in `kurs/config.yaml`, the page shows a request form (name, e-mail,
+school, message) sent via Web3Forms with hCaptcha; otherwise it shows the
+e-mail address from `zugang.email`.
+
+### 9.4b Visual design
+
+Solid dark-blue header with a coloured band. Four colours by role, used
+consistently: modules blue, exercise sheets red, mixed sets green, short
+answers orange. No grid background. One typeface (Atkinson Hyperlegible),
+light and dark mode.
+
 ### 9.5 Collaboration page («Mitwirken»)
 
 Part of the teacher area: repository structure, compiling locally with the

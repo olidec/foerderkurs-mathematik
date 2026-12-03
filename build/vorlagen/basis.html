@@ -8,22 +8,26 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ basis }}style.css">
+  {% block kopfzusatz %}{% endblock %}
 </head>
-<body>
+<body class="{% block koerperklasse %}{% endblock %}">
   <header class="kopf">
     <div class="kopf-inhalt">
-      <p class="kurs">{{ kurstitel }}</p>
+      <p class="kurs"><a href="{{ basis }}index.html">{{ kurstitel }}</a></p>
       <h1>{% block ueberschrift %}{% endblock %}</h1>
-      <nav aria-label="Bereiche">
-        {% block nav %}{% endblock %}
-      </nav>
     </div>
+    <nav aria-label="Bereiche">
+      <div class="nav-inhalt">
+        {% block nav %}{% endblock %}
+      </div>
+    </nav>
   </header>
   <main>
     {% block inhalt %}{% endblock %}
   </main>
   <footer class="fuss">
     <p>{{ kurstitel }} · Stand {{ stand }}</p>
+    {% block fusszusatz %}{% endblock %}
   </footer>
 </body>
 </html>

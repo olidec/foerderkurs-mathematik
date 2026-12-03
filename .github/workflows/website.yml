@@ -66,7 +66,7 @@ jobs:
           npx --yes staticrypt@3 _site/lehrpersonen/index.html _site/lehrpersonen/mitwirken.html \
             -p "$PASSWORT" -d _site/lehrpersonen --short --remember 30 -c false \
             --template-title "Lehrpersonen" \
-            --template-instructions "Dieser Bereich ist für Lehrpersonen bestimmt." \
+            --template-instructions "$(cat _passwort_hinweis.txt)" \
             --template-placeholder "Passwort" \
             --template-button "Öffnen" \
             --template-remember "Angemeldet bleiben" \

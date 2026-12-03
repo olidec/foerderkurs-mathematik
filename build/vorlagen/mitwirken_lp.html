@@ -7,13 +7,16 @@
   <a href="#kompilieren">Kompilieren</a>
   <a href="#aufgaben">Aufgaben erfassen</a>
   <a href="#vorschlagen">Änderungen vorschlagen</a>
+  <a href="{{ repository }}" class="nebenlink">GitHub</a>
 {% endblock %}
+{% block koerperklasse %}lp{% endblock %}
 
 {% block inhalt %}
 <section class="einleitung text">
-  <p>Alle Materialien liegen in einem GitHub-Repository. Bei jeder Änderung baut GitHub
-    die PDFs und diese Website automatisch neu. Sie können Fehler melden, Aufgaben
-    ergänzen oder neue Module beitragen.</p>
+  <p>Alle Materialien liegen im GitHub-Repository
+    <a href="{{ repository }}">{{ repository | replace("https://github.com/", "") }}</a>.
+    Bei jeder Änderung baut GitHub die PDFs und diese Website automatisch neu. Sie können
+    Fehler melden, Aufgaben ergänzen oder neue Module beitragen.</p>
   <p>Wer nicht mit Git arbeiten möchte, kann Material oder Korrekturen auch direkt an die
     Kursverantwortlichen schicken.</p>
 </section>
@@ -112,8 +115,11 @@ python3 -m http.server -d _site      # Website unter http://localhost:8000</pre>
 
 <section id="vorschlagen" class="text">
   <h2>Änderungen vorschlagen</h2>
+  <p>Für Fehlermeldungen und Vorschläge ohne eigene Änderungen genügt ein
+    <a href="{{ repository }}/issues/new">Issue auf GitHub</a>.</p>
   <ol>
-    <li>Das Repository auf GitHub forken (oder, mit Schreibrechten, einen Branch anlegen).</li>
+    <li>Das <a href="{{ repository }}">Repository</a> auf GitHub forken (oder, mit
+      Schreibrechten, einen Branch anlegen).</li>
     <li>Änderungen machen und lokal mit <code>python3 build/build.py --pruefen</code> prüfen.</li>
     <li>Einen <strong>Pull Request</strong> gegen <code>main</code> eröffnen und kurz
       beschreiben, was sich ändert und warum.</li>
@@ -128,6 +134,10 @@ python3 -m http.server -d _site      # Website unter http://localhost:8000</pre>
       Secret bricht der Build ab, damit die Seite nie unverschlüsselt erscheint.</li>
     <li>Das Passwort hält nur Neugierige ab: Alle Dateien sind im öffentlichen Repository
       und unter ihrer Adresse auch direkt erreichbar.</li>
+    <li>Zugangsanfragen: In <code>kurs/config.yaml</code> unter <code>zugang</code> die
+      E-Mail-Adresse eintragen. Für das Formular auf <a href="https://web3forms.com">web3forms.com</a>
+      mit dieser Adresse einen Access Key erstellen, als <code>web3forms_key</code> eintragen
+      und im Web3Forms-Dashboard hCaptcha aktivieren.</li>
   </ul>
 </section>
 {% endblock %}

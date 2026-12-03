@@ -28,6 +28,17 @@ MiKTeX mit deutscher Sprachunterstützung).
    Name `LEHRPERSONEN_PASSWORT`, Wert = Passwort für die Lehrpersonenseite.
 4. Ein Push auf `main` baut und veröffentlicht alles (der erste Lauf dauert einige Minuten).
 
+## Zugangsanfragen
+
+Lehrpersonen können das Passwort über die offene Seite `zugang.html` anfragen.
+In `kurs/config.yaml` unter `zugang`:
+
+- `email`: Adresse für Anfragen. Ohne Formular zeigt die Seite nur diese Adresse.
+- `web3forms_key`: Access Key von [web3forms.com](https://web3forms.com) (kostenlos,
+  250 Anfragen pro Monat). Den Key dort mit der gewünschten E-Mail-Adresse erstellen und
+  im Web3Forms-Dashboard **hCaptcha** aktivieren. Sobald der Key eingetragen ist,
+  erscheint auf der Seite ein Formular mit Captcha.
+
 ## Wo was steht
 
 | Pfad | Inhalt |

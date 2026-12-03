@@ -20,8 +20,10 @@
   <a href="#module">Module</a>
   <a href="#uebungen">Übungen</a>
   <a href="mitwirken.html">Mitwirken</a>
-  <a href="{{ basis }}index.html" class="nebenlink">Schülerseite</a>
+  <a href="{{ repository }}" class="nebenlink">GitHub</a>
+  <a href="{{ basis }}index.html">Schülerseite</a>
 {% endblock %}
+{% block koerperklasse %}lp{% endblock %}
 
 {% block inhalt %}
 <section class="einleitung">
@@ -53,6 +55,9 @@
           <a href="{{ basis }}tex/Standortbestimmung.tex" download>.tex</a>
         {% else %}<span class="marke">in Vorbereitung</span>{% endif %}
         </td></tr>
+      <tr><th scope="row">Repository</th>
+        <td class="links"><a href="{{ repository }}">{{ repository | replace("https://", "") }}</a>
+          <span class="klein">alle Quellen, Änderungen vorschlagen (siehe <a href="mitwirken.html">Mitwirken</a>)</span></td></tr>
       <tr><th scope="row">Layout-Datei</th>
         <td class="links"><a href="{{ basis }}tex/foerderkurs.sty" download>foerderkurs.sty</a>
           <span class="klein">nur nötig, wenn Sie direkt mit dem Repository arbeiten
@@ -119,7 +124,7 @@
 
   <h3>Werkzeugkasten</h3>
   {% for g in werkzeug %}
-  <h4>{{ g.titel }}</h4>
+  <h4><span class="nr">{{ g.kuerzel }}</span> {{ g.titel }}</h4>
   <div class="scroll">
   <table class="tabelle module">
     <tbody>

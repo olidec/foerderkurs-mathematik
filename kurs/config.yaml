@@ -6,6 +6,19 @@ kurstitel: Förderkurs Mathematik
 # Untertitel auf der Website
 untertitel: Grundlagen für das Gymnasium
 
+# Adressen
+repository: https://github.com/olidec/foerderkurs-mathematik
+website: https://olidec.github.io/foerderkurs-mathematik/
+
+# Zugang für Lehrpersonen
+zugang:
+  # E-Mail-Adresse für Anfragen (wird auf der Seite «Zugang» angezeigt,
+  # falls kein Formular eingerichtet ist)
+  email: PLATZHALTER@example.ch
+  # Access Key von web3forms.com. Leer lassen = kein Formular, nur E-Mail-Adresse.
+  # Der Key ist öffentlich sichtbar; er verrät die E-Mail-Adresse nicht.
+  web3forms_key: ""
+
 # Gemischte Übungen
 mischserien:
   ab_woche: 6          # erste Woche mit gemischten Übungen
