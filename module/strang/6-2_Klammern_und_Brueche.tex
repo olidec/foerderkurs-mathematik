@@ -1,0 +1,208 @@
+% @id: 6.2
+% @kurz: Gleichungen mit Klammern (zuerst ausmultiplizieren) und mit Brüchen (mit dem Hauptnenner multiplizieren)
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\modul{6.2}{Klammern und Brüche}
+  {Gleichungen mit Klammern und mit Brüchen lösen, indem ich sie zuerst in
+   eine einfache Gleichung umforme.}
+
+\begin{wann}
+Wenn Sie einfache Gleichungen lösen können, aber bei Klammern oder Brüchen
+nicht wissen, wo Sie anfangen sollen.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  2 min & Einstieg: Noahs Gleichung aus L1 \\
+  3 min & Merkkasten: zwei Vorbereitungsschritte \\
+  6 min & Beispiele 1 bis 3 \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 4 und die anderen Schreibweisen lesen die Schülerinnen und Schüler
+selbst. \textbf{Verknüpfung:} Übungsfelder 6B und 6C; Voraussetzungen: 3.2,
+5.2, 6.1.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+Erinnern Sie sich an Noah aus Modul L1? Er konnte diese Gleichung nicht lösen:
+\[ \frac{x}{2} + \frac{x}{3} = 10 \]
+Womit könnte man beide Seiten multiplizieren, damit die Brüche verschwinden?
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+Vorschläge sammeln. Mit $2$ verschwindet nur der erste Bruch, mit $3$ nur der
+zweite, mit $6$ beide. Wer $5$ vorschlägt (Summe der Nenner), hat den
+gemeinsamen Nenner noch nicht verstanden: Rückgriff auf Modul 3.2.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+Bevor Sie wie in Modul 6.1 lösen, bringen Sie die Gleichung in eine einfache
+Form:
+\begin{enumerate}
+  \item \textbf{Klammern auflösen:} ausmultiplizieren, Vorsicht bei einem Minus
+        vor der Klammer (Modul 5.2).
+  \item \textbf{Brüche beseitigen:} beide Seiten mit dem \textbf{Hauptnenner}
+        multiplizieren, d.\,h.\ mit dem kleinsten gemeinsamen Vielfachen aller
+        Nenner. Dabei wird \emph{jeder} Summand multipliziert, auch der ohne
+        Bruch.
+\end{enumerate}
+Danach: zusammenfassen, Variablen auf eine Seite, lösen, Probe.
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Klammern]
+\begin{align*}
+  3 \cdot (x - 2) &= 2x + 5 \\
+  3x - 6          &= 2x + 5 \umf{-2x} \\
+  x - 6           &= 5      \umf{+6} \\
+  x               &= 11
+\end{align*}
+Probe: \ $3 \cdot 9 = 27$ \ und \ $22 + 5 = 27$ \checkmark
+\end{beispiel}
+
+\begin{beispiel}[2: Minus vor der Klammer]
+\begin{align*}
+  12 - (x + 3) &= 2x \\
+  12 - x - 3   &= 2x \\
+  9 - x        &= 2x \umf{+x} \\
+  9            &= 3x \umf{\geteilt 3} \\
+  x            &= 3
+\end{align*}
+\falsch\quad $12 - x + 3 = 2x$ \quad (nur das erste Vorzeichen umgekehrt)
+\end{beispiel}
+
+\begin{beispiel}[3: Brüche]
+\begin{align*}
+  \frac{x}{2} + \frac{x}{3} &= 10 \umf{\cdot 6} \\
+  3x + 2x                   &= 60 \\
+  5x                        &= 60 \umf{\geteilt 5} \\
+  x                         &= 12
+\end{align*}
+Probe: \ $\frac{12}{2} + \frac{12}{3} = 6 + 4 = 10$ \checkmark
+
+\falsch\quad Bei $\dfrac{x}{2} + 1 = 4 \umf{\cdot 2}$ nur den Bruch
+multiplizieren: $x + 1 = 8$. Richtig ist $x + 2 = 8$, also $x = 6$.
+\end{beispiel}
+
+\begin{beispiel}[4: Der Bruchstrich wirkt wie eine Klammer]
+\begin{align*}
+  \frac{x + 1}{3} &= \frac{x}{2} \umf{\cdot 6} \\
+  2 \cdot (x + 1) &= 3x \\
+  2x + 2          &= 3x \umf{-2x} \\
+  x               &= 2
+\end{align*}
+Wenn der Bruchstrich verschwindet, braucht der Zähler eine Klammer.
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Die «falsch»-Zeile in Beispiel 3 ist der häufigste Fehler bei Gleichungen mit
+Brüchen. Hilfreich ist, die Multiplikation zuerst ausführlich hinzuschreiben:
+$2 \cdot \frac{x}{2} + 2 \cdot 1 = 2 \cdot 4$. Wer sicher ist, kürzt den Schritt
+später ab. Beispiel 4 verbindet die Regel aus Modul 2.1 («der Bruchstrich
+wirkt wie eine Klammer») mit Gleichungen.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{schreibweisen}
+\begin{itemize}
+  \item $\frac{x}{2}$ und $\frac{1}{2}x$ und $0.5x$ bedeuten dasselbe. Manchmal
+        ist es einfacher, mit Dezimalzahlen zu rechnen, aber nur, wenn die
+        Brüche «schöne» Dezimalzahlen sind ($\frac{x}{3}$ ist es nicht).
+  \item Der Hauptnenner heisst auch \emph{kgV} (kleinstes gemeinsames
+        Vielfaches), auf Englisch \emph{least common multiple} (LCM) oder
+        \emph{lowest common denominator}.
+  \item Man darf auch mit einem grösseren gemeinsamen Vielfachen multiplizieren
+        (z.\,B.\ $12$ statt $6$). Es funktioniert genauso, nur werden die Zahlen
+        grösser.
+\end{itemize}
+\end{schreibweisen}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Lösen Sie die Gleichungen.
+\begin{multicols}{2}
+\begin{parts}
+  \part $4 \cdot (x + 2) = 28$
+  \part $5 \cdot (x - 1) = 3x + 7$
+  \part $20 - (2x + 4) = 6x$
+  \part $2 \cdot (3x - 1) = 4 \cdot (x + 2)$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $x = 5$ \quad b) $x = 6$ \quad c) $x = 2$ \quad d) $x = 5$
+\end{solution}
+\kurz{a) $5$ \quad b) $6$ \quad c) $2$ \quad d) $5$}
+\raum{4cm}
+
+\question Lösen Sie die Gleichungen.
+\begin{multicols}{2}
+\begin{parts}
+  \bruchabstand
+  \part $\dfrac{x}{4} = 3$
+  \part $\dfrac{x}{3} + 2 = 7$
+  \part $\dfrac{x}{2} - \dfrac{x}{5} = 3$
+  \part $\dfrac{x - 1}{2} = \dfrac{x + 2}{3}$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $x = 12$ \quad b) $x = 15$ \quad c) $\cdot 10$: $5x - 2x = 30$, $x = 10$
+  \quad d) $\cdot 6$: $3 \cdot (x - 1) = 2 \cdot (x + 2)$, $3x - 3 = 2x + 4$,
+  $x = 7$
+\end{solution}
+\kurz{a) $12$ \quad b) $15$ \quad c) $10$ \quad d) $7$}
+\raum{4.5cm}
+
+\question Ein Drittel einer Zahl ist um $4$ grösser als ein Viertel derselben
+Zahl. Stellen Sie eine Gleichung auf und bestimmen Sie die Zahl.
+\begin{solution}
+  $\frac{x}{3} = \frac{x}{4} + 4 \umf{\cdot 12}$ \ $4x = 3x + 48$, \
+  $x = 48$. Probe: $16 = 12 + 4$ \checkmark
+\end{solution}
+\kurz{$\frac{x}{3} = \frac{x}{4} + 4$, \ $x = 48$}
+\raum{2.5cm}
+
+\question Sara löst $\dfrac{x}{3} - 1 = 5$ so:
+\[ x - 1 = 15 \qquad x = 16 \]
+Finden Sie den Fehler, lösen Sie richtig und machen Sie die Probe.
+\begin{solution}
+  Sara hat nur $\frac{x}{3}$ mit $3$ multipliziert, nicht aber die $1$.
+  Richtig: $x - 3 = 15$, \ $x = 18$. Probe: $6 - 1 = 5$ \checkmark
+\end{solution}
+\kurz{$x - 3 = 15$, also $x = 18$}
+\raum{2cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Gleichungen mit Klammern und Brüchen entstehen fast immer, wenn Sie eine
+Situation in eine Gleichung übersetzen (Modul 9.2) oder eine Formel umstellen
+(Modul 6.3). In Physik und Chemie stehen fast alle Formeln als Brüche da.
+\end{ausblick}
+
+\begin{exitfrage}
+Lösen Sie: \quad $\dfrac{x}{4} + \dfrac{x}{6} = 5$
+\ifprintanswers\par\medskip\textbf{Lösung:} $\cdot 12$: $3x + 2x = 60$,
+\ $x = 12$
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

@@ -1,0 +1,233 @@
+% @id: S1
+% @kurz: Fachwörter und Operatoren; Deutsch, Englisch und Formelsprache; Übersetzungsfallen
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\werkzeug{S1}{Wörter und Übersetzungsfallen}
+  {mathematische Fachwörter auf Deutsch und Englisch in Formeln übersetzen und
+   erkennen, was eine Aufgabe mit «berechnen», «begründen» oder «zeigen» von
+   mir verlangt.}
+
+\begin{wann}
+Wenn Sie eine Aufgabe rechnen könnten, aber nicht genau verstehen, was
+verlangt ist. Oder wenn Sie mit englischen Videos, Websites oder KI-Programmen
+lernen und die Begriffe nicht sicher zuordnen können.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  3 min & Einstieg zu zweit: Alltag und Mathematik \\
+  4 min & Merkkasten: die Übersetzungstabelle, Reihenfolge bei «weniger als» \\
+  3 min & Englische Fallen (Kasten), Beispiel 1 \\
+  2 min & Operatoren, Auftrag für die Übungen
+\end{tabular}
+
+\textbf{Warum dreisprachig?} Klassen mit englischem Immersionsunterricht
+besuchen denselben Kurs, und viele Schülerinnen und Schüler lernen mit
+englischen Quellen. Die Formelsprache ist die gemeinsame Mitte.
+\textbf{Deutsch als Zweitsprache:} Für Schülerinnen und Schüler mit einer
+anderen Erstsprache lohnt es sich, im Glossar (am Schluss) eine Spalte für die
+Erstsprache anzubieten. \textbf{Verknüpfung:} Standortbestimmung 9B;
+Übungsfelder 9A und 9B; weiter mit S2, S3 und Modul 9.2.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+Viele Wörter bedeuten im Alltag etwas anderes als in der Mathematik.
+Ergänzen Sie die Tabelle.
+\begin{center}
+\renewcommand{\arraystretch}{1.6}
+\newcommand{\lsg}[1]{\ifprintanswers\small #1\fi}
+\begin{tabular}{|l|p{5.2cm}|p{5.2cm}|}
+  \hline
+  \textbf{Wort} & \textbf{im Alltag} & \textbf{in der Mathematik} \\ \hline
+  Produkt   & \lsg{Ware, Erzeugnis}          & \lsg{Ergebnis einer Multiplikation} \\ \hline
+  Differenz & \lsg{Unterschied, Streit}      & \lsg{Ergebnis einer Subtraktion} \\ \hline
+  Lösung    & \lsg{Ausweg; Flüssigkeit}      & \lsg{Zahl, die eine Gleichung erfüllt} \\ \hline
+  Bruch     & \lsg{Knochenbruch, Regelbruch} & \lsg{Zahl wie $\frac{3}{4}$} \\ \hline
+\end{tabular}
+\end{center}
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+Zu zweit ausfüllen lassen, dann sammeln. Ziel ist die Einsicht: Mathematik
+ist eine eigene Sprache mit eigenen Wörtern. Weitere Beispiele aus der Klasse
+aufnehmen (Wurzel, Potenz, Mittel, Term).
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\textbf{Übersetzungstabelle.} Bei Differenz, Quotient und «weniger als» kommt
+es auf die Reihenfolge an.
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{5.3cm}>{\raggedright\arraybackslash}p{5.3cm}l@{}}
+  \textbf{Deutsch} & \textbf{Englisch} & \textbf{Formelsprache} \\ \hline
+  die Summe von $a$ und $b$        & the sum of $a$ and $b$        & $a + b$ \\
+  die Differenz von $a$ und $b$    & the difference of $a$ and $b$ & $a - b$ \\
+  das Produkt von $a$ und $b$      & the product of $a$ and $b$    & $a \cdot b$ \\
+  der Quotient von $a$ und $b$     & the quotient of $a$ and $b$   & $a \geteilt b$ \\ \hline
+  um $3$ grösser als $x$           & $3$ more than $x$             & $x + 3$ \\
+  $3$ weniger als $x$              & $3$ less than $x$             & $x - 3$ \\
+  $x$ vermindert um $3$            & $x$ decreased by $3$          & $x - 3$ \\
+  $3$ von $x$ subtrahieren         & subtract $3$ from $x$         & $x - 3$ \\
+  das Dreifache von $x$            & three times $x$               & $3x$ \\
+  die Hälfte von $x$               & half of $x$                   & $\frac{x}{2}$ \\
+  das Quadrat von $x$              & the square of $x$, $x$ squared & $x^2$ \\ \hline
+  höchstens $3$                    & at most $3$                   & $\leq 3$ \\
+  mindestens $3$                   & at least $3$                  & $\geq 3$
+\end{tabular}
+\end{center}
+\end{merke}
+
+\begin{tcolorbox}[fkbasis, colframe=fkorange, colback=fkorange!5,
+                  title={Fallen im Englischen}]
+\begin{itemize}
+  \item \textbf{«three times more than $x$»} ist mehrdeutig: meist $3x$, manchmal
+        $4x$. Besser: «three times as much as $x$».
+  \item \textbf{«$3$ less than $x$»} ist $x - 3$, aber \textbf{«$3$ is less than
+        $x$»} ist die Ungleichung $3 < x$.
+  \item \textbf{«billion»} heisst Milliarde ($10^9$), nicht Billion ($10^{12}$).
+  \item \textbf{«1,000»} ist tausend; das Komma trennt die Tausender. Der
+        Dezimalpunkt ist wie in diesem Kurs ein Punkt: «1.5».
+  \item \textbf{«of»} heisst oft «mal»: «half of $10$» ist
+        $\frac{1}{2} \cdot 10$, «$20\,\%$ of $50$» ist $0.2 \cdot 50$.
+  \item Die Zeichen $\times$ und $\div$ stehen in englischen Quellen für
+        $\cdot$ und $\geteilt$.
+\end{itemize}
+\end{tcolorbox}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Die Reihenfolge entscheidet]
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{ll}
+  das Doppelte der Differenz von $15$ und $6$    & $2 \cdot (15 - 6) = 18$ \\
+  die Differenz aus dem Doppelten von $15$ und $6$ & $2 \cdot 15 - 6 = 24$ \\
+  Subtrahieren Sie $6$ von $15$.                 & $15 - 6 = 9$
+\end{tabular}
+\end{center}
+Dieselben Wörter, eine andere Reihenfolge, ein anderes Ergebnis. Was zuletzt
+gerechnet wird, gibt dem Ausdruck seinen Namen: Beim ersten ist es ein Produkt
+(das Doppelte von \ldots), beim zweiten eine Differenz.
+
+\falsch\quad «Subtrahieren Sie $6$ von $15$» als $6 - 15$
+\end{beispiel}
+
+\begin{merke}
+\textbf{Operatoren} sagen, was eine Aufgabe von Ihnen erwartet:
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}lll@{}}
+  \textbf{angeben, nennen}    & \emph{state}              & nur das Ergebnis, ohne Begründung \\
+  \textbf{berechnen}          & \emph{calculate}          & Ergebnis \emph{mit} nachvollziehbarem Rechenweg \\
+  \textbf{bestimmen}          & \emph{determine, find}    & Ergebnis finden, der Weg ist frei wählbar \\
+  \textbf{vereinfachen}       & \emph{simplify}           & einen Term kürzer oder übersichtlicher schreiben \\
+  \textbf{begründen}          & \emph{explain, justify}   & in Worten erklären, \emph{warum} etwas gilt \\
+  \textbf{zeigen, nachweisen} & \emph{show, prove}        & das Ergebnis ist bekannt, der Weg ist gefragt \\
+  \textbf{skizzieren}         & \emph{sketch}             & ungefähr, mit den wichtigsten Merkmalen \\
+  \textbf{zeichnen}           & \emph{draw, plot}         & genau, mit Massstab
+\end{tabular}
+\end{center}
+\end{merke}
+
+\begin{lehrperson}[Operatoren]
+Die Operatoren werden nicht überall gleich streng verwendet; es lohnt sich,
+die Liste mit der Fachschaft abzugleichen. Für die Schülerinnen und Schüler
+ist vor allem der Unterschied zwischen \emph{angeben}, \emph{berechnen} und
+\emph{begründen} wichtig, weil er an Prüfungen über Punkte entscheidet.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Schreiben Sie als Rechnung und berechnen Sie das Ergebnis.
+\begin{parts}
+  \part der Quotient von $48$ und $6$
+  \part die Differenz von $7$ und $12$
+  \part das Produkt aus der Summe von $3$ und $5$ und der Zahl $4$
+  \part die Summe aus dem Produkt von $3$ und $5$ und der Zahl $4$
+\end{parts}
+\begin{solution}
+  a) $48 \geteilt 6 = 8$ \quad b) $7 - 12 = -5$ \quad
+  c) $(3 + 5) \cdot 4 = 32$ \quad d) $3 \cdot 5 + 4 = 19$
+\end{solution}
+\kurz{a) $48 \geteilt 6 = 8$ \quad b) $7 - 12 = -5$ \quad c) $(3 + 5) \cdot 4 = 32$ \quad d) $3 \cdot 5 + 4 = 19$}
+\raum{2.5cm}
+
+\question Schreiben Sie in Formelsprache.
+\begin{multicols}{2}
+\begin{parts}
+  \part $7$ weniger als $x$
+  \part the sum of $x$ and $5$, squared
+  \part das Doppelte von $y$, vermindert um $1$
+  \part half of the difference of $m$ and $4$
+  \part subtract $x$ from $20$
+  \part $n$ is at least $18$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $x - 7$ \quad b) $(x + 5)^2$ \quad c) $2y - 1$ \quad
+  d) $\frac{m - 4}{2}$ \quad e) $20 - x$ \quad f) $n \geq 18$
+\end{solution}
+\kurz{a) $x - 7$ \quad b) $(x + 5)^2$ \quad c) $2y - 1$ \quad d) $\frac{m - 4}{2}$ \quad e) $20 - x$ \quad f) $n \geq 18$}
+\raum{2.5cm}
+
+\question Was erwartet die Aufgabe von Ihnen? Beschreiben Sie in einem Satz,
+was Sie aufschreiben müssen. Sie müssen die Aufgaben \emph{nicht} lösen.
+\begin{parts}
+  \part Geben Sie die Lösung der Gleichung $2x = 10$ an.
+  \part Berechnen Sie den Flächeninhalt eines Rechtecks mit den Seiten
+        $4$\,cm und $7$\,cm.
+  \part Begründen Sie, warum $2a + 3b$ nicht gleich $5ab$ ist.
+\end{parts}
+\begin{solution}
+  a) Nur das Ergebnis: $x = 5$. \
+  b) Rechnung und Ergebnis mit Einheit: $4 \cdot 7 = 28$, also $28$\,cm$^2$. \
+  c) Eine Erklärung, z.\,B.\ mit einem Gegenbeispiel: Für $a = 1$ und $b = 2$
+  ist $2a + 3b = 8$, aber $5ab = 10$.
+\end{solution}
+\kurz{a) nur das Ergebnis \quad b) Rechnung und Ergebnis mit Einheit \quad c) eine Erklärung in Worten, z.\,B.\ mit einem Gegenbeispiel}
+\zeilen{2.4cm}
+
+\end{questions}
+
+\begin{lehrperson}[Übung 3c]
+Viele wählen zuerst $a = b = 1$ und erhalten zufällig zweimal $5$. Ein guter
+Anlass zu besprechen: Ein einzelnes passendes Beispiel beweist nichts, ein
+einzelnes Gegenbeispiel genügt aber, um eine Aussage zu widerlegen.
+\end{lehrperson}
+
+\begin{tcolorbox}[fkbasis, colframe=fkgrau, colback=white, title={Ihr Glossar}]
+Legen Sie auf den letzten Seiten Ihres Hefts ein \textbf{Glossar} an: Wort auf
+Deutsch, Wort auf Englisch, Formel oder Beispiel. Ergänzen Sie es jedes Mal,
+wenn Ihnen ein neues Fachwort begegnet.
+\end{tcolorbox}
+
+\begin{transfer}
+Operatoren gibt es in allen Fächern: In Geschichte heisst «erläutern» etwas
+anderes als «nennen», in Biologie «beschreiben» etwas anderes als «erklären».
+Wer an einer Prüfung zuerst den Operator markiert, weiss, wie ausführlich die
+Antwort sein muss.
+\end{transfer}
+
+\begin{exitfrage}
+Schreiben Sie in Formelsprache: «$5$ weniger als das Dreifache von $y$» und
+«$5$ less than half of $y$».
+\ifprintanswers\par\medskip\textbf{Lösung:} $3y - 5$ \ und \
+$\frac{y}{2} - 5$
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

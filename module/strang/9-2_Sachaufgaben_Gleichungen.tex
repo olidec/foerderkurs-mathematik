@@ -1,0 +1,219 @@
+% @id: 9.2
+% @kurz: Textaufgaben mit einer Routine in Gleichungen übersetzen, lösen und im Text prüfen
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\modul{9.2}{Sachaufgaben mit Gleichungen}
+  {eine Textaufgabe mit einer festen Routine in eine Gleichung übersetzen,
+   sie lösen und das Ergebnis im Text überprüfen.}
+
+\begin{wann}
+Wenn Sie Gleichungen lösen können, aber bei Textaufgaben nicht wissen, wie Sie
+zur Gleichung kommen. Oder wenn Sie Textaufgaben lösen, indem Sie nach
+Signalwörtern wie «insgesamt» oder «weniger» suchen.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  3 min & Einstieg: zuerst ausprobieren lassen, Antworten sammeln \\
+  3 min & Merkkasten: die Routine \\
+  5 min & Beispiel 1 (ganze Routine), Beispiel 2 (Signalwörter) \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 3 und 4 lesen die Schülerinnen und Schüler selbst.
+\textbf{Wichtiger als das Modul selbst:} Die Routine wird danach bei
+\emph{jeder} Textaufgabe im Kurs wieder eingefordert. Erst die Wiederholung
+macht sie zum Werkzeug. \textbf{Verknüpfung:} Standortbestimmung 9A;
+Übungsfelder 9B und 9C; Voraussetzungen: S1, 5.1, 6.1, 6.2; vertieft in S2 und
+S3.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+Anna ist $4$ Jahre älter als Ben. Zusammen sind sie $30$ Jahre alt. Wie alt
+ist Anna?
+
+Finden Sie die Antwort zuerst durch Ausprobieren. Wie könnte eine Gleichung
+dazu aussehen?
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+Typische Antworten: $15$ (die Hälfte, ohne den Unterschied), $26$ ($30 - 4$,
+Signalwort «älter»), $13$ (Bens Alter statt Annas). Richtig ist $17$.
+Ausprobieren ist eine gute Strategie und darf bleiben; die Gleichung hilft,
+wenn die Zahlen weniger einfach sind. Beim Sammeln fragen: «Wie haben Sie
+geprüft, ob Ihre Antwort stimmt?»
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\textbf{Routine in vier Schritten}
+\begin{enumerate}
+  \item \textbf{Lesen:} zweimal, einmal für den Überblick und einmal genau.
+  \item \textbf{Markieren:} Was ist gegeben? Was ist gesucht? Was ist
+        überflüssig?
+  \item \textbf{Übersetzen:} Die Variable als \emph{Zahl} festlegen, mit
+        Einheit: «$x$: Alter von Ben in Jahren», nicht «$x$ = Ben». Die
+        anderen Grössen mit $x$ ausdrücken. Dann die Gleichung aufstellen.
+  \item \textbf{Lösen und prüfen:} Gleichung lösen, die Lösung \emph{im Text}
+        prüfen (nicht nur in der Gleichung), Antwortsatz schreiben.
+\end{enumerate}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Die ganze Routine]
+\begin{enumerate}
+  \item[1.] Lesen: zweimal.
+  \item[2.] Gegeben: Altersunterschied $4$ Jahre, Summe $30$ Jahre. Gesucht:
+            Annas Alter.
+  \item[3.] $x$: Alter von Ben in Jahren. Dann ist Anna $x + 4$ Jahre alt.
+            \[ x + (x + 4) = 30 \]
+  \item[4.] $2x + 4 = 30$, \ $2x = 26$, \ $x = 13$. Anna ist $13 + 4 = 17$
+            Jahre alt. \\
+            Prüfen im Text: $17 + 13 = 30$ \checkmark, und $17$ ist $4$ mehr
+            als $13$ \checkmark \\
+            \textbf{Antwort:} Anna ist $17$ Jahre alt.
+\end{enumerate}
+\end{beispiel}
+
+\begin{beispiel}[2: Signalwörter können täuschen]
+«Lea hat CHF $3$ weniger als Tim. Lea hat CHF $12$. Wie viel hat Tim?»
+
+Das Wort «weniger» verleitet zum Subtrahieren: $12 - 3 = 9$. Falsch, denn Tim
+hat \emph{mehr} als Lea. Übersetzen statt Signalwörter suchen:
+
+$x$: Betrag von Tim in CHF. Lea hat $3$ weniger als Tim: \quad $x - 3 = 12$,
+\quad also $x = 15$.
+
+Prüfen im Text: $15 - 3 = 12$ \checkmark \quad \textbf{Antwort:} Tim hat
+CHF $15$.
+\end{beispiel}
+
+\begin{beispiel}[3: Eine Tabelle ordnet die Angaben]
+«Ein Kinoticket für Erwachsene kostet CHF $6$ mehr als eines für
+Jugendliche. Eine Familie bezahlt für $2$ Erwachsene und $3$ Jugendliche
+zusammen CHF $82$. Wie viel kostet ein Ticket für Jugendliche?»
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{l|ccc}
+                & Anzahl & Preis in CHF & Betrag in CHF \\ \hline
+  Jugendliche   & $3$    & $x$          & $3x$ \\
+  Erwachsene    & $2$    & $x + 6$      & $2 \cdot (x + 6)$ \\ \hline
+  zusammen      &        &              & $82$
+\end{tabular}
+\end{center}
+\[ 3x + 2 \cdot (x + 6) = 82 \quad\Rightarrow\quad 5x + 12 = 82
+   \quad\Rightarrow\quad x = 14 \]
+Prüfen: $3 \cdot 14 + 2 \cdot 20 = 42 + 40 = 82$ \checkmark \quad
+\textbf{Antwort:} Ein Ticket für Jugendliche kostet CHF $14$.
+\end{beispiel}
+
+\begin{beispiel}[4: Eine Skizze ordnet die Angaben]
+«Ein Rechteck ist doppelt so lang wie breit. Sein Umfang beträgt $36$\,cm.»
+\begin{center}
+\begin{tikzpicture}[x=0.5cm, y=0.5cm]
+  \draw[thick, fill=fkblau!10] (0,0) rectangle (8,4);
+  \node[below] at (4,0) {$2b$};
+  \node[left] at (0,2) {$b$};
+\end{tikzpicture}
+\end{center}
+$b$: Breite in cm. \quad $2 \cdot b + 2 \cdot 2b = 36$, \quad $6b = 36$,
+\quad $b = 6$. \\
+\textbf{Antwort:} Das Rechteck ist $12$\,cm lang und $6$\,cm breit.
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Beispiel 2 knüpft an die Standortbestimmung 9A an (Signalwort «mal»). Viele
+Schülerinnen und Schüler haben in der Primarschule gelernt, nach Signalwörtern
+zu suchen. Diese Strategie funktioniert bei einfachen Aufgaben und versagt bei
+allen anderen. Es lohnt sich, das offen anzusprechen. Tabelle und Skizze aus
+Beispiel 3 und 4 sind Heuristiken aus Modul P1.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Lösen Sie mit der Routine und schreiben Sie einen Antwortsatz.
+\begin{parts}
+  \part Subtrahiert man $5$ vom Dreifachen einer Zahl, erhält man $16$. Wie
+        heisst die Zahl?
+  \part Drei aufeinanderfolgende natürliche Zahlen haben die Summe $72$.
+        Welche Zahlen sind es?
+  \part In einem Dreieck ist die Seite $b$ um $2$\,cm länger als die Seite
+        $a$, und die Seite $c$ ist doppelt so lang wie $a$. Der Umfang beträgt
+        $26$\,cm. Wie lang sind die Seiten?
+\end{parts}
+\begin{solution}
+  a) $3x - 5 = 16$, \ $x = 7$. Die Zahl heisst $7$. \
+  b) $x + (x + 1) + (x + 2) = 72$, \ $3x + 3 = 72$, \ $x = 23$. Die Zahlen
+  sind $23$, $24$ und $25$. \
+  c) $a + (a + 2) + 2a = 26$, \ $4a + 2 = 26$, \ $a = 6$. Die Seiten sind
+  $6$\,cm, $8$\,cm und $12$\,cm lang.
+\end{solution}
+\kurz{a) $7$ \quad b) $23$, $24$, $25$ \quad c) $a = 6$\,cm, $b = 8$\,cm, $c = 12$\,cm}
+\raum{6cm}
+
+\question Eine Mutter ist heute dreimal so alt wie ihre Tochter. In $12$
+Jahren wird sie doppelt so alt sein wie ihre Tochter. Wie alt sind die beiden
+heute? Eine Tabelle hilft:
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|l|p{3cm}|p{3cm}|}
+  \hline
+  & \textbf{heute} & \textbf{in 12 Jahren} \\ \hline
+  Tochter & $x$ & \\ \hline
+  Mutter  &     & \\ \hline
+\end{tabular}
+\end{center}
+\begin{solution}
+  Tochter heute $x$, in $12$ Jahren $x + 12$; Mutter heute $3x$, in $12$
+  Jahren $3x + 12$. \ $3x + 12 = 2 \cdot (x + 12)$, \ $3x + 12 = 2x + 24$,
+  \ $x = 12$. Die Tochter ist heute $12$, die Mutter $36$ Jahre alt. Prüfen:
+  in $12$ Jahren $24$ und $48$ \checkmark
+\end{solution}
+\kurz{Tochter $12$ Jahre, Mutter $36$ Jahre (Gleichung: $3x + 12 = 2 \cdot (x + 12)$)}
+\raum{4cm}
+
+\question Ein Heft und ein Stift kosten zusammen CHF $5$. Das Heft kostet CHF
+$2$ mehr als der Stift. Jonas sagt sofort: «Der Stift kostet CHF $3$.» Prüfen
+Sie Jonas' Antwort im Text und lösen Sie die Aufgabe richtig.
+\begin{solution}
+  Wenn der Stift CHF $3$ kostet, kostet das Heft CHF $5$, zusammen CHF $8$.
+  Jonas hat $5 - 2$ gerechnet. Richtig: $s + (s + 2) = 5$, \ $s = 1.50$. Der
+  Stift kostet CHF $1.50$, das Heft CHF $3.50$.
+\end{solution}
+\kurz{Stift CHF $1.50$, Heft CHF $3.50$ \quad ($s + (s + 2) = 5$)}
+\raum{3cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Dieselbe Routine hilft bei Aufgaben in Physik, Chemie und Wirtschaft und
+Recht: gegeben, gesucht, Grössen mit Einheiten festlegen, übersetzen, prüfen.
+Wie man Ergebnisse sinnvoll deutet und rundet, zeigt das Modul S3.
+\end{ausblick}
+
+\begin{exitfrage}
+Lisa ist $5$ Jahre jünger als ihr Bruder. Zusammen sind sie $27$ Jahre alt.
+Wie alt ist Lisa? Notieren Sie die Variable, die Gleichung und den
+Antwortsatz.
+\ifprintanswers\par\medskip\textbf{Lösung:} $x$: Alter des Bruders in Jahren;
+$x + (x - 5) = 27$, \ $x = 16$. Lisa ist $11$ Jahre alt.
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

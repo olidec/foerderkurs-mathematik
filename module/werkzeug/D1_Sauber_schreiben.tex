@@ -1,0 +1,193 @@
+% @id: D1
+% @kurz: Eindeutige Ziffern und Zeichen, ein Schritt pro Zeile, Ergebnis markieren
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\werkzeug{D1}{Sauber schreiben}
+  {meine Rechnungen so aufschreiben, dass jede Ziffer eindeutig ist und
+   jemand anderes meinen Weg Schritt für Schritt nachvollziehen kann.}
+
+\begin{wann}
+Wenn Sie Fehler machen, weil Sie Ihre eigene Schrift falsch lesen. Oder wenn
+Sie an Prüfungen Punkte verlieren, weil die Lehrperson Ihren Weg nicht
+nachvollziehen kann.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 10 Minuten]
+\begin{tabular}{@{}ll@{}}
+  2 min & Einstieg: Woher kommt der Fehler? \\
+  4 min & Merkkasten: Zeichen und Darstellung; Verwechslungen an der Tafel zeigen \\
+  3 min & Beispiel 1: dieselbe Lösung zweimal \\
+  1 min & Auftrag: Übung 1 zu zweit
+\end{tabular}
+
+Die Verwechslungen im Merkkasten an der Tafel \emph{handschriftlich} zeigen,
+das wirkt stärker als jeder gedruckte Text. \textbf{Verknüpfung:} D2
+(Gleichheitszeichen, Gleichungsketten), 6.1 (Notation der Umformungen).
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+Elias löst eine Gleichung und schreibt in der zweiten Zeile \ $2z + 5$ \
+statt \ $2x + 5$. Beim Abschreiben in der dritten Zeile liest er daraus
+$22 + 5$ und rechnet weiter.
+
+Ist das ein Rechenfehler? Ist Ihnen so etwas auch schon passiert?
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+Kurz sammeln, welche Verwechslungen die Schülerinnen und Schüler selbst
+kennen. Fast alle haben schon einmal eine eigene Ziffer falsch gelesen. Der
+Punkt: Das ist kein Rechenfehler und kein Verständnisproblem, sondern ein
+Schreibproblem, und das lässt sich mit wenig Aufwand beheben.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\textbf{Zeichen eindeutig schreiben}
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}p{9.6cm}@{}}
+  $1$ und $7$     & die $7$ mit Querstrich \\
+  $4$ und $9$     & die $4$ oben offen, die $9$ mit rundem Kopf \\
+  $5$ und $S$     & die $5$ mit eckigem Dach \\
+  $2$ und $z$     & das $z$ mit Querstrich oder mit Unterlänge \\
+  $x$ und $\times$ & $x$ aus zwei Bögen; für «mal» den Punkt $\cdot$ verwenden \\
+  $t$ und $+$     & das $t$ mit Haken unten \\
+  $x^2$ und $x2$  & Hochzahlen klein und deutlich hochgestellt \\
+  Minus und Bruchstrich & der Bruchstrich ist länger und steht auf der Höhe
+                    des Gleichheitszeichens
+\end{tabular}
+\end{center}
+
+\textbf{Übersichtlich darstellen}
+\begin{itemize}
+  \item Ein Schritt pro Zeile. Gleichheitszeichen untereinander.
+  \item Umformungen rechts hinter einem Strich notieren: $\umf{-4}$.
+  \item Fehler mit \emph{einem} Strich durchstreichen, nicht überschreiben.
+  \item Das Ergebnis markieren (doppelt unterstreichen) und mit Einheit
+        angeben.
+  \item Platz lassen. Skizzen gross genug zeichnen.
+\end{itemize}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Dieselbe Lösung zweimal]
+\begin{center}
+\begin{tabular}{p{6.2cm}|p{6.6cm}}
+  \textbf{schwer nachvollziehbar} & \textbf{übersichtlich} \\[0.5ex]
+  $3x+4=19-4=15:3=x=5$
+  &
+  $\begin{aligned}
+    3x + 4 &= 19 \umf{-4} \\
+    3x     &= 15 \umf{\geteilt 3} \\
+    x      &= \underline{\underline{5}}
+  \end{aligned}$
+\end{tabular}
+\end{center}
+Links stimmt kein einziges Gleichheitszeichen: $3x + 4$ ist nicht $19 - 4$,
+und $15 \geteilt 3$ ist nicht $x$. Das Ergebnis ist richtig, der Text
+darüber ist falsch (siehe D2).
+\end{beispiel}
+
+\begin{beispiel}[2: Mehrdeutige Schreibweisen]
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{lll}
+  \textbf{mehrdeutig} & \textbf{gemeint war} & \textbf{eindeutig} \\ \hline
+  $1/2x$          & die Hälfte von $x$  & $\dfrac{1}{2}x$ \ oder \ $\dfrac{x}{2}$ \\
+  $3x2$           & drei $x$ im Quadrat & $3x^2$ \\
+  $2 \times x$    & zwei mal $x$        & $2x$ \ oder \ $2 \cdot x$ \\
+  $-3^2$          & das Quadrat von $-3$ & $(-3)^2$
+\end{tabular}
+\end{center}
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Beispiel 1 lohnt sich als Gespräch: Viele Schülerinnen und Schüler haben die
+linke Form jahrelang verwendet, ohne dass es jemand beanstandet hat. Am
+Gymnasium kostet sie an Prüfungen Punkte. Zur Darstellung der Umformungen
+siehe Modul 6.1.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Schreiben Sie diese Zeichen von Hand so deutlich wie möglich.
+Lassen Sie danach jemanden vorlesen, was Sie geschrieben haben.
+\[ 0 \quad 1 \quad 2 \quad 3 \quad 4 \quad 5 \quad 6 \quad 7 \quad 8 \quad 9
+   \qquad x \quad z \quad S \quad t \quad + \quad - \quad \cdot \quad x^2 \]
+\begin{solution}
+  Individuell. Wichtig ist das Vorlesen durch eine zweite Person: Erst dann
+  zeigt sich, welche Zeichen mehrdeutig sind.
+\end{solution}
+\zeilen{1.6cm}
+
+\question Schreiben Sie die Lösung übersichtlich auf: ein Schritt pro Zeile,
+Umformungen notiert, Ergebnis markiert.
+\[ 5x - 3 = 2x + 9 \quad -2x \quad 3x - 3 = 9 \quad +3 \quad 3x = 12 \quad
+   :3 \quad x = 4 \]
+\begin{solution}
+  \[ \begin{aligned}
+    5x - 3 &= 2x + 9 \umf{-2x} \\
+    3x - 3 &= 9 \umf{+3} \\
+    3x     &= 12 \umf{\geteilt 3} \\
+    x      &= \underline{\underline{4}}
+  \end{aligned} \]
+\end{solution}
+\kurz{Vier Zeilen, Gleichheitszeichen untereinander, Umformungen rechts:
+$\umf{-2x}$, $\umf{+3}$, $\umf{\geteilt 3}$; Ergebnis $x = 4$ doppelt
+unterstrichen.}
+\raum{3.5cm}
+
+\question Schreiben Sie eindeutig.
+\begin{parts}
+  \part $1/3x$ \ (gemeint ist ein Drittel von $x$)
+  \part $x+1/2$ \ (gemeint ist die Hälfte der Summe von $x$ und $1$)
+  \part $6:2(1+2)$ \ (gemeint ist $6$ geteilt durch das Produkt aus $2$ und
+        der Summe von $1$ und $2$)
+\end{parts}
+\begin{solution}
+  a) $\frac{1}{3}x$ oder $\frac{x}{3}$ \quad b) $\frac{x + 1}{2}$ oder $(x + 1) \geteilt 2$ \quad
+  c) $\dfrac{6}{2 \cdot (1 + 2)}$ oder $6 \geteilt (2 \cdot (1 + 2))$
+\end{solution}
+\kurz{a) $\frac{x}{3}$ \quad b) $\frac{x + 1}{2}$ \quad c) $\dfrac{6}{2 \cdot (1 + 2)}$}
+\raum{2.5cm}
+
+\question Nehmen Sie Ihre letzte Prüfung oder ein Übungsblatt. Finden Sie
+drei Stellen, an denen jemand anderes Ihre Schrift oder Ihren Weg falsch lesen
+könnte. Was ändern Sie?
+\begin{solution}
+  Individuell.
+\end{solution}
+\zeilen{2cm}
+
+\end{questions}
+
+\begin{transfer}
+In Chemie sind Indizes und Hochzahlen entscheidend: $\mathrm{H_2O}$ ist etwas
+anderes als $\mathrm{H^2O}$. In Physik gehört zu jedem Ergebnis eine Einheit.
+Und in jedem Fach gilt: Wer übersichtlich schreibt, findet seine eigenen Fehler
+schneller.
+\end{transfer}
+
+\begin{exitfrage}
+Welche zwei Zeichen verwechseln Sie selbst am ehesten, und wie schreiben Sie
+sie ab heute?
+\ifprintanswers\par\medskip\textbf{Erwartet:} ein konkretes Zeichenpaar und
+eine konkrete Schreibweise.
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

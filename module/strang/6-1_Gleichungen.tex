@@ -1,0 +1,236 @@
+% @id: 6.1
+% @kurz: Äquivalenzumformungen, Umformungen notieren, Probe; Sonderfälle
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+% Waage: \sack{x} zeichnet einen Sack mit Unbekannter, \klotz{x}{y} ein Gewicht
+\newcommand{\sack}[1]{\draw[thick, fill=fkblau!20, rounded corners=2pt]
+  (#1,0.95) rectangle (#1+0.45,1.6); \node[font=\small] at (#1+0.225,1.27) {$x$};}
+\newcommand{\klotz}[2]{\draw[fill=fkorange!50] (#1,#2) rectangle (#1+0.22,#2+0.22);}
+
+\begin{document}
+
+\modul{6.1}{Gleichungen lösen}
+  {lineare Gleichungen mit Äquivalenzumformungen lösen, die Umformungen
+   notieren und die Lösung mit einer Probe kontrollieren.}
+
+\begin{wann}
+Wenn Sie beim Lösen von Gleichungen Terme «auf die andere Seite bringen» und
+dabei nicht sicher sind, was mit dem Vorzeichen passiert. Oder wenn Sie nicht
+wissen, ob Ihre Lösung stimmt.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  3 min & Einstieg: Waage, Lösung durch Überlegen \\
+  4 min & Merkkasten: erlaubte Umformungen, Notation, Probe \\
+  4 min & Beispiele 2 und 3 an der Tafel \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 4 und die anderen Schreibweisen lesen die Schülerinnen und Schüler
+selbst. \textbf{Verknüpfung:} Standortbestimmung 6A und 6B; Übungsfelder 6A
+und 6B; Voraussetzungen: D2 (Gleichheitszeichen), 2.2, 5.2; weiter mit Modul
+6.2.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+Die Waage ist im Gleichgewicht. Alle Säcke sind gleich schwer, jedes
+Gewicht wiegt $1$\,kg. Wie schwer ist ein Sack? Wie haben Sie das
+herausgefunden?
+\begin{center}
+\begin{tikzpicture}[scale=0.85]
+  \fill[fkgrau!50] (-0.45,0) -- (0.45,0) -- (0,3) -- cycle;
+  \draw[very thick] (-4,3) -- (4,3);
+  \draw (-4,3) -- (-5.8,0.9) (-4,3) -- (-2.2,0.9);
+  \draw (4,3) -- (2.2,0.9) (4,3) -- (5.8,0.9);
+  \draw[very thick] (-5.9,0.9) -- (-2.1,0.9);
+  \draw[very thick] (2.1,0.9) -- (5.9,0.9);
+  \sack{-5.0}\sack{-4.45}\sack{-3.9}
+  \foreach \x in {-3.35,-3.1} {\foreach \y in {0.95,1.2} {\klotz{\x}{\y}}}
+  \sack{2.75}
+  \foreach \x in {3.4,3.65,3.9,4.15,4.4} {\foreach \y in {0.95,1.2} {\klotz{\x}{\y}}}
+\end{tikzpicture}
+\end{center}
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+Die Gleichung ist $3x + 4 = x + 10$, die Lösung $x = 3$. Fast alle finden sie
+durch Überlegen: «Auf beiden Seiten einen Sack und vier Gewichte wegnehmen,
+dann bleiben links zwei Säcke und rechts sechs Gewichte.» Genau das sind die
+Umformungen im Merkkasten. Die Waage trägt nur für Addition und
+Subtraktion positiver Grössen; danach wird sie losgelassen.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\begin{itemize}
+  \item \textbf{Ziel:} $x$ allein auf einer Seite der Gleichung.
+  \item \textbf{Erlaubt} ist, auf \emph{beiden} Seiten dasselbe zu tun:
+        dieselbe Zahl (oder denselben Term) addieren oder subtrahieren, mit
+        derselben Zahl multiplizieren oder durch dieselbe Zahl dividieren
+        (nicht durch $0$).
+  \item \textbf{Notieren:} Jede Umformung steht rechts hinter einem Strich.
+        Die Gleichungen stehen untereinander, Gleichheitszeichen unter
+        Gleichheitszeichen.
+  \item \textbf{Probe:} Die Lösung in die \emph{Ausgangsgleichung} einsetzen.
+        Beide Seiten müssen denselben Wert ergeben.
+\end{itemize}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Die Waage als Gleichung]
+\begin{align*}
+  3x + 4 &= x + 10 \umf{-x} \\
+  2x + 4 &= 10     \umf{-4} \\
+  2x     &= 6      \umf{\geteilt 2} \\
+  x      &= 3
+\end{align*}
+Probe: \ $3 \cdot 3 + 4 = 13$ \ und \ $3 + 10 = 13$ \checkmark
+\end{beispiel}
+
+\begin{beispiel}[2: Zuerst die Variablen auf eine Seite]
+\begin{align*}
+  6x + 5 &= 2x + 21 \umf{-2x} \\
+  4x + 5 &= 21      \umf{-5} \\
+  4x     &= 16      \umf{\geteilt 4} \\
+  x      &= 4
+\end{align*}
+Probe: \ $6 \cdot 4 + 5 = 29$ \ und \ $2 \cdot 4 + 21 = 29$ \checkmark
+
+\falsch\quad Nur einen Teil einer Seite umformen, z.\,B.\
+$4x + 5 = 21 \umf{\geteilt 4}$ \ ergibt \ $x + 5 = 5.25$. Dividieren betrifft
+die \emph{ganze} Seite: $\frac{4x + 5}{4}$.
+\end{beispiel}
+
+\begin{beispiel}[3: Ein Minus vor dem $x$]
+\begin{align*}
+  10 - 3x &= 1  \umf{-10} \\
+  -3x     &= -9 \umf{\geteilt (-3)} \\
+  x       &= 3
+\end{align*}
+\falsch\quad $x = -3$ \quad (das Vorzeichen von $-3x$ beim Dividieren
+vergessen)
+
+Ein Trick ohne negative Zahlen: zuerst $+3x$ auf beiden Seiten, dann steht
+$10 = 1 + 3x$ da.
+\end{beispiel}
+
+\begin{beispiel}[4: Sonderfälle]
+\begin{itemize}
+  \item $4x = 0$ \ hat die Lösung $x = 0$. Null ist eine ganz normale Lösung.
+  \item $2x + 3 = 2x + 5$ \ führt zu $3 = 5$. Das ist nie wahr: Die Gleichung
+        hat \textbf{keine Lösung}.
+  \item $2 \cdot (x + 1) = 2x + 2$ \ führt zu $2 = 2$. Das ist immer wahr:
+        \textbf{Jede Zahl} ist eine Lösung.
+\end{itemize}
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Die «falsch»-Zeile in Beispiel 3 und «keine Lösung» bei $4x = 0$ sind die
+häufigsten Fehler der Standortbestimmung 6B. Viele Schülerinnen und Schüler
+haben das Lösen als «Rüberbringen mit umgekehrtem Vorzeichen» gelernt. Das ist
+eine Abkürzung derselben Umformung und darf bleiben, solange klar ist,
+\emph{warum} sie funktioniert. Fehler entstehen vor allem beim Dividieren
+(«das $-3$ kommt als $+3$ rüber»).
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{schreibweisen}
+\begin{itemize}
+  \item Manche Lehrmittel notieren die Umformung mit einem Pfeil oder in
+        Klammern. Andere schreiben die Lösung als Menge: $\mathbb{L} =
+        \{4\}$.
+  \item «Rüberbringen mit umgekehrtem Vorzeichen» ist eine Kurzform für
+        «auf beiden Seiten dasselbe tun». Sie funktioniert für $+$ und $-$,
+        aber bei $\cdot$ und $\geteilt$ wird aus dem Vorzeichen \emph{kein}
+        anderes: Aus $-3x = -9$ wird $x = 3$.
+  \item Auf Englisch: \emph{solve for $x$}, \emph{equation},
+        \emph{check your solution}.
+\end{itemize}
+\end{schreibweisen}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Lösen Sie die Gleichungen. Notieren Sie die Umformungen und machen
+Sie bei a), c) und e) die Probe.
+\begin{multicols}{2}
+\begin{parts}
+  \part $x + 7 = 19$
+  \part $4x - 3 = 25$
+  \part $5x + 2 = 3x + 14$
+  \part $12 - x = 5$
+  \part $8 - 3x = 2x - 7$
+  \part $6x = 0$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $x = 12$ \quad b) $x = 7$ \quad c) $x = 6$ \quad d) $x = 7$ \quad
+  e) $x = 3$ \quad f) $x = 0$
+\end{solution}
+\kurz{a) $12$ \quad b) $7$ \quad c) $6$ \quad d) $7$ \quad e) $3$ \quad f) $0$}
+\raum{5cm}
+
+\question Ist die Zahl eine Lösung der Gleichung? Prüfen Sie durch Einsetzen.
+\begin{parts}
+  \part $x = 2$ \quad bei \quad $5x - 4 = 3x$
+  \part $x = -2$ \quad bei \quad $3x + 7 = 1 - x$
+\end{parts}
+\begin{solution}
+  a) ja: $5 \cdot 2 - 4 = 6$ und $3 \cdot 2 = 6$ \quad
+  b) nein: $3 \cdot (-2) + 7 = 1$, aber $1 - (-2) = 3$
+\end{solution}
+\kurz{a) ja ($6 = 6$) \quad b) nein ($1 \neq 3$)}
+\raum{2cm}
+
+\question «Ich denke mir eine Zahl, multipliziere sie mit $4$ und addiere
+$7$. Ich erhalte $31$.» Stellen Sie eine Gleichung auf und lösen Sie sie.
+\begin{solution}
+  $4x + 7 = 31$, \ $x = 6$
+\end{solution}
+\kurz{$4x + 7 = 31$, \ $x = 6$}
+\raum{2cm}
+
+\question Ali hat gerechnet. Finden Sie den Fehler und lösen Sie richtig.
+\begin{align*}
+  7 - 2x &= 15 \umf{-7} \\
+  2x     &= 8  \umf{\geteilt 2} \\
+  x      &= 4
+\end{align*}
+\begin{solution}
+  Nach $-7$ steht links $-2x$, nicht $2x$. Richtig: $-2x = 8$, \ $x = -4$.
+  Probe: $7 - 2 \cdot (-4) = 15$ \checkmark
+\end{solution}
+\kurz{$-2x = 8$, also $x = -4$}
+\raum{2cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Gleichungen lösen Sie am Gymnasium in fast jedem Thema: bei Funktionen, in der
+Geometrie, in Physik und Chemie. Mit Klammern und Brüchen geht es in Modul
+6.2 weiter, das Umstellen von Formeln folgt in Modul 6.3.
+\end{ausblick}
+
+\begin{exitfrage}
+Lösen Sie und machen Sie die Probe: \quad $9 - 4x = x - 6$
+\ifprintanswers\par\medskip\textbf{Lösung:} $15 = 5x$, \ $x = 3$. Probe:
+$9 - 12 = -3$ und $3 - 6 = -3$ \checkmark
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}
