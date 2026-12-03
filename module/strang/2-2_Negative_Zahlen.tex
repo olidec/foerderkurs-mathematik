@@ -1,0 +1,266 @@
+% @id: 2.2
+% @kurz: Zahlengerade, Vorzeichen und Rechenzeichen, die vier Grundoperationen mit negativen Zahlen
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+% kleine Zahlengerade von -15 bis 5 für Beispiel 1
+\newcommand{\zahlengerade}[3]{% #1 von, #2 bis, #3 Inhalt
+  \begin{tikzpicture}[x=0.6cm, y=1cm]
+    \draw[thick, ->] (#1-0.5,0) -- (#2+0.6,0);
+    \foreach \i in {#1,...,#2} \draw (\i,0.1) -- (\i,-0.1);
+    #3
+  \end{tikzpicture}}
+
+\begin{document}
+
+\modul{2.2}{Negative Zahlen}
+  {mit negativen Zahlen rechnen und dabei Vorzeichen und Rechenzeichen
+   unterscheiden.}
+
+\begin{wann}
+Wenn Sie bei Rechnungen wie $-4 - 9$ oder $5 - (-3)$ unsicher sind, ob das
+Ergebnis positiv oder negativ ist. Oder wenn Sie die Regel «minus mal minus
+gibt plus» kennen, aber nicht wissen, wann sie gilt.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  3 min & Einstieg: Temperaturaufgabe und Abstimmung zu Aufgabe 2 \\
+  4 min & Merkkasten: Zahlengerade, Vorzeichen und Rechenzeichen, Regeln \\
+  4 min & Beispiele 1 bis 3 \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 4 und die anderen Schreibweisen lesen die Schülerinnen und Schüler
+selbst. \textbf{Verknüpfung:} Standortbestimmung 2B\,d und e; Übungsfelder
+2A und 2B; Vorzeichenfehler in Modul 5.2 und 6.1.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+\begin{enumerate}
+  \item Am Morgen ist es $-3\,^\circ$C. Bis am Mittag steigt die Temperatur
+        um $5$ Grad, bis am Abend sinkt sie dann um $9$ Grad. Wie warm ist es
+        am Mittag, wie warm am Abend?
+  \item Was ergibt $2 - (-7)$? \quad
+        \wahl{$-9$}\quad \wahl{$-5$}\quad \wahl{$5$}\quad \wahl{$9$}
+\end{enumerate}
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+\textbf{1)} Mittag $2\,^\circ$C, Abend $-7\,^\circ$C. Mit der Temperatur
+rechnen fast alle richtig, weil sie sich die Situation vorstellen können. Das
+ist der Anker für den Rest der Lektion: Die Zahlengerade ist ein liegendes
+Thermometer.
+
+\textbf{2)} Richtig ist $9$. $-5$ entsteht, wenn das zweite Minus übersehen
+wird, $-9$ oder $5$ bei geratenen Vorzeichen. Zuerst abstimmen lassen, die
+Auflösung folgt in Beispiel 2.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\begin{itemize}
+  \item \textbf{Zahlengerade:} Negative Zahlen liegen links von $0$. Je weiter
+        links, desto kleiner: $-7 < -2$.
+  \item Das \textbf{Vorzeichen} gehört zur Zahl ($-3$), das
+        \textbf{Rechenzeichen} ist eine Operation ($5 - 3$). Stehen zwei
+        Zeichen hintereinander, braucht es eine Klammer: $5 - (-3)$,
+        \ $4 \cdot (-2)$.
+  \item \textbf{Addieren und Subtrahieren:} Eine positive Zahl addieren heisst
+        nach rechts gehen, eine positive Zahl subtrahieren nach links.
+        \begin{itemize}
+          \item Eine negative Zahl \emph{addieren} heisst subtrahieren:
+                $6 + (-2) = 6 - 2 = 4$
+          \item Eine negative Zahl \emph{subtrahieren} heisst addieren:
+                $6 - (-2) = 6 + 2 = 8$
+        \end{itemize}
+  \item \textbf{Multiplizieren und Dividieren:} Gleiche Vorzeichen ergeben ein
+        positives, verschiedene Vorzeichen ein negatives Ergebnis.
+        \[ (-3) \cdot (-4) = 12 \qquad (-3) \cdot 4 = -12 \qquad
+           (-12) \geteilt 4 = -3 \]
+\end{itemize}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Subtrahieren über null hinaus]
+$-4 - 9 = -13$: \ Von $-4$ aus geht man $9$ Schritte nach links.
+\begin{center}
+\zahlengerade{-15}{2}{%
+  \foreach \x in {-15,-10,-5,0} \node[below, font=\small] at (\x,-0.1) {$\x$};
+  \fill (-4,0) circle (2.5pt) node[above=3pt, font=\small] {$-4$};
+  \fill (-13,0) circle (2.5pt) node[above=3pt, font=\small] {$-13$};
+  \draw[->, fkrot, thick] (-4,0.55) to[bend right=25] node[above, font=\small] {$-9$} (-13,0.55);}
+\end{center}
+\falsch\quad $-4 - 9 = 13$ \quad («minus und minus gibt plus» gilt nicht
+beim Addieren und Subtrahieren)
+
+\falsch\quad $-4 - 9 = 5$ \quad ($9 - 4$ gerechnet und das Vorzeichen
+vergessen)
+\end{beispiel}
+
+\begin{beispiel}[2: Eine negative Zahl subtrahieren]
+$6 - (-2) = 6 + 2 = 8$
+
+Vorstellung: Ihr Kontostand ist CHF $6$. Wird Ihnen eine Rechnung über CHF
+$2$, also ein Betrag von CHF $-2$, gestrichen, haben Sie danach CHF $2$
+\emph{mehr}.
+
+\falsch\quad $6 - (-2) = 4$ \quad (das Vorzeichen in der Klammer übersehen)
+\end{beispiel}
+
+\begin{beispiel}[3: Warum ist minus mal minus plus?]
+Schauen Sie auf das Muster: Der erste Faktor wird jedes Mal um $1$ kleiner,
+das Ergebnis jedes Mal um $4$ grösser.
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{r@{${}\cdot{}$}l@{${}={}$}r}
+  $3$ & $(-4)$ & $-12$ \\
+  $2$ & $(-4)$ & $-8$ \\
+  $1$ & $(-4)$ & $-4$ \\
+  $0$ & $(-4)$ & $0$ \\
+  $(-1)$ & $(-4)$ & $4$ \\
+  $(-2)$ & $(-4)$ & $8$
+\end{tabular}
+\end{center}
+Damit das Muster weitergeht, muss $(-1) \cdot (-4) = 4$ sein.
+\end{beispiel}
+
+\begin{beispiel}[4: Mehrere Schritte]
+\[ 3 - 8 + 2 = -5 + 2 = -3 \qquad\qquad
+   (-2) \cdot 5 + 4 = -10 + 4 = -6 \]
+Bei Potenzen kommt es auf die Klammer an: \ $(-2)^2 = 4$, \ aber
+$-2^2 = -4$ (siehe Modul 2.1).
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Die beiden «falsch»-Zeilen in Beispiel 1 sind die häufigsten Fehler in der
+Standortbestimmung (2B\,d). Die erste entsteht, wenn die Regel für das
+Multiplizieren auf das Subtrahieren übertragen wird. Hilfreich ist die Frage:
+«Werden Sie ärmer oder reicher, wenn Sie Schulden haben und noch mehr
+ausgeben?» Beispiel 3 ersetzt das Auswendiglernen durch ein Argument; es eignet
+sich gut zum gemeinsamen Ausfüllen.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{schreibweisen}
+\begin{itemize}
+  \item Manche Lehrmittel schreiben das Vorzeichen kleiner oder hochgestellt:
+        ${}^{-}3$. Die Bedeutung ist gleich.
+  \item Der Taschenrechner hat eine eigene Taste für das Vorzeichen, meist
+        \fbox{\small$(-)$}. Mit der Minustaste rechnet man «minus», mit
+        \fbox{\small$(-)$} schreibt man eine negative Zahl.
+  \item Auf Englisch heisst $-3$ «negative three», das Rechenzeichen «minus»:
+        $5 - (-3)$ ist «five minus negative three».
+  \item Das Pluszeichen bei positiven Zahlen lässt man meist weg: $+5 = 5$.
+        Statt $6 + (-2)$ schreibt man kürzer $6 - 2$.
+\end{itemize}
+\end{schreibweisen}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Ordnen Sie der Grösse nach, beginnend mit der kleinsten Zahl.
+\[ -3 \qquad 2 \qquad -8 \qquad 0 \qquad -0.5 \qquad 5 \]
+\begin{solution}
+  $-8 < -3 < -0.5 < 0 < 2 < 5$
+\end{solution}
+\kurz{$-8 < -3 < -0.5 < 0 < 2 < 5$}
+\raum{1.2cm}
+
+\question Berechnen Sie.
+\begin{multicols}{3}
+\begin{parts}
+  \part $3 - 7$
+  \part $-5 + 8$
+  \part $-6 - 4$
+  \part $-2 + (-5)$
+  \part $4 - (-6)$
+  \part $-3 - (-9)$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $-4$ \quad b) $3$ \quad c) $-10$ \quad d) $-7$ \quad e) $10$ \quad f) $6$
+\end{solution}
+\kurz{a) $-4$ \quad b) $3$ \quad c) $-10$ \quad d) $-7$ \quad e) $10$ \quad f) $6$}
+\raum{2.4cm}
+
+\question Berechnen Sie.
+\begin{multicols}{3}
+\begin{parts}
+  \part $(-6) \cdot 3$
+  \part $(-5) \cdot (-4)$
+  \part $24 \geteilt (-8)$
+  \part $(-35) \geteilt (-7)$
+  \part $(-2) \cdot (-3) \cdot (-1)$
+  \part $(-1) \cdot (-1) \cdot (-1) \cdot (-1)$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $-18$ \quad b) $20$ \quad c) $-3$ \quad d) $5$ \quad e) $-6$ \quad f) $1$
+\end{solution}
+\kurz{a) $-18$ \quad b) $20$ \quad c) $-3$ \quad d) $5$ \quad e) $-6$ \quad f) $1$}
+\raum{2.4cm}
+
+\question Schreiben Sie jeweils als \textbf{eine} Rechnung und berechnen Sie.
+\begin{parts}
+  \part Ein Konto ist um CHF $120$ überzogen. Es werden CHF $250$ eingezahlt,
+        danach CHF $80$ abgehoben. Wie hoch ist der Kontostand?
+  \part In der Nacht ist es $-5\,^\circ$C, am Tag $8\,^\circ$C. Wie gross ist
+        der Temperaturunterschied?
+\end{parts}
+\begin{solution}
+  a) $-120 + 250 - 80 = 50$, \ der Kontostand ist CHF $50$. \quad
+  b) $8 - (-5) = 13$, \ der Unterschied beträgt $13$ Grad.
+\end{solution}
+\kurz{a) $-120 + 250 - 80 = 50$ \quad b) $8 - (-5) = 13$}
+\raum{2.4cm}
+
+\question Elena hat gerechnet. Finden Sie die Fehler und rechnen Sie richtig.
+\[ \text{a)}\ \ -7 - 3 = 10 \qquad\quad
+   \text{b)}\ \ (-4) \cdot (-5) = -20 \qquad\quad
+   \text{c)}\ \ 5 - (-2) = 3 \]
+\begin{solution}
+  a) $-10$: Elena hat «minus und minus gibt plus» beim Subtrahieren
+  angewendet. \quad b) $20$: gleiche Vorzeichen ergeben ein positives
+  Ergebnis. \quad c) $7$: Eine negative Zahl subtrahieren heisst addieren.
+\end{solution}
+\kurz{a) $-10$ \quad b) $20$ \quad c) $7$}
+\raum{2.4cm}
+
+\end{questions}
+
+\begin{lehrperson}[Übungen]
+Übung 4\,b) bereitet die Differenz als «Abstand auf der Zahlengeraden» vor,
+die bei Graphen und Koordinaten wieder vorkommt (Strang 7). Übung 5 zeigt,
+welche der Regeln verwechselt werden: Bei a) und c) lohnt sich die Frage,
+welche Regel Elena wohl im Kopf hatte.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Negative Zahlen brauchen Sie bei Gleichungen ($x - 5 = -8$), beim
+Ausmultiplizieren von Termen wie $(-2) \cdot (a - 5)$, im Koordinatensystem
+mit seinen vier Quadranten und bei Funktionen, deren Graph fällt. Die meisten
+Fehler in diesen Themen sind Vorzeichenfehler.
+\end{ausblick}
+
+\begin{exitfrage}
+Berechnen Sie: \quad $-6 - (-4) + (-3) \cdot 2$
+\ifprintanswers\par\medskip\textbf{Lösung:}
+$-6 - (-4) + (-3) \cdot 2 = -6 + 4 - 6 = -8$
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

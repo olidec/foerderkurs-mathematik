@@ -1,0 +1,270 @@
+% @id: 1.1
+% @kurz: Stellenwert, Dezimalzahlen vergleichen und auf dem Zahlenstrahl einordnen
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\modul{1.1}{Dezimalzahlen verstehen}
+  {Dezimalzahlen mit dem Stellenwert lesen, sie vergleichen und auf dem
+   Zahlenstrahl einordnen.}
+
+\begin{wann}
+Wenn Sie unsicher sind, ob $0.4$ oder $0.38$ grösser ist. Oder wenn Sie bei
+Messwerten, Geldbeträgen oder Taschenrechnerergebnissen nicht sofort sehen,
+wie gross eine Zahl ungefähr ist.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 10 Minuten]
+\begin{tabular}{@{}ll@{}}
+  3 min & Einstieg: verdeckt antworten, Antworten sammeln \\
+  3 min & Merkkasten mit Stellenwerttafel \\
+  3 min & Beispiele 1 und 2 (die beiden gegensätzlichen Fehler), Beispiel 3 kurz \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 4 und die anderen Schreibweisen lesen die Schülerinnen und Schüler
+selbst. \textbf{Verknüpfung:} Standortbestimmung 1A; Übungsfeld 1A; weiter mit
+Modul 1.2.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+\begin{enumerate}
+  \item Welche Zahl ist jeweils grösser?
+        \qquad a) \ $0.7$ \ oder \ $0.65$
+        \qquad b) \ $0.4$ \ oder \ $0.45$
+  \item Wie viele Zahlen liegen zwischen $1.2$ und $1.3$? \\[0.5ex]
+        \wahl{keine}\quad \wahl{eine}\quad \wahl{neun}\quad
+        \wahl{unendlich viele}
+\end{enumerate}
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+\textbf{1a)} Wer $0.65$ wählt, denkt «mehr Ziffern = grösser» und vergleicht
+$65$ mit $7$ wie natürliche Zahlen. \textbf{1b)} Wer $0.4$ wählt, denkt oft
+umgekehrt: «Hundertstel sind kleiner als Zehntel, also ist die kürzere Zahl
+grösser.» Wer beide Teile richtig hat, kann trotzdem eine dieser Regeln
+verwenden: nach der Begründung fragen.
+
+\textbf{2)} «keine» zeigt die Vorstellung, dass $1.2$ und $1.3$ Nachbarn sind
+wie $12$ und $13$; «neun» denkt nur an $1.21$ bis $1.29$. Richtig ist
+«unendlich viele».
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\textbf{Stellenwert:} Jede Stelle ist zehnmal kleiner als die Stelle links
+davon. Der Punkt trennt die Einer von den Zehnteln.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|c|c|c|c|c|c|}
+  \hline
+  Zehner & Einer & & Zehntel & Hundertstel & Tausendstel \\ \hline
+  $3$ & $2$ & $.$ & $5$ & $0$ & $7$ \\ \hline
+\end{tabular}
+\end{center}
+\begin{itemize}
+  \item \textbf{Vergleichen:} Punkt unter Punkt schreiben, fehlende Stellen
+        mit $0$ auffüllen, dann von links nach rechts Stelle für Stelle
+        vergleichen.
+  \item \textbf{Nullen am Ende} ändern den Wert nicht: $0.5 = 0.50 = 0.500$.
+        Nullen direkt nach dem Punkt schon: $0.5 \neq 0.05$.
+  \item \textbf{Zwischen zwei Dezimalzahlen} liegen immer weitere, sogar
+        unendlich viele: zwischen $1.2$ und $1.3$ z.\,B.\ $1.21$, $1.25$,
+        $1.255$, \ldots
+\end{itemize}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Mehr Ziffern heisst nicht grösser]
+$0.7$ oder $0.65$? Mit $0$ auffüllen: \quad $0.70 > 0.65$, \ denn
+$7$ Zehntel sind mehr als $6$ Zehntel.
+
+\falsch\quad «$0.65$ ist grösser, weil $65$ grösser ist als $7$.»
+\end{beispiel}
+
+\begin{beispiel}[2: Kürzer heisst auch nicht grösser]
+$0.4$ oder $0.45$? Mit $0$ auffüllen: \quad $0.40 < 0.45$.
+
+\falsch\quad «$0.4$ ist grösser, weil Zehntel grösser sind als Hundertstel.»
+Das stimmt für die Stellen, aber nicht für die Zahlen: Beide Zahlen haben
+$4$ Zehntel, und $0.45$ hat zusätzlich noch $5$ Hundertstel.
+\end{beispiel}
+
+\begin{beispiel}[3: Hineinzoomen auf dem Zahlenstrahl]
+Zwischen $1$ und $2$ liegen die Zehntel. Zoomt man zwischen $1.2$ und $1.3$
+hinein, findet man die Hundertstel, dazwischen die Tausendstel, und so weiter.
+\begin{center}
+\begin{tikzpicture}[x=12cm, y=1cm]
+  \fill[fkblau!20] (0.2,-0.13) rectangle (0.3,0.13);
+  \draw[thick] (0,0) -- (1,0);
+  \foreach \i in {0,...,10} \draw (\i/10,0.13) -- (\i/10,-0.13);
+  \foreach \x/\t in {0/1, 0.2/1.2, 0.3/1.3, 0.5/1.5, 1/2}
+    \node[above, font=\small] at (\x,0.13) {$\t$};
+  \draw[dashed, fkblau] (0.2,-0.13) -- (0,-1.37) (0.3,-0.13) -- (1,-1.37);
+  \draw[thick] (0,-1.5) -- (1,-1.5);
+  \foreach \i in {0,...,10} \draw (\i/10,-1.37) -- (\i/10,-1.63);
+  \foreach \x/\t in {0/1.2, 0.5/1.25, 1/1.3}
+    \node[below, font=\small] at (\x,-1.63) {$\t$};
+  \fill[fkrot] (0.7,-1.5) circle (2.5pt) node[above=2pt, font=\small] {$1.27$};
+\end{tikzpicture}
+\end{center}
+\end{beispiel}
+
+\begin{beispiel}[4: Mal 10 und durch 10]
+Beim Multiplizieren mit $10$ rücken alle Ziffern eine Stelle nach links,
+beim Dividieren durch $10$ eine Stelle nach rechts.
+\[ 2.5 \cdot 10 = 25 \qquad 3.7 \geteilt 10 = 0.37 \qquad
+   0.06 \cdot 100 = 6 \]
+\falsch\quad $2.5 \cdot 10 = 2.50$ \quad («eine Null anhängen» funktioniert
+nur bei natürlichen Zahlen)
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Beispiel 1 und 2 zeigen die zwei häufigsten und gegensätzlichen
+Fehlvorstellungen. Beide verschwinden, wenn die Zahlen mit Nullen auf gleich
+viele Stellen gebracht werden. Beispiel 3 lohnt sich für Schülerinnen und
+Schüler, die beim Einstieg «keine» oder «neun» gewählt haben. Ein Massband
+oder ein Lineal (Meter, Dezimeter, Zentimeter, Millimeter) ist ein gutes
+Modell für das Hineinzoomen.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{schreibweisen}
+\begin{itemize}
+  \item In vielen deutschsprachigen Lehrmitteln steht ein \textbf{Komma}:
+        $0{,}65$. In diesem Kurs, auf dem Taschenrechner und im Englischen
+        steht ein \textbf{Punkt}: $0.65$. Die Bedeutung ist gleich.
+  \item Grosse Zahlen gliedert man in Dreiergruppen: 1'250'000 oder
+        $1\,250\,000$. \textbf{Achtung:} Im Englischen steht dafür ein Komma:
+        \texttt{1,250} heisst dort «eintausendzweihundertfünfzig», nicht
+        $1.25$.
+  \item Im Englischen und am Computer fehlt manchmal die Null vor dem Punkt:
+        \texttt{.65} bedeutet $0.65$.
+\end{itemize}
+\end{schreibweisen}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Ordnen Sie die Zahlen der Grösse nach, beginnend mit der kleinsten.
+\[ 0.6 \qquad 0.06 \qquad 0.66 \qquad 0.606 \qquad 0.066 \]
+\begin{solution}
+  $0.06 < 0.066 < 0.6 < 0.606 < 0.66$
+\end{solution}
+\kurz{$0.06 < 0.066 < 0.6 < 0.606 < 0.66$}
+\raum{1.6cm}
+
+\question Setzen Sie $<$, $>$ oder $=$ ein.
+\begin{multicols}{3}
+\begin{parts}
+  \part $0.9 \ \kaestchen\ 0.89$
+  \part $0.25 \ \kaestchen\ 0.250$
+  \part $1.05 \ \kaestchen\ 1.5$
+  \part $3.099 \ \kaestchen\ 3.1$
+  \part $0.7 \ \kaestchen\ 0.07$
+  \part $2.40 \ \kaestchen\ 2.4$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $>$ \quad b) $=$ \quad c) $<$ \quad d) $<$ \quad e) $>$ \quad f) $=$
+\end{solution}
+\kurz{a) $>$ \quad b) $=$ \quad c) $<$ \quad d) $<$ \quad e) $>$ \quad f) $=$}
+
+\question Welche Zahlen sind mit $A$, $B$ und $C$ markiert?
+\begin{center}
+\begin{tikzpicture}[x=13cm, y=1cm]
+  \draw[thick] (0,0) -- (1,0);
+  \foreach \i in {0,...,10} \draw (\i/10,0.13) -- (\i/10,-0.13);
+  \draw (0,0.2) -- (0,-0.2) (0.5,0.2) -- (0.5,-0.2) (1,0.2) -- (1,-0.2);
+  \node[below, font=\small] at (0,-0.2) {$0.4$};
+  \node[below, font=\small] at (1,-0.2) {$0.5$};
+  \foreach \x/\n in {0.2/A, 0.7/B, 0.95/C}
+    \draw[->, fkblau, thick] (\x,0.85) node[above, font=\small] {$\n$} -- (\x,0.18);
+\end{tikzpicture}
+\end{center}
+\begin{solution}
+  $A = 0.42$, \ $B = 0.47$, \ $C = 0.495$
+\end{solution}
+\kurz{$A = 0.42$, \ $B = 0.47$, \ $C = 0.495$}
+\raum{1.2cm}
+
+\question Finden Sie eine Zahl, die zwischen den beiden Zahlen liegt.
+\begin{multicols}{3}
+\begin{parts}
+  \part $2.3$ und $2.4$
+  \part $0.6$ und $0.61$
+  \part $0.99$ und $1$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  Zum Beispiel: a) $2.35$ \quad b) $0.605$ \quad c) $0.995$
+  (jede Zahl dazwischen ist richtig)
+\end{solution}
+\kurz{z.\,B.\ a) $2.35$ \quad b) $0.605$ \quad c) $0.995$}
+\raum{1.2cm}
+
+\question Berechnen Sie im Kopf.
+\begin{multicols}{3}
+\begin{parts}
+  \part $4.7 \cdot 10$
+  \part $4.7 \geteilt 10$
+  \part $0.35 \cdot 100$
+  \part $12 \geteilt 100$
+  \part $0.08 \cdot 10$
+  \part $3 \geteilt 1000$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $47$ \quad b) $0.47$ \quad c) $35$ \quad d) $0.12$ \quad e) $0.8$ \quad
+  f) $0.003$
+\end{solution}
+\kurz{a) $47$ \quad b) $0.47$ \quad c) $35$ \quad d) $0.12$ \quad e) $0.8$ \quad f) $0.003$}
+\raum{1.2cm}
+
+\question Jan sagt: «$0.15$ ist grösser als $0.3$, weil $15$ grösser ist als
+$3$.» Erklären Sie Jan mit dem Stellenwert, warum das nicht stimmt.
+\begin{solution}
+  $0.3 = 0.30$ hat $3$ Zehntel, $0.15$ nur $1$ Zehntel (und $5$ Hundertstel).
+  Also ist $0.15 < 0.3$. Jan vergleicht die Ziffern wie natürliche Zahlen,
+  ohne auf die Stellen zu achten.
+\end{solution}
+\kurz{$0.3 = 0.30$ hat $3$ Zehntel, $0.15$ nur $1$ Zehntel. Also $0.15 < 0.3$.}
+\zeilen{2.4cm}
+
+\end{questions}
+
+\begin{lehrperson}[Übungen]
+Übung 3 ist für viele schwierig, weil nur $0.4$ und $0.5$ angeschrieben sind:
+Zuerst klären lassen, welchen Wert ein Strich hat. $C$ liegt zwischen zwei
+Strichen und erfordert das Hineinzoomen aus Beispiel 3. Übung 4\,c) zeigt, ob
+die Schülerinnen und Schüler über die Einer hinweg denken können.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Dezimalzahlen begegnen Ihnen bei Geldbeträgen (CHF $4.05$ oder CHF $4.50$?),
+bei Messwerten in Physik und Chemie und bei jedem Ergebnis auf dem
+Taschenrechner. Auch Prozente sind Dezimalzahlen: $0.25 = 25\,\%$. Wie man
+Dezimalzahlen sinnvoll rundet, zeigt Modul 1.2.
+\end{ausblick}
+
+\begin{exitfrage}
+Ordnen Sie der Grösse nach: \quad $0.09 \qquad 0.9 \qquad 0.099$
+\ifprintanswers\par\medskip\textbf{Lösung:} $0.09 < 0.099 < 0.9$
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}
