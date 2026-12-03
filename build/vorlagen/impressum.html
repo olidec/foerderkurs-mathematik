@@ -1,0 +1,53 @@
+{% extends "basis.html" %}
+{% macro feld(wert) %}{% if wert %}{{ wert }}{% else %}<span class="platzhalter">[bitte ergänzen]</span>{% endif %}{% endmacro %}
+{% block titel %}{{ kurstitel }}: Impressum{% endblock %}
+{% block ueberschrift %}Impressum{% endblock %}
+{% block nav %}
+  <a href="{{ basis }}index.html">Material</a>
+  <a href="#datenschutz">Datenschutz</a>
+{% endblock %}
+
+{% block inhalt %}
+<section class="text">
+  <h2>Verantwortlich für den Inhalt</h2>
+  <p>{{ feld(impressum.verantwortlich) }}<br>
+    {{ feld(impressum.institution) }}<br>
+    {% if impressum.adresse %}{% for zeile in impressum.adresse.split("|") %}{{ zeile | trim }}{% if not loop.last %}<br>{% endif %}{% endfor %}{% else %}{{ feld("") }}{% endif %}</p>
+
+  <h2>Kontakt</h2>
+  <p>{% if impressum.email %}<a href="mailto:{{ impressum.email }}">{{ impressum.email }}</a>{% else %}{{ feld("") }}{% endif %}</p>
+
+  <h2>Haftung</h2>
+  <p>Die Materialien wurden sorgfältig erstellt. Für die Richtigkeit, Vollständigkeit und
+    Aktualität der Inhalte wird keine Gewähr übernommen. Für die Inhalte verlinkter
+    Websites sind ausschliesslich deren Betreiber verantwortlich.</p>
+
+  <h2>Urheberrecht und Lizenz</h2>
+  <p>{% if impressum.lizenz %}Die Materialien stehen unter der Lizenz {{ impressum.lizenz }}.{% else %}Lizenz: {{ feld("") }}{% endif %}
+    Übernommenes Material ist in den Aufgaben mit seiner Quelle gekennzeichnet; dafür gelten
+    die Rechte der jeweiligen Urheberinnen und Urheber.</p>
+</section>
+
+<section id="datenschutz" class="text">
+  <h2>Datenschutz</h2>
+  <p>Diese Website setzt keine Cookies und verwendet keine Analyse- oder Trackingdienste.
+    Die Schülerinnen und Schüler müssen sich nicht anmelden; es werden keine Daten über
+    sie erhoben.</p>
+  <h3>Hosting</h3>
+  <p>Die Website wird über GitHub Pages (GitHub Inc., USA) bereitgestellt. Beim Aufruf
+    verarbeitet GitHub technisch notwendige Daten wie die IP-Adresse, z.&nbsp;B. für die
+    Sicherheit des Dienstes. Details: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+  <h3>Schriftart</h3>
+  <p>Die Schrift Atkinson Hyperlegible wird von Google Fonts (Google LLC, USA) geladen.
+    Dabei wird die IP-Adresse an Google übermittelt. Details:
+    <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</p>
+  <h3>Zugangsanfragen</h3>
+  <p>Das Formular auf der Seite <a href="{{ basis }}zugang.html">Zugang für Lehrpersonen</a>
+    übermittelt Name, E-Mail-Adresse, Schule und Nachricht über den Dienst Web3Forms per
+    E-Mail an die Kursverantwortlichen. Zum Schutz vor Spam wird hCaptcha eingesetzt.
+    Die Angaben werden nur für die Bearbeitung der Anfrage verwendet.</p>
+  <h3>Bereich für Lehrpersonen</h3>
+  <p>Bei «Angemeldet bleiben» wird ein Schlüssel im Browser gespeichert (Local Storage),
+    damit das Passwort nicht erneut eingegeben werden muss. Er wird nicht übertragen.</p>
+</section>
+{% endblock %}

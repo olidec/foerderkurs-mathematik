@@ -1,0 +1,129 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Übersicht: Stränge und Niveaus mit Beispielen und Modulen
+% Querformat. Ein Dokument ohne Lösungen: beide Versionen sind gleich.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[11pt,landscape]{exam}
+% \printanswers   % ohne Wirkung in diesem Dokument
+\usepackage{foerderkurs}
+\usepackage{booktabs, tabularx}
+\geometry{margin=1.5cm, top=1.8cm}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+% Zelle: Beschreibung, Beispiel, Module
+\newcommand{\feld}[3]{#1\par\smallskip{\color{fkgrau}#2}\par\smallskip
+  {\footnotesize\color{fkblau}\textsf{#3}}}
+\newcommand{\strang}[2]{\textbf{#1}\par{\small #2}}
+
+\pagestyle{headandfoot}
+\firstpageheader{\kurs}{}{}
+\runningheader{\kurs}{Übersicht Stränge und Niveaus}{}
+\firstpageheadrule\runningheadrule
+\footer{}{Seite \thepage\ von \numpages}{}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries\color{fkblau}Stränge und Niveaus}\par\smallskip
+  {\small Jedes Feld mit einer typischen Anforderung, einem Beispiel und den
+   passenden Modulen. Die Standortbestimmung prüft die Niveaus A und B in den
+   Strängen 1--7 und 9.}
+\end{center}
+
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.3cm}LLL@{}}
+  \toprule
+  & \textbf{A \ Grundlagen} & \textbf{B \ Rechnen mit Zahlen} & \textbf{C \ Rechnen mit Variablen} \\
+  & {\footnotesize Bedeutung, Zahlverständnis} & {\footnotesize Verfahren mit konkreten Zahlen}
+  & {\footnotesize dieselben Ideen mit Buchstaben} \\
+  \midrule
+  \strang{1}{Zahlen und Stellenwert} &
+    \feld{Dezimalzahlen lesen, vergleichen und auf dem Zahlenstrahl einordnen}
+         {$0.38 < 0.4$}{Modul 1.1} &
+    \feld{runden, überschlagen, Ergebnisse auf Plausibilität prüfen}
+         {$0.33 \cdot 912 \approx 300$}{Modul 1.2} &
+    \feld{Zehnerpotenzen und wissenschaftliche Schreibweise}
+         {$0.00052 = 5.2 \cdot 10^{-4}$}{Modul 1.3} \\ \midrule
+  \strang{2}{Operationen und Rechenreihenfolge} &
+    \feld{Bedeutung der Operationen; negative Zahlen ordnen; mal und durch mit
+          Zahlen kleiner als $1$}
+         {$45 \geteilt 0.9 > 45$}{Module 2.2, 2.3} &
+    \feld{Rechenreihenfolge, Vorzeichenregeln, Quadrate und Wurzeln}
+         {$21 - 9 \geteilt 3 + 2 = 20$}{Module 2.1, 2.2, 2.4} &
+    \feld{dasselbe mit Variablen: mit Klammern einsetzen, Vorzeichen in Termen}
+         {für $x = -2$: \ $x^2 = 4$, \ $-x^2 = -4$}{Module 2.1, 2.2, 2.4} \\ \midrule
+  \strang{3}{Brüche} &
+    \feld{Bruch als Zahl; vergleichen ohne zu rechnen; erweitern und kürzen}
+         {$\frac{3}{7} < \frac{1}{2} < \frac{5}{9}$}{Modul 3.1} &
+    \feld{mit Brüchen rechnen; Bruch, Dezimalzahl und Prozent umwandeln}
+         {$\frac{3}{4} + \frac{1}{6} = \frac{11}{12}$}{Module 3.2, 3.3} &
+    \feld{Bruchterme addieren, multiplizieren und kürzen}
+         {$\frac{a}{3} + \frac{a}{4} = \frac{7a}{12}$}{Modul 3.4} \\ \midrule
+  \strang{4}{Proportionalität und Prozent} &
+    \feld{multiplikativ statt additiv denken; Dreisatz}
+         {$4$\,l für CHF $7.20$, \ $7$\,l für CHF $12.60$}{Modul 4.1} &
+    \feld{Prozentwert, Prozentsatz, Grundwert; Änderung mit Faktor}
+         {nach $20\,\%$ Rabatt CHF $600$: \ vorher CHF $750$}{Modul 4.2} &
+    \feld{wiederholte Änderung mit Wachstumsfaktor; umgekehrt proportional}
+         {$1000 \cdot 1.05^{10} \approx 1629$}{Modul 4.3} \\
+  \bottomrule
+\end{tabularx}
+
+\newpage
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.3cm}LLL@{}}
+  \toprule
+  & \textbf{A \ Grundlagen} & \textbf{B \ Rechnen mit Zahlen} & \textbf{C \ Rechnen mit Variablen} \\
+  \midrule
+  \strang{5}{Terme} &
+    \feld{Variable als Zahl; Zahlen einsetzen; Muster mit einem Term beschreiben}
+         {$n$ Tische, $2n + 2$ Stühle}{Modul 5.1} &
+    \feld{zusammenfassen, multiplizieren, ausmultiplizieren, Minus vor der Klammer}
+         {$10 - (2x - 3) = 13 - 2x$}{Modul 5.2} &
+    \feld{binomische Formeln; ausklammern; Produkte von Summen}
+         {$(x + 3)^2 = x^2 + 6x + 9$}{Module 5.2, 5.3} \\ \midrule
+  \strang{6}{Gleichungen} &
+    \feld{Gleichheitszeichen als Gleichgewicht; einsetzen und prüfen}
+         {$9 + 5 = \kaestchen + 6$}{Modul 6.1; Werkzeugkasten D2} &
+    \feld{lineare Gleichungen mit Äquivalenzumformungen lösen}
+         {$6x + 5 = 2x + 21$}{Modul 6.1} &
+    \feld{Gleichungen mit Klammern und Brüchen; Formeln umstellen}
+         {$\frac{x}{2} + \frac{x}{3} = 10$; \ $v = \frac{s}{t} \Rightarrow t = \frac{s}{v}$}{Module 6.2, 6.3} \\ \midrule
+  \strang{7}{Funktionen und Graphen} &
+    \feld{Koordinaten; Werte aus einem Graphen ablesen}
+         {$P\pkt{-3}{1}$ im zweiten Quadranten}{Modul 7.1} &
+    \feld{Graphen deuten: steigend, fallend, steil; Höhe und Steigung}
+         {waagrecht im Weg-Zeit-Graphen: stehen bleiben}{Modul 7.1} &
+    \feld{lineare Zusammenhänge als Tabelle, Graph und Gleichung}
+         {$y = 3x + 6$: \ Startwert $6$, Steigung $3$}{Modul 7.2} \\ \midrule
+  \strang{8}{Geometrie und Grössen} &
+    \feld{Einheiten umrechnen, auch Flächen und Volumen}
+         {$1$\,m$^2 = 10\,000$\,cm$^2$}{Modul 8.1} &
+    \feld{Umfang, Fläche und Volumen berechnen}
+         {$A = \pi r^2$, \ $V = G \cdot h$}{Modul 8.2} &
+    \feld{Pythagoras; Ähnlichkeit und Massstab}
+         {$c = \sqrt{a^2 + b^2}$; \ Fläche mal $k^2$}{Module 8.3, 8.4} \\ \midrule
+  \strang{9}{Sprache und Mathematik} &
+    \feld{Texte genau lesen; Beziehungen wie «dreimal so viele» in beide Richtungen}
+         {«$6$-mal so viele wie Eva»: \ dividieren}{Modul 9.1; Werkzeugkasten S1} &
+    \feld{Sachaufgaben in einer oder mehreren Rechnungen; Grössen und Einheiten}
+         {«die Hälfte der Summe von $a$ und $b$»: \ $\frac{a + b}{2}$}{Modul 9.1; Werkzeugkasten S3} &
+    \feld{Sachaufgaben mit Gleichungen; Zahlenprobe}
+         {«$4$ Jahre älter, zusammen $30$»: \ $x + (x + 4) = 30$}{Modul 9.2; Werkzeugkasten S2} \\
+  \bottomrule
+\end{tabularx}
+
+\bigskip
+\begin{tabularx}{\linewidth}{@{}p{3.3cm}L@{}}
+  \textbf{Werkzeugkasten} &
+  \textbf{Einstieg} E1 Warum dieser Kurs? \quad
+  \textbf{Lernen} L1 Lücke statt Talent, L2 Wirksam lernen, L3 Sich realistisch
+  einschätzen, L4 Fehler einordnen, Prüfungen vorbereiten \quad
+  \textbf{Darstellung} D1 Sauber schreiben, D2 Das Gleichheitszeichen \quad
+  \textbf{Sprache} S1 Wörter und Übersetzungsfallen, S2 Vom Text zur Gleichung,
+  S3 Von der Mathematik zurück zum Text \quad
+  \textbf{Problemlösen} P1 Einfache Heuristiken, P2 Fortgeschrittene Heuristiken \\[1ex]
+  \textbf{Niveau D} & Vertiefung mit Parametern und Strukturen, z.\,B.\
+  $\frac{1}{x} + \frac{1}{x + 1}$. Im ersten Durchlauf nicht Teil des Kurses.
+\end{tabularx}
+
+\end{document}

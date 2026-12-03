@@ -150,6 +150,7 @@ def seiten(d, jobs):
     kontext = {"kurstitel": d.config["kurstitel"], "untertitel": d.config.get("untertitel", ""),
                "repository": d.config.get("repository", "").rstrip("/"),
                "zugang": {"email": zugang.get("email", ""), "web3forms_key": zugang.get("web3forms_key", "")},
+               "impressum": {k: str(v or "").strip() for k, v in (d.config.get("impressum") or {}).items()},
                "stand": date.today().strftime("%d.%m.%Y"), "straenge": straenge, "werkzeug": werkzeug,
                "mix": mix, "plan": plan, "dokumente": dokumente, "tests": tests, "felder": feldliste,
                "niveaus": d.niveaus, "module_gesamt": len(d.module),
@@ -158,6 +159,7 @@ def seiten(d, jobs):
     (SITE / "lehrpersonen").mkdir(parents=True, exist_ok=True)
     (SITE / "index.html").write_text(env.get_template("schueler.html").render(basis="", **kontext), encoding="utf-8")
     (SITE / "zugang.html").write_text(env.get_template("zugang.html").render(basis="", **kontext), encoding="utf-8")
+    (SITE / "impressum.html").write_text(env.get_template("impressum.html").render(basis="", **kontext), encoding="utf-8")
     # Hinweis für die Passwortseite (liest die GitHub Action beim Verschlüsseln)
     website = d.config.get("website", "").rstrip("/")
     hinweis = "Dieser Bereich ist für Lehrpersonen bestimmt."

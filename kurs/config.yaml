@@ -19,6 +19,14 @@ zugang:
   # Der Key ist öffentlich sichtbar; er verrät die E-Mail-Adresse nicht.
   web3forms_key: ""
 
+# Impressum (Seite impressum.html). Leere Felder erscheinen als «[bitte ergänzen]».
+impressum:
+  verantwortlich: ""   # Name der verantwortlichen Person(en)
+  institution: ""      # z. B. Schule
+  adresse: ""          # Strasse, PLZ Ort; Zeilen mit | trennen
+  email: ""            # Kontaktadresse
+  lizenz: ""           # z. B. CC BY-SA 4.0; leer = alle Rechte vorbehalten
+
 # Gemischte Übungen
 mischserien:
   ab_woche: 6          # erste Woche mit gemischten Übungen

@@ -42,7 +42,8 @@
     <tbody>
     {% for dok in dokumente %}
       <tr><th scope="row">{{ dok.titel }}</th>
-        <td class="links">{% if dok.name %}{{ dlname(dok.name) }}{% else %}<span class="marke">in Vorbereitung</span>{% endif %}</td></tr>
+        <td class="links">{% if dok.name %}<a href="{{ basis }}pdf/lp/{{ dok.name }}_LP.pdf">PDF</a>
+          <a href="{{ basis }}tex/{{ dok.name }}.tex" download>.tex</a>{% else %}<span class="marke">in Vorbereitung</span>{% endif %}</td></tr>
     {% endfor %}
       <tr><th scope="row">Standortbestimmung</th>
         <td class="links">
@@ -60,7 +61,7 @@
           <span class="klein">alle Quellen, Änderungen vorschlagen (siehe <a href="mitwirken.html">Mitwirken</a>)</span></td></tr>
       <tr><th scope="row">Layout-Datei</th>
         <td class="links"><a href="{{ basis }}tex/foerderkurs.sty" download>foerderkurs.sty</a>
-          <span class="klein">nur nötig, wenn Sie direkt mit dem Repository arbeiten
+          <span class="klein">nur nötig, wenn du direkt mit dem Repository arbeiten
           (siehe <a href="mitwirken.html">Mitwirken</a>)</span></td></tr>
     </tbody>
   </table>

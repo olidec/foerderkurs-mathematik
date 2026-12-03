@@ -183,6 +183,8 @@ h4 { font-size: 1rem; margin: 1.1rem 0 0.4rem; color: var(--text); }
 .fuss { color: var(--leise); font-size: 0.9rem; padding-top: 1rem; padding-bottom: 2.5rem;
   border-top: 1px solid var(--linie); }
 .fuss p { margin: 0.25rem 0; }
+.fuss a { color: inherit; }
+.platzhalter { color: #a33; font-style: italic; }
 
 @media (max-width: 40rem) {
   .kopf-inhalt, .nav-inhalt, main, .fuss { padding-left: 1rem; padding-right: 1rem; }

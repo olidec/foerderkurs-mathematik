@@ -15,9 +15,9 @@
 <section class="einleitung text">
   <p>Alle Materialien liegen im GitHub-Repository
     <a href="{{ repository }}">{{ repository | replace("https://github.com/", "") }}</a>.
-    Bei jeder Änderung baut GitHub die PDFs und diese Website automatisch neu. Sie können
+    Bei jeder Änderung baut GitHub die PDFs und diese Website automatisch neu. Du kannst
     Fehler melden, Aufgaben ergänzen oder neue Module beitragen.</p>
-  <p>Wer nicht mit Git arbeiten möchte, kann Material oder Korrekturen auch direkt an die
+  <p>Wenn du nicht mit Git arbeiten möchtest, kannst du Material oder Korrekturen auch direkt an die
     Kursverantwortlichen schicken.</p>
 </section>
 
@@ -37,17 +37,17 @@
 ├── uebungen/db/             Aufgaben, eine YAML-Datei pro Strang
 └── build/                   Build-Skripte und Website-Vorlagen</pre>
   <p>Der <strong>Kursplan</strong> bestimmt den Beispielkurs auf dieser Website und den
-    Inhalt der gemischten Übungen. Wer die Reihenfolge ändert, ändert nur
-    <code>kurs/kursplan.yaml</code>.</p>
+    Inhalt der gemischten Übungen. Um die Reihenfolge zu ändern, passt du nur
+    <code>kurs/kursplan.yaml</code> an.</p>
 </section>
 
 <section id="kompilieren" class="text">
   <h2>Lokal kompilieren</h2>
   <h3>Ein einzelnes Dokument</h3>
-  <p>Am einfachsten: die eigenständige .tex-Datei von der Lehrpersonenseite
-    herunterladen. Sie enthält das Layout und braucht keine weiteren Dateien.</p>
-  <p>Wer direkt im Repository arbeitet, braucht <code>foerderkurs.sty</code> im
-    Suchpfad, zum Beispiel so:</p>
+  <p>Am einfachsten: Lade die eigenständige .tex-Datei von der Lehrpersonenseite
+    herunter. Sie enthält das Layout und braucht keine weiteren Dateien.</p>
+  <p>Wenn du direkt im Repository arbeitest, muss <code>foerderkurs.sty</code> im
+    Suchpfad liegen, zum Beispiel so:</p>
 <pre>cd module/strang
 TEXINPUTS=../..: pdflatex 2-1_Rechenreihenfolge.tex</pre>
   <p>Lösungen und Hinweise für Lehrpersonen erscheinen, wenn die Zeile
@@ -99,14 +99,13 @@ python3 -m http.server -d _site      # Website unter http://localhost:8000</pre>
     nicht die Schwierigkeit; die Schwierigkeit steht in <code>stufe</code>.</p>
   <p>Nach jeder Änderung: <code>python3 build/build.py --pruefen</code>. Die Prüfung meldet
     auch Aufgaben, die eine Formel aus der Standortbestimmung wiederholen
-    («wie in der Standortbestimmung»). Solche Aufgaben bitte mit anderen Zahlen
-    schreiben, damit die Standortbestimmung aussagekräftig bleibt.</p>
+    («wie in der Standortbestimmung»). Solche Aufgaben schreibst du bitte mit anderen Zahlen, damit die Standortbestimmung aussagekräftig bleibt.</p>
 </section>
 
 <section id="konventionen" class="text">
   <h2>Konventionen</h2>
   <ul>
-    <li>Deutsch mit Schweizer Rechtschreibung (ss statt ß), Anrede <em>Sie</em>,
+    <li>Schülermaterialien: Deutsch mit Schweizer Rechtschreibung (ss statt ß), Anrede <em>Sie</em>,
       Paarformen («Schülerinnen und Schüler»).</li>
     <li>Dezimalpunkt statt Dezimalkomma; Uhrzeiten mit Doppelpunkt (8:15 Uhr).</li>
     <li>Malpunkt zwischen Zahl und Klammer: <code>3 \cdot (x + 4)</code>.</li>

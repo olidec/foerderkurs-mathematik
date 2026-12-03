@@ -1,0 +1,100 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Vorlage Fortschritt
+%   Seite 1: «Mein Fortschritt», ein Blatt pro Schülerin oder Schüler
+%   Seite 2: Klassenübersicht der Bruchstellen für die Lehrperson
+% Die Lehrperson führt die Daten selbst; sie gehören nicht ins Repository.
+% Querformat. Ein Dokument ohne Lösungen: beide Versionen sind gleich.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[11pt,landscape]{exam}
+% \printanswers   % ohne Wirkung in diesem Dokument
+\usepackage{foerderkurs}
+\usepackage{colortbl, tabularx}
+\geometry{margin=1.5cm, top=1.8cm}
+
+\newcommand{\leer}{\rule{0pt}{1.25em}}
+\newcommand{\vkopf}[2]{\multicolumn{3}{c|}{\textbf{Version #1} \footnotesize(#2)}}
+\newcommand{\strangzeile}[1]{#1 & & & & & & & & & & & & \\ \hline}
+
+\pagestyle{headandfoot}
+\firstpageheader{\kurs}{}{}
+\runningheader{\kurs}{Vorlage Fortschritt}{}
+\firstpageheadrule\runningheadrule
+\footer{}{}{}
+
+\begin{document}
+
+% ===========================================================================
+% Seite 1: Mein Fortschritt
+% ===========================================================================
+{\LARGE\bfseries\color{fkblau}Mein Fortschritt}
+\hfill \textbf{Name:} \makebox[6cm]{\hrulefill}
+\quad \textbf{Klasse:} \makebox[2.5cm]{\hrulefill}
+
+\medskip
+{\small Tragen Sie nach jeder Standortbestimmung die Punkte ein ($2$ = sicher,
+$1$ = teilweise, $0$ = nicht gelöst) und bestimmen Sie die Bruchstelle: das
+tiefste Niveau, das noch nicht sicher gelöst ist (A, B oder \textendash).}
+
+\medskip
+\renewcommand{\arraystretch}{1.55}
+\begin{center}
+\begin{tabular}{|p{5.2cm}|*{4}{p{0.75cm}|p{0.75cm}|>{\columncolor{fkblau!8}}p{1.75cm}|}}
+  \hline
+  & \vkopf{1}{August} & \vkopf{2}{November} & \vkopf{3}{Februar} & \vkopf{4}{Mai} \\
+  \textbf{Strang} & A & B & \textbf{Bruchst.} & A & B & \textbf{Bruchst.}
+                  & A & B & \textbf{Bruchst.} & A & B & \textbf{Bruchst.} \\ \hline\hline
+  \strangzeile{1 \ Zahlen und Stellenwert}
+  \strangzeile{2 \ Operationen und Rechenreihenfolge}
+  \strangzeile{3 \ Brüche}
+  \strangzeile{4 \ Proportionalität und Prozent}
+  \strangzeile{5 \ Terme}
+  \strangzeile{6 \ Gleichungen}
+  \strangzeile{7 \ Funktionen und Graphen}
+  \strangzeile{9 \ Sprache und Mathematik}
+\end{tabular}
+\end{center}
+
+\medskip
+\renewcommand{\arraystretch}{2.2}
+\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{5cm}X@{}}
+  \textbf{Mein Ziel bis zur nächsten Standortbestimmung} & \hrulefill \\
+  & \hrulefill \\
+  \textbf{Was mir geholfen hat} & \hrulefill \\
+  & \hrulefill \\
+\end{tabularx}
+
+% ===========================================================================
+% Seite 2: Klassenübersicht
+% ===========================================================================
+\newpage
+{\LARGE\bfseries\color{fkblau}Klassenübersicht}
+\hfill \textbf{Kurs:} \makebox[5cm]{\hrulefill}
+\quad \textbf{Schuljahr:} \makebox[3cm]{\hrulefill}
+
+\medskip
+{\small Pro Strang die Bruchstelle aus den Standortbestimmungen 1 bis 4
+eintragen (A, B oder \textendash). Daraus ergibt sich, welche Felder in der
+Übungszeit für wen im Vordergrund stehen. Diese Liste enthält
+Personendaten: nur lokal oder im Schulnetz aufbewahren, nicht im Repository.}
+
+\medskip
+\newcommand{\vier}{\multicolumn{1}{c}{\tiny 1} & \multicolumn{1}{c}{\tiny 2}
+  & \multicolumn{1}{c}{\tiny 3} & \multicolumn{1}{c|}{\tiny 4}}
+\newcommand{\sk}[1]{\multicolumn{4}{c|}{\footnotesize\textbf{#1}}}
+\newcommand{\zeile}{& & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\ \hline}
+\renewcommand{\arraystretch}{1.3}
+\setlength{\tabcolsep}{2pt}
+\begin{center}
+\begin{tabular}{|p{3.6cm}|*{8}{*{4}{p{0.5cm}}|}}
+  \hline
+  & \sk{1 Zahlen} & \sk{2 Operat.} & \sk{3 Brüche} & \sk{4 Prop./\%}
+  & \sk{5 Terme} & \sk{6 Gleich.} & \sk{7 Graphen} & \sk{9 Sprache} \\
+  \textbf{Name} & \vier & \vier & \vier & \vier & \vier & \vier & \vier & \vier \\ \hline\hline
+  \zeile \zeile \zeile \zeile \zeile
+  \zeile \zeile \zeile \zeile \zeile
+  \zeile \zeile \zeile \zeile \zeile
+  \zeile \zeile \zeile \zeile \zeile
+\end{tabular}
+\end{center}
+
+\end{document}

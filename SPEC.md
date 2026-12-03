@@ -108,7 +108,7 @@ Basis = part of the example course. Optional = in the pool.
 | 9.1 | Sachaufgaben mit Grössen | B | ✓ |
 | 9.2 | Sachaufgaben mit Gleichungen | C | ✓ |
 
-Total: 29 strand modules, 18 in the example course (16 basic + 2.4 and 5.3).
+Total: 28 strand modules (plus 12 toolkit modules = 40), 18 in the example course (16 basic + 2.4 and 5.3).
 
 ### 4.2 Toolkit modules (Werkzeugkasten)
 
@@ -188,9 +188,14 @@ in the teacher version.
   | 7B | distance–time graph (height vs. steepness) |
   | 9A | «times as many» in both directions (keyword strategy) |
   | 9B | verbal expressions → one calculation (structure, order) |
-- A progress template (`kurs/fortschritt.tex`) lets teachers record all four
-  results per student. Teachers keep this themselves; no student data in the
-  repository or on the website.
+- A progress template (`kurs/fortschritt.tex`, 2 landscape pages): page 1
+  «Mein Fortschritt» for each student (A/B points and Bruchstelle per strand
+  for all four versions, goal and reflection lines); page 2 «Klassenübersicht»
+  for the teacher (Bruchstelle per strand and version, 20 rows). Teachers keep
+  this themselves; no student data in the repository or on the website.
+- A strand overview (`kurs/uebersicht.tex`, 2 landscape pages): every field
+  with a typical requirement, an example and the matching modules, plus the
+  toolkit and Niveau D.
 
 ## 6. Exercises and mixed sets
 
@@ -285,7 +290,9 @@ Teachers may select differently from the module pool; the plan is an example.
 ## 8. Conventions
 
 **Language:** German, Swiss orthography (ss, never ß). Students addressed
-with *Sie*. Paired forms («Schülerinnen und Schüler»).
+with *Sie*. Paired forms («Schülerinnen und Schüler»). Teacher-facing website
+pages (Lehrpersonen, Mitwirken, Zugang, the teacher hint in the student page
+footer) use the informal *du*.
 
 **Notation:**
 - decimal point, not comma (`0.45`); times with a colon (`8:15 Uhr`)
@@ -390,6 +397,15 @@ is set in `kurs/config.yaml`, the page shows a request form (name, e-mail,
 school, message) sent via Web3Forms with hCaptcha; otherwise it shows the
 e-mail address from `zugang.email`.
 
+### 9.4c Impressum (`impressum.html`, open)
+
+Linked in the footer of every page. Fields come from `impressum` in
+`kurs/config.yaml` (verantwortlich, institution, adresse with `|` as line
+break, email, lizenz); empty fields show «[bitte ergänzen]» in red. Fixed
+sections: Haftung, Urheberrecht und Lizenz, Datenschutz (GitHub Pages hosting,
+Google Fonts, Web3Forms + hCaptcha for access requests, StatiCrypt «Angemeldet
+bleiben» in local storage; no cookies, no tracking).
+
 ### 9.4b Visual design
 
 Solid dark-blue header with a coloured band. Four colours by role, used
@@ -419,3 +435,4 @@ via pull request.
 - Final weighting rule for mixed sets
 - Sources of existing exercise material to collate
 - Course title (working title for now)
+- Impressum details and licence (placeholders in `kurs/config.yaml`)
