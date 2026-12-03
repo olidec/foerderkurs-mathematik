@@ -1,0 +1,171 @@
+% @id: 6.3
+% @kurz: Formeln nach einer Grösse auflösen wie Gleichungen; Operationen rückwärts aufheben; mit Zahlen prüfen
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\modul{6.3}{Formeln umstellen}
+  {eine Formel nach einer gesuchten Grösse auflösen und das Ergebnis mit Zahlen
+   prüfen.}
+
+\begin{wann}
+Wenn Sie in Physik oder Chemie eine Formel wie $v = \frac{s}{t}$ nach $t$
+auflösen müssen und nicht sicher sind, ob $t = \frac{s}{v}$ oder $t =
+\frac{v}{s}$ stimmt.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  2 min & Einstieg: $t = \frac{s}{v}$ oder $t = \frac{v}{s}$? \\
+  3 min & Merkkasten \\
+  6 min & Beispiele 1 bis 3 \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 4 lesen die Schülerinnen und Schüler selbst. \textbf{Verknüpfung:}
+Übungsfeld 6C; Voraussetzungen: 6.1, 6.2, 3.4; Anwendung in Physik und Chemie.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+Für die Geschwindigkeit gilt $v = \dfrac{s}{t}$ ($s$: Strecke, $t$: Zeit).
+Welche Formel für die Zeit ist richtig? Prüfen Sie mit $s = 100$\,km und
+$t = 2$\,h.
+\[ \text{A)}\ \ t = \frac{s}{v} \qquad\qquad \text{B)}\ \ t = \frac{v}{s}
+   \qquad\qquad \text{C)}\ \ t = s \cdot v \]
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+Mit den Zahlen ist $v = 50$\,km/h. A) $\frac{100}{50} = 2$ \checkmark; B)
+$\frac{50}{100} = 0.5$; C) $5000$. Die Zahlenprobe entscheidet sofort und ist
+für viele Schülerinnen und Schüler die sicherste Methode, auch wenn sie das
+Umstellen beherrschen.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\begin{itemize}
+  \item Eine Formel umstellen ist dasselbe wie eine Gleichung lösen (Modul
+        6.1): Die \textbf{gesuchte Grösse} ist das «$x$», alle anderen
+        Buchstaben behandelt man wie Zahlen.
+  \item Die gesuchte Grösse markieren. Dann die Operationen, die mit ihr
+        gemacht werden, in \textbf{umgekehrter Reihenfolge} rückgängig machen
+        (vergleiche «rückwärts arbeiten» in P1).
+  \item Steht die gesuchte Grösse im Nenner, zuerst mit ihr multiplizieren.
+  \item \textbf{Prüfen} mit einfachen Zahlen.
+\end{itemize}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Gesuchte Grösse im Nenner]
+\begin{align*}
+  v     &= \frac{s}{t} \umf{\cdot t} \\
+  v \cdot t &= s \umf{\geteilt v} \\
+  t     &= \frac{s}{v}
+\end{align*}
+\end{beispiel}
+
+\begin{beispiel}[2: Zwei Schritte]
+Umfang eines Rechtecks $U = 2a + 2b$, gesucht: $b$.
+\begin{align*}
+  U &= 2a + 2b \umf{-2a} \\
+  U - 2a &= 2b \umf{\geteilt 2} \\
+  b &= \frac{U - 2a}{2}
+\end{align*}
+Probe mit $a = 3$, $b = 5$: $U = 16$, und $\frac{16 - 6}{2} = 5$ \checkmark
+
+\falsch\quad $b = \dfrac{U}{2} - 2a$ \quad (nur einen Teil durch $2$ geteilt)
+\end{beispiel}
+
+\begin{beispiel}[3: Temperatur umrechnen]
+Grad Fahrenheit aus Grad Celsius: $F = 1.8 \cdot C + 32$. Gesucht: $C$.
+\begin{align*}
+  F &= 1.8 \cdot C + 32 \umf{-32} \\
+  F - 32 &= 1.8 \cdot C \umf{\geteilt 1.8} \\
+  C &= \frac{F - 32}{1.8}
+\end{align*}
+Probe: $100\,^\circ$C ergeben $212\,^\circ$F, und $\frac{212 - 32}{1.8} = 100$
+\checkmark
+\end{beispiel}
+
+\begin{beispiel}[4: Die Reihenfolge zählt]
+Mit $C$ werden zwei Dinge gemacht: zuerst $\cdot\, 1.8$, dann $+ 32$. Beim
+Umstellen in umgekehrter Reihenfolge: zuerst $- 32$, dann $\geteilt 1.8$. Wie
+beim Anziehen: Socken, dann Schuhe; beim Ausziehen: Schuhe, dann Socken.
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Physik- und Chemielehrpersonen sind dankbar, wenn das Umstellen von Formeln im
+Mathematikunterricht bewusst geübt wird. Häufig sehen Schülerinnen und Schüler
+Formeln mit Buchstaben als etwas völlig anderes als Gleichungen mit $x$. Der
+Satz «Alle anderen Buchstaben sind Zahlen» hilft. Das «Formeldreieck» aus
+manchen Physikbüchern funktioniert nur für einfache Produkte und Quotienten.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Lösen Sie nach der angegebenen Grösse auf.
+\begin{multicols}{2}
+\begin{parts}
+  \part $A = l \cdot b$ \ nach $l$
+  \part $\rho = \dfrac{m}{V}$ \ nach $V$
+  \part $U = 2\pi r$ \ nach $r$
+  \part $y = mx + q$ \ nach $x$
+  \part $K = 100 + 5n$ \ nach $n$
+  \part $A = \dfrac{g \cdot h}{2}$ \ nach $h$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $l = \frac{A}{b}$ \quad b) $V = \frac{m}{\rho}$ \quad c) $r =
+  \frac{U}{2\pi}$ \quad d) $x = \frac{y - q}{m}$ \quad e) $n = \frac{K -
+  100}{5}$ \quad f) $h = \frac{2A}{g}$
+\end{solution}
+\kurz{a) $l = \frac{A}{b}$ \quad b) $V = \frac{m}{\rho}$ \quad c) $r = \frac{U}{2\pi}$ \quad d) $x = \frac{y - q}{m}$ \quad e) $n = \frac{K - 100}{5}$ \quad f) $h = \frac{2A}{g}$}
+\raum{4cm}
+
+\question Ein Dreieck hat die Fläche $A = 24$\,cm$^2$ und die Grundseite $g =
+8$\,cm. Berechnen Sie die Höhe mit Ihrer Formel aus Aufgabe 1\,f).
+\begin{solution}
+  $h = \frac{2 \cdot 24}{8} = 6$\,cm
+\end{solution}
+\kurz{$h = 6$\,cm}
+\raum{1.6cm}
+
+\question Lara stellt $F = 1.8 \cdot C + 32$ nach $C$ um und erhält
+$C = \dfrac{F}{1.8} - 32$. Prüfen Sie mit $C = 0$ und finden Sie den Fehler.
+\begin{solution}
+  Bei $C = 0$ ist $F = 32$. Laras Formel ergibt $\frac{32}{1.8} - 32 \approx
+  -14.2 \neq 0$. Sie hat die Reihenfolge vertauscht: zuerst $-32$, dann
+  $\geteilt 1.8$. Richtig: $C = \frac{F - 32}{1.8}$.
+\end{solution}
+\kurz{Falsche Reihenfolge; richtig ist $C = \frac{F - 32}{1.8}$.}
+\raum{2cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+In Physik, Chemie und Wirtschaft stellen Sie ständig Formeln um: Dichte,
+Geschwindigkeit, Kraft, Zinsen. Am Gymnasium kommen Formeln mit Wurzeln und
+Potenzen dazu; das Prinzip bleibt dasselbe.
+\end{ausblick}
+
+\begin{exitfrage}
+Lösen Sie $E = m \cdot g \cdot h$ nach $h$ auf.
+\ifprintanswers\par\medskip\textbf{Lösung:} $h = \frac{E}{m \cdot g}$
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

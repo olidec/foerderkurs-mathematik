@@ -1,0 +1,168 @@
+% @id: 3.4
+% @kurz: Bruchterme addieren, multiplizieren und kürzen; nur Faktoren kürzen; Nenner darf nicht null sein
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\modul{3.4}{Brüche mit Variablen}
+  {mit Bruchtermen rechnen wie mit Zahlenbrüchen und erkennen, wann man kürzen
+   darf und wann nicht.}
+
+\begin{wann}
+Wenn Sie mit Zahlenbrüchen rechnen können, bei Buchstaben aber unsicher
+werden. Oder wenn Sie bei $\frac{x + 3}{3}$ die $3$ «wegkürzen» möchten.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  2 min & Einstieg: Darf man kürzen? Mit Zahlen prüfen \\
+  4 min & Merkkasten: dieselben Regeln, Kürzen nur bei Faktoren \\
+  5 min & Beispiele 1 bis 3 \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 4 lesen die Schülerinnen und Schüler selbst. \textbf{Verknüpfung:}
+Übungsfeld 3C; Voraussetzungen: 3.2, 5.2; Anwendung in 6.2 und 6.3.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+Richtig oder falsch? Prüfen Sie mit $x = 6$.
+\[ \text{a)}\ \ \frac{3x}{3} = x \qquad\qquad \text{b)}\ \ \frac{x + 3}{3} =
+   x + 1 \qquad\qquad \text{c)}\ \ \frac{x + 3}{3} = x \]
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+Nur a) ist richtig. Mit $x = 6$: b) $\frac{9}{3} = 3$, aber $6 + 1 = 7$; c)
+$3 \neq 6$. Die Regel dahinter: Kürzen heisst Zähler und Nenner durch dieselbe
+Zahl \emph{dividieren}. Bei $\frac{x + 3}{3}$ müsste man \emph{beide}
+Summanden durch $3$ teilen: $\frac{x}{3} + 1$.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\begin{itemize}
+  \item Für Bruchterme gelten \textbf{dieselben Regeln} wie für Zahlenbrüche
+        (Modul 3.2): gleichnamig machen zum Addieren, Zähler mal Zähler und
+        Nenner mal Nenner zum Multiplizieren.
+  \item \textbf{Kürzen} darf man nur \textbf{Faktoren}, also etwas, womit der
+        \emph{ganze} Zähler und der \emph{ganze} Nenner multipliziert werden.
+        \[ \frac{6a}{9} = \frac{2a}{3} \qquad \frac{4xy}{6x} = \frac{2y}{3}
+           \qquad\text{aber}\qquad \frac{a + 6}{9} \ \text{nicht kürzbar} \]
+  \item Ein Nenner darf nie $0$ sein: In $\frac{5}{x}$ ist $x \neq 0$.
+\end{itemize}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Addieren]
+\[ \frac{a}{3} + \frac{a}{4} = \frac{4a}{12} + \frac{3a}{12} = \frac{7a}{12}
+   \qquad\qquad \frac{1}{x} + \frac{1}{2x} = \frac{2}{2x} + \frac{1}{2x} =
+   \frac{3}{2x} \]
+\falsch\quad $\dfrac{a}{3} + \dfrac{a}{4} = \dfrac{2a}{7}$ \quad (Zähler und
+Nenner getrennt addiert, wie bei Zahlen in Modul 3.2)
+\end{beispiel}
+
+\begin{beispiel}[2: Multiplizieren und Dividieren]
+\[ \frac{2a}{5} \cdot \frac{10}{a^2} = \frac{20a}{5a^2} = \frac{4}{a}
+   \qquad\qquad \frac{x}{3} \geteilt \frac{x}{6} = \frac{x}{3} \cdot
+   \frac{6}{x} = 2 \]
+\end{beispiel}
+
+\begin{beispiel}[3: Kürzen aus Summen ist verboten]
+\[ \frac{2x + 6}{2} = \frac{2 \cdot (x + 3)}{2} = x + 3 \]
+Hier darf man kürzen, aber erst, nachdem man die $2$ ausgeklammert hat: Dann
+ist sie ein Faktor des ganzen Zählers.
+
+\falsch\quad $\dfrac{2x + 6}{2} = x + 6$ \quad (nur einen Summanden durch $2$
+geteilt; Probe mit $x = 1$: $4 \neq 7$)
+\end{beispiel}
+
+\begin{beispiel}[4: Wann ist der Nenner null?]
+$\frac{3}{x - 2}$ ist für $x = 2$ nicht definiert, weil man nicht durch $0$
+teilen kann. Solche Werte schliesst man aus: $x \neq 2$.
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Das «Kürzen aus Summen» ist der häufigste Fehler bei Bruchtermen. Ein
+hilfreiches Bild: Kürzen ist Dividieren; dividiert wird immer der \emph{ganze}
+Zähler, nicht nur ein Teil davon (Vergleich mit Modul 6.1, Beispiel 2). Die
+Zahlenprobe aus 5.2 bleibt das wichtigste Werkzeug.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Vereinfachen Sie.
+\begin{multicols}{3}
+\begin{parts}
+  \bruchabstand
+  \part $\dfrac{x}{2} + \dfrac{x}{5}$
+  \part $\dfrac{2a}{3} - \dfrac{a}{6}$
+  \part $\dfrac{3}{x} + \dfrac{2}{x}$
+  \part $\dfrac{3}{a} \cdot \dfrac{a}{9}$
+  \part $\dfrac{4x}{y} \geteilt \dfrac{2x}{y^2}$
+  \part $\dfrac{1}{2x} + \dfrac{1}{3x}$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $\frac{7x}{10}$ \quad b) $\frac{a}{2}$ \quad c) $\frac{5}{x}$ \quad
+  d) $\frac{1}{3}$ \quad e) $2y$ \quad f) $\frac{5}{6x}$
+\end{solution}
+\kurz{a) $\frac{7x}{10}$ \quad b) $\frac{a}{2}$ \quad c) $\frac{5}{x}$ \quad d) $\frac{1}{3}$ \quad e) $2y$ \quad f) $\frac{5}{6x}$}
+\raum{4cm}
+
+\question Kürzen Sie, falls möglich. Wenn es nicht geht, schreiben Sie
+«nicht kürzbar».
+\begin{multicols}{4}
+\begin{parts}
+  \bruchabstand
+  \part $\dfrac{12a}{8}$
+  \part $\dfrac{a + 12}{8}$
+  \part $\dfrac{5x + 10}{5}$
+  \part $\dfrac{x^2}{3x}$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $\frac{3a}{2}$ \quad b) nicht kürzbar \quad c) $x + 2$ \quad
+  d) $\frac{x}{3}$
+\end{solution}
+\kurz{a) $\frac{3a}{2}$ \quad b) nicht kürzbar \quad c) $x + 2$ \quad d) $\frac{x}{3}$}
+\raum{2cm}
+
+\question Tim schreibt: \quad $\dfrac{x + 4}{x} = 4$. \ Prüfen Sie mit einer
+Zahl und erklären Sie den Fehler.
+\begin{solution}
+  Mit $x = 2$: $\frac{6}{2} = 3 \neq 4$. Tim hat $x$ «weggekürzt», obwohl $x$
+  im Zähler nur ein Summand ist. Richtig: $\frac{x + 4}{x} = 1 + \frac{4}{x}$.
+\end{solution}
+\kurz{Mit $x = 2$: $3 \neq 4$. $x$ ist im Zähler ein Summand, kein Faktor.}
+\raum{2cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Bruchterme kommen in Formeln aus Physik und Chemie ständig vor ($v =
+\frac{s}{t}$, $\rho = \frac{m}{V}$), beim Umstellen von Formeln (Modul 6.3)
+und später bei gebrochen-rationalen Funktionen.
+\end{ausblick}
+
+\begin{exitfrage}
+Vereinfachen Sie: \quad $\dfrac{x}{4} + \dfrac{x}{6}$ \quad und \quad
+$\dfrac{3x + 9}{3}$
+\ifprintanswers\par\medskip\textbf{Lösung:} $\frac{5x}{12}$ \ und \ $x + 3$
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

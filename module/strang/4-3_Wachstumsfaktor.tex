@@ -1,0 +1,176 @@
+% @id: 4.3
+% @kurz: Wiederholte prozentuale Änderung mit dem Wachstumsfaktor; umgekehrt proportionale Zusammenhänge
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\modul{4.3}{Wachstumsfaktor und umgekehrt proportional}
+  {wiederholte prozentuale Änderungen mit einem Faktor berechnen und
+   umgekehrt proportionale Zusammenhänge erkennen und berechnen.}
+
+\begin{wann}
+Wenn Sie glauben, dass $2\,\%$ Zins über $10$ Jahre genau $20\,\%$ ergeben.
+Oder wenn Sie bei «doppelt so viele Arbeiter» automatisch «doppelt so lange»
+rechnen.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  3 min & Einstieg: zwei Schätzfragen \\
+  3 min & Merkkasten \\
+  5 min & Beispiele 1 und 3 \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 2 und 4 lesen die Schülerinnen und Schüler selbst.
+\textbf{Verknüpfung:} Übungsfeld 4C; Voraussetzungen: 4.1, 4.2 (Faktor bei
+Zu- und Abnahme), 1.3; später Exponentialfunktionen.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+\begin{enumerate}
+  \item Sie legen CHF $1000$ zu $5\,\%$ Zins pro Jahr an. Der Zins wird jedes
+        Jahr dazugezählt. Haben Sie nach $10$ Jahren genau CHF $1500$, mehr
+        oder weniger?
+  \item $3$ Maler streichen ein Haus in $4$ Tagen. Wie lange brauchen $6$
+        Maler?
+\end{enumerate}
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+1) mehr: $1000 \cdot 1.05^{10} \approx 1629$. Der Zins wird jedes Jahr vom
+gewachsenen Betrag berechnet («Zinseszins»). 2) $2$ Tage. Wer $8$ antwortet,
+nimmt einen proportionalen Zusammenhang an. Beide Fragen zeigen: Nicht jeder
+Zusammenhang ist proportional (Modul 4.1).
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\begin{itemize}
+  \item \textbf{Wachstumsfaktor} $q$: Eine Zunahme um $5\,\%$ heisst
+        $q = 1.05$, eine Abnahme um $15\,\%$ heisst $q = 0.85$ (Modul 4.2). Bei
+        $n$ gleichen Änderungen multipliziert man $n$-mal:
+        \[ \text{Endwert} = \text{Anfangswert} \cdot q^n \]
+  \item \textbf{Umgekehrt proportional:} Verdoppelt man die eine Grösse, wird
+        die andere halbiert; verdreifacht man sie, wird die andere gedrittelt.
+        Das \emph{Produkt} der beiden Grössen bleibt gleich.
+\end{itemize}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Zinseszins]
+CHF $1000$ zu $5\,\%$, Faktor $q = 1.05$:
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{l|cccc}
+  Jahr   & $0$ & $1$ & $2$ & $10$ \\ \hline
+  Betrag & $1000$ & $1050$ & $1102.50$ & $1000 \cdot 1.05^{10} \approx 1628.89$
+\end{tabular}
+\end{center}
+\falsch\quad $10 \cdot 5\,\% = 50\,\%$, also CHF $1500$ \quad (das gilt nur,
+wenn der Zins jedes Jahr vom Anfangsbetrag berechnet würde)
+\end{beispiel}
+
+\begin{beispiel}[2: Abnahme]
+Ein Auto verliert jedes Jahr $15\,\%$ an Wert. Neu kostet es CHF $30\,000$.
+Nach $3$ Jahren: \ $30\,000 \cdot 0.85^3 \approx 18\,424$, also etwa CHF
+$18\,400$.
+\end{beispiel}
+
+\begin{beispiel}[3: Umgekehrt proportional]
+$3$ Maler brauchen $4$ Tage. Die Arbeit ist $3 \cdot 4 = 12$ «Malertage».
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{l|ccccc}
+  Maler & $1$ & $2$ & $3$ & $4$ & $6$ \\ \hline
+  Tage  & $12$ & $6$ & $4$ & $3$ & $2$
+\end{tabular}
+\end{center}
+Das Produkt ist immer $12$. Doppelt so viele Maler, halb so viele Tage.
+\end{beispiel}
+
+\begin{beispiel}[4: Proportional, umgekehrt proportional oder keines?]
+\begin{itemize}
+  \item Preis und Menge (gleicher Preis pro kg): proportional, der
+        \emph{Quotient} ist gleich.
+  \item Geschwindigkeit und Fahrzeit für eine feste Strecke: umgekehrt
+        proportional, das \emph{Produkt} ist gleich.
+  \item Taxi mit Grundtaxe: weder noch (linear, Modul 7.2).
+\end{itemize}
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Beim Zinseszins lohnt es sich, die ersten zwei Jahre von Hand zu rechnen, bevor
+der Faktor eingeführt wird. Bei umgekehrter Proportionalität auf die Grenzen
+hinweisen: $100$ Maler brauchen nicht $0.12$ Tage. Mathematische Modelle
+gelten nur in einem vernünftigen Bereich.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Berechnen Sie mit einem Faktor.
+\begin{parts}
+  \part Eine Stadt hat $40\,000$ Einwohner und wächst jedes Jahr um $2\,\%$.
+        Wie viele sind es nach $5$ Jahren?
+  \part Ein Medikament wird im Körper jede Stunde um $20\,\%$ abgebaut. Wie
+        viel von $500$\,mg ist nach $4$ Stunden noch vorhanden?
+\end{parts}
+\begin{solution}
+  a) $40\,000 \cdot 1.02^5 \approx 44\,163$ \quad
+  b) $500 \cdot 0.8^4 = 204.8$\,mg
+\end{solution}
+\kurz{a) $40\,000 \cdot 1.02^5 \approx 44\,163$ \quad b) $500 \cdot 0.8^4 = 204.8$\,mg}
+\raum{3cm}
+
+\question Ein Vorrat reicht für $8$ Personen $15$ Tage. Wie lange reicht er
+für $12$ Personen? Für $5$ Personen?
+\begin{solution}
+  Produkt $8 \cdot 15 = 120$ «Personentage». $12$ Personen: $10$ Tage;
+  $5$ Personen: $24$ Tage.
+\end{solution}
+\kurz{$12$ Personen: $10$ Tage; \ $5$ Personen: $24$ Tage}
+\raum{2cm}
+
+\question Proportional, umgekehrt proportional oder keines von beiden?
+\begin{parts}
+  \part Anzahl gleich grosser Pizzastücke und Grösse eines Stücks
+  \part Anzahl gekaufter Hefte und Gesamtpreis
+  \part Alter einer Person und ihre Schuhgrösse
+\end{parts}
+\begin{solution}
+  a) umgekehrt proportional \quad b) proportional \quad c) keines
+\end{solution}
+\kurz{a) umgekehrt proportional \quad b) proportional \quad c) keines}
+\raum{1.6cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Wiederholtes Wachstum mit einem Faktor heisst \emph{exponentielles Wachstum}.
+Es beschreibt Zinsen, Bevölkerungen, radioaktiven Zerfall und die Ausbreitung
+von Krankheiten und ist ein zentrales Thema am Gymnasium.
+\end{ausblick}
+
+\begin{exitfrage}
+Ein Preis steigt zweimal hintereinander um $10\,\%$. Um wie viel Prozent ist
+er insgesamt gestiegen?
+\ifprintanswers\par\medskip\textbf{Lösung:} $1.1^2 = 1.21$, also um
+$21\,\%$ (nicht $20\,\%$)
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

@@ -1,0 +1,167 @@
+% @id: 8.1
+% @kurz: Längen-, Flächen-, Volumen-, Masse- und Zeiteinheiten umrechnen; Liter und dm³; km/h und m/s
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\modul{8.1}{Einheiten umrechnen}
+  {Längen-, Flächen-, Volumen- und Masseeinheiten sicher umrechnen und
+   erklären, warum bei Flächen der Faktor $100$ und bei Volumen der Faktor
+   $1000$ gilt.}
+
+\begin{wann}
+Wenn Sie nicht sicher sind, wie viele cm$^2$ ein m$^2$ hat. Oder wenn Sie in
+Physik oder Chemie Liter, cm$^3$ und m$^3$ umrechnen müssen.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 10 Minuten]
+\begin{tabular}{@{}ll@{}}
+  2 min & Einstieg: Schätzfrage, dann ein Quadratmeter am Boden \\
+  4 min & Merkkasten: Tabelle der Umrechnungszahlen \\
+  3 min & Beispiele 1 und 2 \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 3 lesen die Schülerinnen und Schüler selbst. \textbf{Material:} ein
+Meterstab, eventuell ein Literwürfel. \textbf{Verknüpfung:} Übungsfelder 8A und
+8B; Voraussetzungen: 1.1 (mal und durch $10$), 1.3; Anwendung in 9.1.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+\begin{enumerate}
+  \item Wie viele Quadratzentimeter hat ein Quadratmeter? \\[0.5ex]
+        \wahl{$100$}\quad \wahl{$1000$}\quad \wahlr{$10\,000$}\quad
+        \wahl{$1\,000\,000$}
+  \item Passt ein Liter Wasser in einen Würfel mit $10$\,cm Kantenlänge?
+\end{enumerate}
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+1) Die meisten wählen $100$, «weil $1$\,m $= 100$\,cm». Mit dem Meterstab ein
+Quadratmeter am Boden markieren: Es passen $100$ Reihen zu je $100$
+Quadratzentimetern hinein. 2) Ja, genau: $10 \cdot 10 \cdot 10 = 1000$\,cm$^3$
+$= 1$\,dm$^3$ $= 1$ Liter.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}lll@{}}
+  \textbf{Länge}   & km, m, dm, cm, mm & $1$\,km $= 1000$\,m; \ sonst Faktor $10$ \\
+  \textbf{Fläche}  & km$^2$, ha, a, m$^2$, dm$^2$, cm$^2$, mm$^2$ & Faktor $100$ \\
+  \textbf{Volumen} & m$^3$, dm$^3$, cm$^3$, mm$^3$ & Faktor $1000$ \\
+  \textbf{Hohlmass} & hl, l, dl, cl, ml & $1$\,dm$^3$ $= 1$\,l, \ $1$\,cm$^3$ $= 1$\,ml \\
+  \textbf{Masse}   & t, kg, g, mg & Faktor $1000$ \\
+  \textbf{Zeit}    & h, min, s & Faktor $60$ (siehe Modul 9.1)
+\end{tabular}
+\end{center}
+\textbf{Warum $100$ und $1000$?} Eine Fläche hat zwei Richtungen, also
+$10 \cdot 10$; ein Volumen hat drei, also $10 \cdot 10 \cdot 10$.
+
+\textbf{Umrechnen:} in eine kleinere Einheit $\to$ die Zahl wird grösser
+(multiplizieren); in eine grössere Einheit $\to$ die Zahl wird kleiner
+(dividieren).
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Flächen]
+\[ 1\,\text{m}^2 = 100\,\text{cm} \cdot 100\,\text{cm} = 10\,000\,\text{cm}^2
+   \qquad 3.5\,\text{m}^2 = 35\,000\,\text{cm}^2 \qquad 2500\,\text{m}^2 =
+   25\,\text{a} = 0.25\,\text{ha} \]
+\falsch\quad $3.5\,\text{m}^2 = 350\,\text{cm}^2$ \quad (der Faktor der
+Längen auf Flächen übertragen)
+\end{beispiel}
+
+\begin{beispiel}[2: Volumen und Liter]
+Ein Aquarium ist $60$\,cm lang, $30$\,cm breit und $40$\,cm hoch.
+\[ V = 60 \cdot 30 \cdot 40 = 72\,000\,\text{cm}^3 = 72\,\text{dm}^3 =
+   72\,\text{Liter} \]
+Tipp: Zuerst in dm umrechnen ($6 \cdot 3 \cdot 4 = 72$\,dm$^3$), dann sind
+Liter sofort abzulesen.
+\end{beispiel}
+
+\begin{beispiel}[3: Geschwindigkeiten]
+$1$\,m/s heisst $3600$\,m pro Stunde $= 3.6$\,km/h. \ Also: m/s $\cdot\, 3.6
+\to$ km/h, \ km/h $\geteilt 3.6 \to$ m/s. \\
+Ein Sprinter mit $10$\,m/s läuft $36$\,km/h.
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Der Fehler in Beispiel 1 ist sehr verbreitet und hält sich bis in die
+Naturwissenschaften. Die Begründung «zwei Richtungen, also zweimal $10$» hilft
+mehr als jede Umrechnungstabelle. Hektare und Aren sind in der Schweiz bei
+Grundstücken und in der Landwirtschaft üblich.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Rechnen Sie um.
+\begin{multicols}{3}
+\begin{parts}
+  \part $4.2$\,km in m
+  \part $350$\,mm in m
+  \part $2$\,m$^2$ in dm$^2$
+  \part $45\,000$\,cm$^2$ in m$^2$
+  \part $0.5$\,m$^3$ in Liter
+  \part $250$\,ml in cm$^3$
+  \part $1.5$\,t in kg
+  \part $3$\,ha in m$^2$
+  \part $72$\,km/h in m/s
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $4200$\,m \quad b) $0.35$\,m \quad c) $200$\,dm$^2$ \quad d) $4.5$\,m$^2$
+  \quad e) $500$\,l \quad f) $250$\,cm$^3$ \quad g) $1500$\,kg \quad
+  h) $30\,000$\,m$^2$ \quad i) $20$\,m/s
+\end{solution}
+\kurz{a) $4200$\,m \quad b) $0.35$\,m \quad c) $200$\,dm$^2$ \quad d) $4.5$\,m$^2$ \quad e) $500$\,l \quad f) $250$\,cm$^3$ \quad g) $1500$\,kg \quad h) $30\,000$\,m$^2$ \quad i) $20$\,m/s}
+\raum{3.5cm}
+
+\question Ein Schwimmbecken ist $25$\,m lang, $10$\,m breit und $2$\,m tief.
+Wie viele Liter Wasser fasst es?
+\begin{solution}
+  $25 \cdot 10 \cdot 2 = 500$\,m$^3$ $= 500\,000$\,dm$^3$ $= 500\,000$ Liter
+\end{solution}
+\kurz{$500$\,m$^3$ $= 500\,000$ Liter}
+\raum{2cm}
+
+\question Jana sagt: «Ein Würfel mit $2$\,cm Kantenlänge hat doppelt so viel
+Volumen wie einer mit $1$\,cm.» Stimmt das?
+\begin{solution}
+  Nein: $2 \cdot 2 \cdot 2 = 8$\,cm$^3$, also achtmal so viel. Die Kanten
+  verdoppeln sich in drei Richtungen.
+\end{solution}
+\kurz{Nein, achtmal so viel ($8$\,cm$^3$ statt $1$\,cm$^3$).}
+\raum{1.6cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Einheiten umrechnen gehört zu jeder Rechnung in Physik, Chemie, Biologie und
+Geographie. Ein Ergebnis mit falscher Einheit ist meist um einen Faktor $10$,
+$100$ oder $1000$ falsch. Der Gedanke aus Aufgabe 3 kommt in Modul 8.4 wieder.
+\end{ausblick}
+
+\begin{exitfrage}
+Wie viele Liter sind $1$\,m$^3$? Begründen Sie mit dm.
+\ifprintanswers\par\medskip\textbf{Lösung:} $1$\,m $= 10$\,dm, also $1$\,m$^3$
+$= 10 \cdot 10 \cdot 10 = 1000$\,dm$^3$ $= 1000$ Liter.
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

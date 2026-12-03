@@ -1,0 +1,179 @@
+% @id: 8.3
+% @kurz: Satz des Pythagoras: Hypotenuse und Katheten berechnen, rechte Winkel prüfen, Anwendungen
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\modul{8.3}{Pythagoras}
+  {in rechtwinkligen Dreiecken fehlende Seiten mit dem Satz des Pythagoras
+   berechnen und erkennen, welche Seite die Hypotenuse ist.}
+
+\begin{wann}
+Wenn Sie in einer Skizze ein rechtwinkliges Dreieck sehen und eine Länge
+fehlt. Oder wenn Sie die Formel $a^2 + b^2 = c^2$ kennen, aber nicht wissen,
+welche Seite $c$ ist.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  2 min & Einstieg: Leiter an der Wand \\
+  4 min & Merkkasten mit Quadraten über den Seiten \\
+  5 min & Beispiele 1 und 2 \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 3 lesen die Schülerinnen und Schüler selbst. \textbf{Verknüpfung:}
+Übungsfeld 8C; Voraussetzungen: 2.4 (Quadrate und Wurzeln), 6.3 (Umstellen).
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+Eine $5$\,m lange Leiter lehnt an einer Wand. Ihr Fuss steht $3$\,m von der
+Wand entfernt. Wie hoch reicht die Leiter? Schätzen Sie zuerst.
+\begin{center}
+\begin{tikzpicture}[scale=0.5]
+  \draw[very thick] (0,0) -- (0,4.8);
+  \draw[very thick] (-0.3,0) -- (4,0);
+  \draw[thick, fkorange] (3,0) -- (0,4);
+  \draw (0,0.4) -- (0.4,0.4) -- (0.4,0);
+  \node[below] at (1.5,0) {$3$\,m};
+  \node[above right] at (1.5,2) {$5$\,m};
+  \node[left] at (0,2) {?};
+\end{tikzpicture}
+\end{center}
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+Schätzungen sammeln; oft wird $5 - 3 = 2$\,m oder $5 + 3 = 8$\,m genannt.
+Richtig: $\sqrt{25 - 9} = 4$\,m. Die Rechnung erst nach dem Merkkasten
+zeigen.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\begin{minipage}{0.58\textwidth}
+In einem \textbf{rechtwinkligen} Dreieck heisst die längste Seite, die dem
+rechten Winkel gegenüberliegt, \textbf{Hypotenuse} ($c$). Die beiden anderen
+heissen \textbf{Katheten} ($a$, $b$).
+\[ a^2 + b^2 = c^2 \]
+Die Quadrate über den beiden Katheten sind zusammen so gross wie das Quadrat
+über der Hypotenuse.
+\begin{itemize}
+  \item Hypotenuse gesucht: \ $c = \sqrt{a^2 + b^2}$
+  \item Kathete gesucht: \ $a = \sqrt{c^2 - b^2}$
+\end{itemize}
+\end{minipage}
+\hfill
+\begin{minipage}{0.38\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.42]
+  \coordinate (A) at (0,0); \coordinate (B) at (4,0); \coordinate (C) at (4,3);
+  \fill[fkblau!20] (0,0) -- (4,0) -- (4,-4) -- (0,-4) -- cycle;
+  \fill[fkgruen!25] (4,0) -- (7,0) -- (7,3) -- (4,3) -- cycle;
+  \fill[fkorange!30] (0,0) -- (4,3) -- (1,7) -- (-3,4) -- cycle;
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw (3.6,0) -- (3.6,0.4) -- (4,0.4);
+  \node at (2,-2) {$b^2$};
+  \node at (5.5,1.5) {$a^2$};
+  \node at (0.5,3.5) {$c^2$};
+\end{tikzpicture}
+\end{minipage}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Die Leiter]
+Die Leiter ($5$\,m) liegt dem rechten Winkel gegenüber, sie ist die
+Hypotenuse. Gesucht ist eine Kathete:
+\[ h = \sqrt{5^2 - 3^2} = \sqrt{25 - 9} = \sqrt{16} = 4\,\text{m} \]
+\falsch\quad $h = \sqrt{5^2 + 3^2} \approx 5.8$\,m \quad (die Leiter als
+Kathete behandelt; die Höhe kann nicht länger sein als die Leiter)
+\end{beispiel}
+
+\begin{beispiel}[2: Diagonale eines Bildschirms]
+Ein Bildschirm ist $48$\,cm breit und $27$\,cm hoch. Die Diagonale ist die
+Hypotenuse:
+\[ d = \sqrt{48^2 + 27^2} = \sqrt{2304 + 729} = \sqrt{3033} \approx
+   55\,\text{cm} \]
+\falsch\quad $d = 48 + 27 = 75$\,cm \quad (Wurzel aus einer Summe ist nicht
+die Summe der Wurzeln, siehe Modul 2.4)
+\end{beispiel}
+
+\begin{beispiel}[3: Ist der Winkel recht?]
+Ein Dreieck mit den Seiten $5$, $12$ und $13$: \ $5^2 + 12^2 = 25 + 144 = 169
+= 13^2$. Es ist rechtwinklig. Mit einer Schnur mit $12$ gleichen Abschnitten
+($3 + 4 + 5$) haben schon die alten Ägypter rechte Winkel abgesteckt.
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Die Frage «Welche Seite liegt dem rechten Winkel gegenüber?» sollte bei jeder
+Aufgabe gestellt werden, bevor gerechnet wird. Den rechten Winkel in der Skizze
+markieren lassen. Die Plausibilitätsprüfung «Die Hypotenuse ist die längste
+Seite» entlarvt die meisten Fehler.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Berechnen Sie die fehlende Seite im rechtwinkligen Dreieck ($c$ ist
+die Hypotenuse). Runden Sie auf eine Dezimalstelle.
+\begin{multicols}{3}
+\begin{parts}
+  \part $a = 6$, $b = 8$
+  \part $a = 9$, $c = 15$
+  \part $a = 4$, $b = 7$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $c = 10$ \quad b) $b = 12$ \quad c) $c = \sqrt{65} \approx 8.1$
+\end{solution}
+\kurz{a) $c = 10$ \quad b) $b = 12$ \quad c) $c \approx 8.1$}
+\raum{3cm}
+
+\question Ein Fussballfeld ist $105$\,m lang und $68$\,m breit. Wie lang ist
+der Weg diagonal über das Feld? Wie viel kürzer ist er als der Weg entlang
+zweier Seiten?
+\begin{solution}
+  $\sqrt{105^2 + 68^2} = \sqrt{15\,649} \approx 125.1$\,m; entlang der Seiten
+  $173$\,m, also etwa $48$\,m kürzer.
+\end{solution}
+\kurz{$\approx 125.1$\,m; etwa $48$\,m kürzer}
+\raum{2.5cm}
+
+\question Ist ein Dreieck mit den Seiten $7$\,cm, $8$\,cm und $11$\,cm
+rechtwinklig?
+\begin{solution}
+  $7^2 + 8^2 = 113 \neq 121 = 11^2$. Nein.
+\end{solution}
+\kurz{Nein: $49 + 64 = 113 \neq 121$.}
+\raum{1.6cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Der Satz des Pythagoras ist einer der meistgebrauchten Sätze der Mathematik:
+für Abstände im Koordinatensystem, in der Trigonometrie, beim Vermessen und
+in der Physik bei Kräften und Geschwindigkeiten, die rechtwinklig
+zueinander stehen.
+\end{ausblick}
+
+\begin{exitfrage}
+Eine Rampe ist $4$\,m lang und überwindet eine Höhe von $1$\,m. Wie lang ist
+ihre waagrechte Strecke?
+\ifprintanswers\par\medskip\textbf{Lösung:} Die Rampe ist die Hypotenuse:
+$\sqrt{16 - 1} = \sqrt{15} \approx 3.9$\,m
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

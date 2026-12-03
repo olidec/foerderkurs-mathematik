@@ -1,0 +1,163 @@
+% @id: P2
+% @kurz: Extremfälle betrachten, Fallunterscheidung, Invarianten suchen, Schubfachprinzip
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\werkzeug{P2}{Fortgeschrittene Heuristiken}
+  {bei schwierigeren Problemen vier weitere Strategien einsetzen: Extremfälle,
+   Fallunterscheidung, Invarianten und das Schubfachprinzip.}
+
+\begin{wann}
+Wenn die Strategien aus P1 nicht weiterhelfen. Oder wenn Sie Freude an
+Knobelaufgaben haben und Ihr Werkzeug erweitern möchten.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  3 min & Einstieg: Seil um die Erde, Schätzung \\
+  3 min & Merkkasten: vier Strategien \\
+  5 min & Beispiel 1 (Extremfall), Beispiel 3 (Invariante) \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiele 2 und 4 lesen die Schülerinnen und Schüler selbst. Dieses Modul ist
+ein Angebot für Schülerinnen und Schüler ohne grössere Lücken, z.\,B.\ als
+Zusatzauftrag. \textbf{Verknüpfung:} P1; 8.2 (Kreisumfang).
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+Ein Seil liegt straff um den Äquator der Erde (Umfang etwa $40\,000$\,km). Es
+wird um genau $1$\,m verlängert und so angehoben, dass es überall gleich weit
+vom Boden entfernt ist. Passt eine Katze darunter durch? Schätzen Sie.
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+Fast alle schätzen «nein, der Abstand ist winzig». Rechnung: $2\pi (r + d) =
+2\pi r + 1$, also $d = \frac{1}{2\pi} \approx 16$\,cm, unabhängig vom
+Erdradius. Eine Katze passt knapp. Die Auflösung über den Extremfall folgt in
+Beispiel 1.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.8cm}>{\raggedright\arraybackslash}p{9.4cm}@{}}
+  \textbf{Extremfälle betrachten} & Wenn das Ergebnis nicht von einer Grösse
+    abhängt, setzt man für diese einen extremen Wert ein (null, sehr gross). \\
+  \textbf{Fallunterscheidung} & Das Problem in Fälle aufteilen (z.\,B.\
+    gerade und ungerade Zahlen) und jeden Fall einzeln lösen. \\
+  \textbf{Invariante suchen} & Was bleibt bei jedem Schritt gleich? Das
+    verrät oft das Ergebnis. \\
+  \textbf{Schubfachprinzip} & Verteilt man mehr Gegenstände als Schubfächer,
+    liegen in mindestens einem Fach zwei.
+\end{tabular}
+\end{center}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Extremfall beim Seil]
+Wenn das Ergebnis nicht vom Radius abhängt, darf man einen extremen Radius
+wählen: $r = 0$. Dann ist das Seil ein Kreis mit Umfang $1$\,m, und sein Radius
+ist $\frac{1}{2\pi} \approx 0.16$\,m. Genau so weit hebt sich das Seil auch um
+die Erde.
+
+Mit Formel: $2\pi \cdot (r + d) = 2\pi r + 1$, \ also $2\pi d = 1$, \ $d =
+\frac{1}{2\pi}$.
+\end{beispiel}
+
+\begin{beispiel}[2: Fallunterscheidung]
+Ist $n^2 + n$ für jede natürliche Zahl $n$ gerade?
+\begin{itemize}
+  \item $n$ gerade: $n^2$ ist gerade, $n$ ist gerade, die Summe ist gerade.
+  \item $n$ ungerade: $n^2$ ist ungerade, $n$ ist ungerade, die Summe zweier
+        ungerader Zahlen ist gerade.
+\end{itemize}
+In beiden Fällen gerade, also immer. (Oder: $n^2 + n = n \cdot (n + 1)$, und
+von zwei aufeinanderfolgenden Zahlen ist eine gerade.)
+\end{beispiel}
+
+\begin{beispiel}[3: Invariante]
+An der Tafel stehen die Zahlen $1$ bis $10$. In jedem Schritt wischt man zwei
+Zahlen weg und schreibt ihre Summe hin. Am Schluss bleibt eine Zahl. Welche?
+
+Die Summe aller Zahlen an der Tafel ändert sich nie. Am Anfang ist sie $1 + 2
++ \ldots + 10 = 55$, also bleibt am Schluss $55$, egal in welcher Reihenfolge.
+\end{beispiel}
+
+\begin{beispiel}[4: Schubfachprinzip]
+In einer Klasse mit $25$ Personen haben mindestens drei im selben Monat
+Geburtstag. Denn: Hätte jeder Monat höchstens zwei Geburtstage, gäbe es
+höchstens $12 \cdot 2 = 24$ Personen.
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Die Strategien sind in Wettbewerben wie der Mathematik-Olympiade zentral und
+lassen sich an vielen kurzen Aufgaben üben. Für schwächere Schülerinnen und
+Schüler ist P1 wichtiger; P2 ist ein Angebot, kein Muss.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+Lösen Sie die Aufgaben und notieren Sie jeweils die Strategie.
+
+\begin{questions}
+
+\question In einer Schublade liegen $10$ rote und $10$ blaue Socken, ungeordnet.
+Sie greifen im Dunkeln hinein. Wie viele Socken müssen Sie mindestens nehmen,
+damit sicher zwei gleichfarbige dabei sind?
+\begin{solution}
+  $3$ (Schubfachprinzip: $2$ Farben, also bei $3$ Socken mindestens zwei
+  gleichfarbige)
+\end{solution}
+\kurz{$3$ Socken (Schubfachprinzip)}
+\raum{1.6cm}
+
+\question An der Tafel stehen die Zahlen $1$ bis $6$. In jedem Schritt wischt
+man zwei Zahlen weg und schreibt ihre Differenz (die grössere minus die
+kleinere) hin. Kann am Schluss die Zahl $0$ stehen bleiben? Tipp: Achten Sie
+darauf, ob die Summe gerade oder ungerade ist.
+\begin{solution}
+  Nein. Die Summe am Anfang ist $21$, ungerade. Ersetzt man $a$ und $b$ durch
+  $a - b$, ändert sich die Summe um $2b$, also um eine gerade Zahl. Die Summe
+  bleibt darum immer ungerade (Invariante), und $0$ ist gerade.
+\end{solution}
+\kurz{Nein: Die Summe bleibt immer ungerade (Invariante), $0$ ist gerade.}
+\raum{3cm}
+
+\question Ist die Summe von drei aufeinanderfolgenden natürlichen Zahlen immer
+durch $3$ teilbar?
+\begin{solution}
+  Ja: $n + (n + 1) + (n + 2) = 3n + 3 = 3 \cdot (n + 1)$.
+\end{solution}
+\kurz{Ja: $n + (n + 1) + (n + 2) = 3 \cdot (n + 1)$}
+\raum{2cm}
+
+\end{questions}
+
+\begin{transfer}
+Extremfälle prüfen Ingenieurinnen und Programmierer ständig: Was passiert bei
+null, bei sehr grossen Werten, bei leeren Eingaben? Und Fallunterscheidungen
+sind die Grundlage jedes Programms mit \texttt{if} und \texttt{else}.
+\end{transfer}
+
+\begin{exitfrage}
+Welche der vier Strategien fanden Sie am überraschendsten? Beschreiben Sie sie
+in einem Satz mit eigenen Worten.
+\ifprintanswers\par\medskip\textbf{Erwartet:} eine benannte Strategie und eine
+eigene Beschreibung.
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

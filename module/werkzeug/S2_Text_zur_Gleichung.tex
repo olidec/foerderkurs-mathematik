@@ -1,0 +1,167 @@
+% @id: S2
+% @kurz: Beziehungen aus Texten in Gleichungen übersetzen, Variablen als Zahlen festlegen, mit der Zahlenprobe prüfen
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\werkzeug{S2}{Vom Text zur Gleichung}
+  {Beziehungen aus einem Text in eine Gleichung übersetzen und meine Gleichung
+   mit einer Zahlenprobe überprüfen.}
+
+\begin{wann}
+Wenn Sie Gleichungen lösen können, aber beim Aufstellen unsicher sind. Oder
+wenn Ihre Gleichung «richtig aussieht», das Ergebnis aber nicht zur Situation
+passt.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 10 Minuten]
+\begin{tabular}{@{}ll@{}}
+  2 min & Einstieg: Schülerinnen und Lehrpersonen, verdeckt antworten \\
+  3 min & Merkkasten: Variable als Zahl, Zahlenprobe \\
+  4 min & Beispiel 2 (Übersetzungstabelle) \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Dieses Modul vertieft den Schritt «Übersetzen» aus der Routine in Modul 9.2.
+Es eignet sich besonders für Schülerinnen und Schüler, die Gleichungen sicher
+lösen, aber beim Aufstellen scheitern. \textbf{Verknüpfung:} Standortbestimmung
+9A und 9B; 5.1 (Beispiel 3), S1, 9.2.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+«An einer Schule gibt es sechsmal so viele Schülerinnen und Schüler wie
+Lehrpersonen.» Schreiben Sie diese Aussage als Gleichung. Verwenden Sie $s$
+für die Anzahl Schülerinnen und Schüler und $l$ für die Anzahl Lehrpersonen.
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+Diese Aufgabe stammt aus einer bekannten Studie mit Studierenden; auch dort
+schrieb ein grosser Teil $6s = l$. Der Fehler entsteht durch
+Wort-für-Wort-Übersetzung («sechsmal Schüler gleich Lehrer») und weil $s$ als
+Abkürzung für «Schüler» gelesen wird statt als Zahl. Antworten sammeln, dann
+die Zahlenprobe vorführen.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\begin{itemize}
+  \item Eine Variable steht für eine \textbf{Zahl}, nicht für ein Ding.
+        Schreiben Sie: «$s$: Anzahl Schülerinnen und Schüler», nicht «$s$ =
+        Schüler».
+  \item Nicht Wort für Wort übersetzen, sondern fragen: \emph{Welche Grösse
+        ist grösser? Um wie viel oder wie viel Mal?}
+  \item \textbf{Zahlenprobe:} Denken Sie sich passende Zahlen aus, die die
+        Aussage erfüllen, und setzen Sie sie in Ihre Gleichung ein. Stimmt
+        die Gleichung nicht, ist sie falsch aufgestellt.
+\end{itemize}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Die Zahlenprobe]
+«Sechsmal so viele Schülerinnen und Schüler wie Lehrpersonen.» Passende Zahlen:
+$10$ Lehrpersonen, $60$ Schülerinnen und Schüler.
+\[ s = 6 \cdot l \qquad\text{Probe: } 60 = 6 \cdot 10 \ \checkmark \]
+\falsch\quad $6 \cdot s = l$ \qquad Probe: $6 \cdot 60 = 360 \neq 10$
+\end{beispiel}
+
+\begin{beispiel}[2: Beziehungen übersetzen]
+\begin{center}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{@{}ll@{\qquad}l@{}}
+  \textbf{Text} & \textbf{Gleichung} & \textbf{Probe mit} \\ \hline
+  Lea hat CHF $5$ mehr als Tim.             & $L = T + 5$       & $T = 10$, $L = 15$ \\
+  Lea hat CHF $5$ weniger als Tim.          & $L = T - 5$       & $T = 10$, $L = 5$ \\
+  Ein Kilo Äpfel kostet halb so viel wie ein Kilo Kirschen.
+                                            & $A = \frac{K}{2}$ & $K = 8$, $A = 4$ \\
+  Auf $4$ Katzen kommen $7$ Hunde.          & $7K = 4H$         & $K = 4$, $H = 7$ \\
+  Ein Pullover kostet $20\,\%$ mehr als ein T-Shirt. & $P = 1.2 \cdot T$ & $T = 50$, $P = 60$
+\end{tabular}
+\end{center}
+Bei Verhältnissen wie «auf $4$ Katzen kommen $7$ Hunde» ist die Zahlenprobe
+besonders wichtig: Die Gleichung $4K = 7H$ sieht genauso plausibel aus und ist
+falsch ($16 \neq 49$).
+\end{beispiel}
+
+\begin{beispiel}[3: Alle Grössen mit einer Variablen]
+«Ein Rechteck ist $3$\,cm länger als breit.» Mit einer Variablen: \\
+$b$: Breite in cm, \quad Länge $= b + 3$. \quad Umfang: $2b + 2 \cdot (b +
+3)$.
+
+Zwei Variablen sind nicht falsch, aber mit einer lässt sich die Gleichung
+direkt lösen.
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Die Zahlenprobe ist das wichtigste Werkzeug dieses Moduls und sollte bei
+jeder Textaufgabe im Kurs eingefordert werden. Beispiel 2 lässt sich gut als
+Partnerübung erweitern: Eine Person erfindet einen Satz, die andere übersetzt
+und prüft.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Schreiben Sie als Gleichung. Legen Sie zuerst die Variablen fest
+und machen Sie danach die Zahlenprobe.
+\begin{parts}
+  \part In einem Parkhaus stehen dreimal so viele Autos wie Motorräder.
+  \part Nina ist $4$ Jahre jünger als ihre Schwester.
+  \part Auf $3$ Mädchen kommen in einem Verein $2$ Knaben.
+  \part Ein Velo kostet nach $15\,\%$ Rabatt CHF $510$.
+\end{parts}
+\begin{solution}
+  a) $A$: Anzahl Autos, $M$: Anzahl Motorräder; $A = 3M$ \
+  b) $n$, $s$: Alter in Jahren; $n = s - 4$ \
+  c) $m$: Anzahl Mädchen, $k$: Anzahl Knaben; $2m = 3k$ (Probe: $m = 3$,
+  $k = 2$: $6 = 6$) \
+  d) $p$: Preis vorher in CHF; $0.85 \cdot p = 510$
+\end{solution}
+\kurz{a) $A = 3M$ \quad b) $n = s - 4$ \quad c) $2m = 3k$ \quad d) $0.85 \cdot p = 510$}
+\raum{4cm}
+
+\question Ben schreibt zu «Es gibt $8$ Stühle mehr als Tische» die Gleichung
+$s + 8 = t$. Prüfen Sie mit Zahlen und korrigieren Sie.
+\begin{solution}
+  Mit $t = 10$ Tischen sind es $18$ Stühle. Bens Gleichung: $18 + 8 = 26 \neq
+  10$. Richtig: $s = t + 8$.
+\end{solution}
+\kurz{Probe mit $t = 10$, $s = 18$ scheitert; richtig ist $s = t + 8$.}
+\raum{1.6cm}
+
+\question Erfinden Sie selbst einen Satz mit einer Beziehung zwischen zwei
+Grössen. Schreiben Sie ihn als Gleichung und machen Sie die Zahlenprobe.
+\begin{solution}
+  Individuell.
+\end{solution}
+\zeilen{1.6cm}
+
+\end{questions}
+
+\begin{transfer}
+Die Zahlenprobe ist ein allgemeines Werkzeug: Wer in Physik oder Chemie
+unsicher ist, ob eine Formel stimmt, setzt einfache Zahlen ein und schaut, ob
+das Ergebnis Sinn ergibt. Auch Programmierende testen ihren Code mit einfachen
+Beispielen, bevor sie ihm trauen.
+\end{transfer}
+
+\begin{exitfrage}
+«In einem Verein gibt es viermal so viele Junioren wie Trainerinnen und
+Trainer.» Schreiben Sie dies als Gleichung mit $j$ und $t$ und machen Sie die
+Zahlenprobe.
+\ifprintanswers\par\medskip\textbf{Lösung:} $j = 4t$; Probe mit $t = 5$:
+$j = 20$ \checkmark
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

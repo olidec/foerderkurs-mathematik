@@ -1,0 +1,159 @@
+% @id: 8.2
+% @kurz: Umfang und Fläche von Rechteck, Dreieck, Kreis; Volumen von Quader, Prisma und Zylinder; zusammengesetzte Figuren
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\modul{8.2}{Umfang, Fläche, Volumen}
+  {Umfang, Fläche und Volumen der wichtigsten Figuren und Körper berechnen und
+   die drei Grössen auseinanderhalten.}
+
+\begin{wann}
+Wenn Sie Umfang und Fläche verwechseln. Oder wenn Sie bei Kreis, Dreieck oder
+Zylinder nicht mehr wissen, welche Formel gilt.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 12 Minuten]
+\begin{tabular}{@{}ll@{}}
+  2 min & Einstieg: gleicher Umfang, gleiche Fläche? \\
+  4 min & Merkkasten: Formeln mit Skizzen \\
+  5 min & Beispiele 1 und 2 \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 3 lesen die Schülerinnen und Schüler selbst. \textbf{Verknüpfung:}
+Übungsfeld 8B; Voraussetzungen: 8.1 (Einheiten), 2.4 (Quadrate); weiter mit
+8.3 und 8.4.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+Ein Rechteck ist $6$\,cm lang und $4$\,cm breit, ein Quadrat hat $5$\,cm
+lange Seiten. Haben die beiden denselben Umfang? Dieselbe Fläche?
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+Umfang beide $20$\,cm, Fläche $24$\,cm$^2$ und $25$\,cm$^2$. Viele erwarten,
+dass gleicher Umfang gleiche Fläche bedeutet. Nachfrage: Welches Rechteck mit
+Umfang $20$\,cm hat die kleinste Fläche? ($9.5 \times 0.5$: nur
+$4.75$\,cm$^2$.)
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\textbf{Umfang} (Länge des Randes, Einheit cm), \textbf{Fläche} (Einheit
+cm$^2$), \textbf{Volumen} (Einheit cm$^3$):
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}lll@{}}
+  Rechteck & $U = 2a + 2b$ & $A = a \cdot b$ \\
+  Dreieck  & $U = a + b + c$ & $A = \dfrac{g \cdot h}{2}$ \ ($h$ senkrecht zu $g$) \\
+  Kreis    & $U = 2\pi r = \pi d$ & $A = \pi r^2$ \\ \hline
+  Quader   & \multicolumn{2}{l}{$V = a \cdot b \cdot c$} \\
+  Prisma und Zylinder & \multicolumn{2}{l}{$V = G \cdot h$ \ (Grundfläche mal
+    Höhe), \ Zylinder: $V = \pi r^2 h$}
+\end{tabular}
+\end{center}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: Zusammengesetzte Figur]
+\begin{center}
+\begin{tikzpicture}[scale=0.45]
+  \draw[thick, fill=fkblau!15] (0,0) -- (8,0) -- (8,3) -- (3,3) -- (3,6) -- (0,6) -- cycle;
+  \draw[dashed] (3,0) -- (3,3);
+  \node[below] at (4,0) {$8$\,m};
+  \node[right] at (8,1.5) {$3$\,m};
+  \node[above] at (1.5,6) {$3$\,m};
+  \node[left] at (0,3) {$6$\,m};
+\end{tikzpicture}
+\end{center}
+Fläche: in zwei Rechtecke zerlegen: $3 \cdot 6 + 5 \cdot 3 = 18 + 15 =
+33$\,m$^2$. \\
+Umfang: alle Randstücke: $8 + 3 + 5 + 3 + 3 + 6 = 28$\,m.
+\end{beispiel}
+
+\begin{beispiel}[2: Kreis]
+Ein runder Tisch hat einen Durchmesser von $1.2$\,m, also $r = 0.6$\,m.
+\[ U = \pi \cdot 1.2 \approx 3.77\,\text{m} \qquad A = \pi \cdot 0.6^2
+   \approx 1.13\,\text{m}^2 \]
+\falsch\quad $A = \pi \cdot 1.2^2 \approx 4.52\,\text{m}^2$ \quad (Durchmesser
+statt Radius eingesetzt; die Fläche wird viermal zu gross)
+\end{beispiel}
+
+\begin{beispiel}[3: Zylinder]
+Eine Dose hat den Radius $4$\,cm und die Höhe $10$\,cm.
+\[ V = \pi \cdot 4^2 \cdot 10 \approx 503\,\text{cm}^3 \approx 0.5\,\text{Liter} \]
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+Beim Umfang in Beispiel 1 vergessen viele das Stück von $5$\,m, das nicht
+beschriftet ist: Es muss aus $8 - 3$ erschlossen werden. Beim Kreis lohnt sich
+die Überschlagsfrage: Ist die Fläche kleiner als das umgebende Quadrat
+($1.2 \cdot 1.2 = 1.44$\,m$^2$)?
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Berechnen Sie Umfang und Fläche.
+\begin{parts}
+  \part Rechteck mit $a = 7.5$\,cm und $b = 4$\,cm
+  \part Kreis mit $r = 5$\,cm
+  \part rechtwinkliges Dreieck mit den Seiten $6$\,cm, $8$\,cm und $10$\,cm
+\end{parts}
+\begin{solution}
+  a) $U = 23$\,cm, $A = 30$\,cm$^2$ \quad
+  b) $U \approx 31.4$\,cm, $A \approx 78.5$\,cm$^2$ \quad
+  c) $U = 24$\,cm, $A = \frac{6 \cdot 8}{2} = 24$\,cm$^2$
+\end{solution}
+\kurz{a) $23$\,cm; $30$\,cm$^2$ \quad b) $\approx 31.4$\,cm; $\approx 78.5$\,cm$^2$ \quad c) $24$\,cm; $24$\,cm$^2$}
+\raum{3cm}
+
+\question Ein Zimmer ist $4.5$\,m lang und $3.2$\,m breit. Wie viele
+Quadratmeter Parkett braucht es? Wie viele Meter Fussleiste (der Türausschnitt
+von $0.9$\,m wird abgezogen)?
+\begin{solution}
+  Parkett $4.5 \cdot 3.2 = 14.4$\,m$^2$; Fussleiste $2 \cdot 4.5 + 2 \cdot 3.2
+  - 0.9 = 14.5$\,m
+\end{solution}
+\kurz{$14.4$\,m$^2$ Parkett; $14.5$\,m Fussleiste}
+\raum{2.4cm}
+
+\question Ein zylinderförmiger Wassertank hat einen Durchmesser von $2$\,m und
+ist $1.5$\,m hoch. Wie viele Liter fasst er?
+\begin{solution}
+  $r = 1$\,m; $V = \pi \cdot 1^2 \cdot 1.5 \approx 4.71$\,m$^3$ $\approx 4710$
+  Liter
+\end{solution}
+\kurz{$\approx 4.71$\,m$^3$ $\approx 4710$ Liter}
+\raum{2cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Flächen und Volumen braucht man in Physik (Dichte, Druck), in Chemie
+(Konzentrationen), in Geographie und bei jedem Bau- oder Renovationsprojekt.
+Wie sich Flächen und Volumen beim Vergrössern verändern, zeigt Modul 8.4.
+\end{ausblick}
+
+\begin{exitfrage}
+Ein Quadrat hat eine Fläche von $49$\,cm$^2$. Wie gross ist sein Umfang?
+\ifprintanswers\par\medskip\textbf{Lösung:} Seite $\sqrt{49} = 7$\,cm, Umfang
+$28$\,cm
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}

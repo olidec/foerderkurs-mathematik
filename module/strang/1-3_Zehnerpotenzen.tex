@@ -1,0 +1,195 @@
+% @id: 1.3
+% @kurz: Positive und negative Zehnerpotenzen, wissenschaftliche Schreibweise, Vorsilben, Taschenrechner-Anzeige
+\documentclass[11pt]{exam}
+% \printanswers   % aktivieren: Lösungen und Hinweise für Lehrpersonen
+\usepackage{foerderkurs}
+
+\begin{document}
+
+\modul{1.3}{Zehnerpotenzen}
+  {sehr grosse und sehr kleine Zahlen mit Zehnerpotenzen schreiben, vergleichen
+   und die Anzeige des Taschenrechners lesen.}
+
+\begin{wann}
+Wenn Sie in Physik, Chemie oder Biologie Zahlen wie $6.02 \cdot 10^{23}$ oder
+$3 \cdot 10^{-6}$ begegnen. Oder wenn der Taschenrechner etwas wie
+\texttt{4.5E-3} anzeigt.
+\end{wann}
+
+\begin{lehrperson}[Ablauf, ca. 10 Minuten]
+\begin{tabular}{@{}ll@{}}
+  2 min & Einstieg: zwei Fragen, verdeckt antworten \\
+  4 min & Merkkasten mit Stellenwerttafel \\
+  3 min & Beispiele 1 und 2 \\
+  1 min & Auftrag für die Übungen
+\end{tabular}
+
+Beispiel 3 und die anderen Schreibweisen lesen die Schülerinnen und Schüler
+selbst. \textbf{Verknüpfung:} Übungsfeld 1C; Voraussetzung: 1.1;
+Anwendung in Physik und Chemie (Einheiten, Vorsilben).
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{einstieg}
+\begin{enumerate}
+  \item Ist $10^{-2}$ eine negative Zahl?
+  \item Der Taschenrechner zeigt \texttt{3.2E5}. Wie gross ist diese Zahl
+        ungefähr: $3$, $320$, $320\,000$ oder $3.2^5$?
+\end{enumerate}
+\end{einstieg}
+
+\begin{lehrperson}[Einstieg]
+1) Nein: $10^{-2} = 0.01$, eine kleine positive Zahl. Viele verbinden das
+Minus im Exponenten mit negativen Zahlen. 2) $320\,000$. \texttt{E5} heisst
+«mal $10^5$». Wer $3.2^5$ wählt, liest \texttt{E} als «hoch».
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{merke}
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{c|c|c|c|c|c|c|c}
+  $10^3$ & $10^2$ & $10^1$ & $10^0$ & $10^{-1}$ & $10^{-2}$ & $10^{-3}$ & $10^{-6}$ \\ \hline
+  $1000$ & $100$ & $10$ & $1$ & $0.1$ & $0.01$ & $0.001$ & $0.000\,001$
+\end{tabular}
+\end{center}
+\begin{itemize}
+  \item Ein \textbf{positiver} Exponent zählt die Nullen: $10^6 = 1\,000\,000$.
+  \item Ein \textbf{negativer} Exponent heisst «geteilt durch»: $10^{-3} =
+        \frac{1}{1000} = 0.001$. Die Zahl ist klein, aber positiv.
+  \item \textbf{Wissenschaftliche Schreibweise:} $a \cdot 10^n$ mit
+        $1 \leq a < 10$, \ z.\,B.\ $45\,000 = 4.5 \cdot 10^4$, \
+        $0.00072 = 7.2 \cdot 10^{-4}$.
+  \item Multiplizieren: $10^a \cdot 10^b = 10^{a + b}$, \ z.\,B.\ $10^5 \cdot
+        10^{-2} = 10^3$.
+\end{itemize}
+\end{merke}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Beispiele}
+
+\begin{beispiel}[1: In wissenschaftliche Schreibweise umwandeln]
+Den Punkt so verschieben, dass genau eine Ziffer (nicht $0$) davor steht, und
+die Verschiebungen zählen:
+\[ 384\,000\,000 = 3.84 \cdot 10^8 \qquad\qquad 0.000\,052 = 5.2 \cdot 10^{-5} \]
+Nach links verschoben (grosse Zahl): positiver Exponent. Nach rechts
+verschoben (kleine Zahl): negativer Exponent.
+
+\falsch\quad $0.000\,052 = 52 \cdot 10^{-6}$ \quad (stimmt im Wert, ist aber
+nicht die wissenschaftliche Schreibweise, weil $52 \geq 10$)
+\end{beispiel}
+
+\begin{beispiel}[2: Vergleichen]
+Welche Zahl ist grösser: $9 \cdot 10^{-4}$ oder $1 \cdot 10^{-3}$?
+
+Zuerst die Exponenten vergleichen: $-3 > -4$, also ist $1 \cdot 10^{-3} =
+0.001$ grösser als $9 \cdot 10^{-4} = 0.0009$.
+\end{beispiel}
+
+\begin{beispiel}[3: Vorsilben]
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{llll@{\qquad}llll}
+  Kilo & k & $10^3$ & km & Milli & m & $10^{-3}$ & mm, mg \\
+  Mega & M & $10^6$ & MB & Mikro & $\mu$ & $10^{-6}$ & $\mu$m \\
+  Giga & G & $10^9$ & GB & Nano  & n & $10^{-9}$ & nm
+\end{tabular}
+\end{center}
+Ein Bakterium ist etwa $2\,\mu$m $= 2 \cdot 10^{-6}$\,m lang.
+\end{beispiel}
+
+\begin{lehrperson}[Beispiele]
+In Physik und Chemie ist die wissenschaftliche Schreibweise ab dem ersten
+Semester selbstverständlich. Hilfreich ist der Hinweis: Der Exponent sagt die
+Grössenordnung, die Zahl davor die Genauigkeit.
+\end{lehrperson}
+
+% ---------------------------------------------------------------------------
+
+\begin{schreibweisen}
+\begin{itemize}
+  \item Taschenrechner und Computer schreiben \texttt{3.2E5} oder
+        \texttt{3.2e5} für $3.2 \cdot 10^5$. Eingeben am besten mit der
+        Taste \fbox{\small $\times 10^x$} (bei manchen Rechnern
+        \fbox{\small EE}).
+  \item Auf Englisch: \emph{scientific notation}, \emph{power of ten}.
+        Achtung: «billion» ist $10^9$ (Milliarde), nicht Billion.
+\end{itemize}
+\end{schreibweisen}
+
+% ---------------------------------------------------------------------------
+\abschnitt{Übungen}
+
+\begin{questions}
+
+\question Schreiben Sie als Dezimalzahl.
+\begin{multicols}{4}
+\begin{parts}
+  \part $10^5$
+  \part $10^{-4}$
+  \part $2.5 \cdot 10^3$
+  \part $6.1 \cdot 10^{-3}$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $100\,000$ \quad b) $0.0001$ \quad c) $2500$ \quad d) $0.0061$
+\end{solution}
+\kurz{a) $100\,000$ \quad b) $0.0001$ \quad c) $2500$ \quad d) $0.0061$}
+\raum{1.6cm}
+
+\question Schreiben Sie in wissenschaftlicher Schreibweise.
+\begin{multicols}{4}
+\begin{parts}
+  \part $7\,200\,000$
+  \part $0.0035$
+  \part $48 \cdot 10^5$
+  \part $0.6 \cdot 10^{-2}$
+\end{parts}
+\end{multicols}
+\begin{solution}
+  a) $7.2 \cdot 10^6$ \quad b) $3.5 \cdot 10^{-3}$ \quad c) $4.8 \cdot 10^6$
+  \quad d) $6 \cdot 10^{-3}$
+\end{solution}
+\kurz{a) $7.2 \cdot 10^6$ \quad b) $3.5 \cdot 10^{-3}$ \quad c) $4.8 \cdot 10^6$ \quad d) $6 \cdot 10^{-3}$}
+\raum{1.6cm}
+
+\question Ordnen Sie der Grösse nach, beginnend mit der kleinsten Zahl.
+\[ 3 \cdot 10^{-2} \qquad 5 \cdot 10^{-3} \qquad 1 \cdot 10^{0} \qquad
+   9 \cdot 10^{-3} \]
+\begin{solution}
+  $5 \cdot 10^{-3} < 9 \cdot 10^{-3} < 3 \cdot 10^{-2} < 1 \cdot 10^0$
+\end{solution}
+\kurz{$5 \cdot 10^{-3} < 9 \cdot 10^{-3} < 3 \cdot 10^{-2} < 1$}
+\raum{1.2cm}
+
+\question Das Licht legt in einer Sekunde etwa $3 \cdot 10^5$\,km zurück. Wie
+weit kommt es in $500$ Sekunden (etwa die Zeit von der Sonne zur Erde)?
+\begin{solution}
+  $3 \cdot 10^5 \cdot 5 \cdot 10^2 = 15 \cdot 10^7 = 1.5 \cdot 10^8$\,km
+\end{solution}
+\kurz{$1.5 \cdot 10^8$\,km}
+\raum{2cm}
+
+\end{questions}
+
+% ---------------------------------------------------------------------------
+
+\begin{ausblick}
+Zehnerpotenzen sind die Sprache der Naturwissenschaften: Atomgrössen
+($10^{-10}$\,m), Lichtgeschwindigkeit, Bevölkerungszahlen, Speicherplatz. Am
+Gymnasium folgen die Potenzgesetze für beliebige Basen und die Logarithmen.
+\end{ausblick}
+
+\begin{exitfrage}
+Schreiben Sie $0.000\,08$ in wissenschaftlicher Schreibweise. Was zeigt der
+Taschenrechner dafür an?
+\ifprintanswers\par\medskip\textbf{Lösung:} $8 \cdot 10^{-5}$; Anzeige
+\texttt{8E-5}
+\else\par\vspace{1.5cm}\fi
+\end{exitfrage}
+
+\kurzloesungen
+
+\end{document}
