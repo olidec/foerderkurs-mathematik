@@ -1,106 +1,147 @@
-{% extends "basis.html" %}
-{% macro dl(m) %}
-  {% if m.pdf %}
-    <a href="{{ basis }}{{ m.pdf }}">Schüler</a>
-    <a href="{{ basis }}{{ m.lp }}">Lehrperson</a>
-    <a href="{{ basis }}{{ m.tex }}" download>.tex</a>
-  {% else %}<span class="marke">in Vorbereitung</span>{% endif %}
-{% endmacro %}
+{% extends "basis.html" %} {% macro dl(m) %} {% if m.pdf %}
+<a href="{{ basis }}{{ m.pdf }}">Schüler*innen</a>
+<a href="{{ basis }}{{ m.lp }}">Lehrperson</a>
+<a href="{{ basis }}{{ m.tex }}" download>.tex</a>
+{% else %}<span class="marke">in Vorbereitung</span>{% endif %} {% endmacro %}
 {% macro dlname(name) %}
-  <a href="{{ basis }}pdf/{{ name }}.pdf">Schüler</a>
-  <a href="{{ basis }}pdf/lp/{{ name }}_LP.pdf">Lehrperson</a>
-  <a href="{{ basis }}tex/{{ name }}.tex" download>.tex</a>
-{% endmacro %}
-
-{% block titel %}{{ kurstitel }}: Lehrpersonen{% endblock %}
-{% block ueberschrift %}Für Lehrpersonen{% endblock %}
-{% block nav %}
-  <a href="#kurs">Kurs</a>
-  <a href="#beispielkurs">Beispielkurs</a>
-  <a href="#module">Module</a>
-  <a href="#uebungen">Übungen</a>
-  <a href="mitwirken.html">Mitwirken</a>
-  <a href="{{ repository }}" class="nebenlink">GitHub</a>
-  <a href="{{ basis }}index.html">Schülerseite</a>
-{% endblock %}
-{% block koerperklasse %}lp{% endblock %}
-
-{% block inhalt %}
+<a href="{{ basis }}pdf/{{ name }}.pdf">Schüler*innen</a>
+<a href="{{ basis }}pdf/lp/{{ name }}_LP.pdf">Lehrperson</a>
+<a href="{{ basis }}tex/{{ name }}.tex" download>.tex</a>
+{% endmacro %} {% block titel %}{{ kurstitel }}: Lehrpersonen{% endblock %} {%
+block ueberschrift %}Für Lehrpersonen{% endblock %} {% block nav %}
+<a href="#kurs">Kurs</a>
+<a href="#beispielkurs">Beispielkurs</a>
+<a href="#module">Module</a>
+<a href="#uebungen">Übungen</a>
+<a href="mitwirken.html">Mitwirken</a>
+<a href="{{ repository }}" class="nebenlink">GitHub</a>
+<a href="{{ basis }}index.html">Schüler*innenseite</a>
+{% endblock %} {% block koerperklasse %}lp{% endblock %} {% block inhalt %}
 <section class="einleitung">
-  <p>Alle Materialien gibt es in drei Formen: als <strong>Schülerversion</strong>, als
+  <p>
+    Alle Materialien gibt es in drei Formen: als
+    <strong>Schüler*innenversion</strong>, als
     <strong>Lehrpersonenversion</strong> mit Lösungen und Hinweisen und als
-    <strong>.tex-Datei</strong> zum Anpassen. Die .tex-Dateien enthalten das Layout und
-    lassen sich ohne weitere Dateien kompilieren, auch in Overleaf.</p>
-  <p>Lösungen einblenden: in der .tex-Datei die Zeile
-    <code>% \printanswers</code> aktivieren (das <code>%</code> entfernen).</p>
-  <p class="stand">{{ module_fertig }} von {{ module_gesamt }} Modulen sind geschrieben.</p>
+    <strong>.tex-Datei</strong> zum Anpassen. Die .tex-Dateien enthalten das
+    Layout und lassen sich ohne weitere Dateien kompilieren, auch in Overleaf.
+  </p>
+  <p>
+    Lösungen einblenden: in der .tex-Datei die Zeile
+    <code>% \printanswers</code> aktivieren (das <code>%</code> entfernen).
+  </p>
+  <p class="stand">
+    {{ module_fertig }} von {{ module_gesamt }} Modulen sind geschrieben.
+  </p>
 </section>
 
 <section id="kurs">
   <h2>Kurs</h2>
   <table class="tabelle">
     <tbody>
-    {% for dok in dokumente %}
-      <tr><th scope="row">{{ dok.titel }}</th>
-        <td class="links">{% if dok.name %}<a href="{{ basis }}pdf/lp/{{ dok.name }}_LP.pdf">PDF</a>
-          <a href="{{ basis }}tex/{{ dok.name }}.tex" download>.tex</a>{% else %}<span class="marke">in Vorbereitung</span>{% endif %}</td></tr>
-    {% endfor %}
-      <tr><th scope="row">Standortbestimmung</th>
+      {% for dok in dokumente %}
+      <tr>
+        <th scope="row">{{ dok.titel }}</th>
         <td class="links">
-        {% if tests %}
-          {% for n in tests %}
-            <span class="gruppe">Version {{ n }}:
-              <a href="{{ basis }}pdf/Standortbestimmung_{{ n }}.pdf">Schüler</a>
-              <a href="{{ basis }}pdf/lp/Standortbestimmung_{{ n }}_LP.pdf">Lehrperson</a></span>
+          {% if dok.name %}<a href="{{ basis }}pdf/lp/{{ dok.name }}_LP.pdf"
+            >PDF</a
+          >
+          <a href="{{ basis }}tex/{{ dok.name }}.tex" download>.tex</a>{% else
+          %}<span class="marke">in Vorbereitung</span>{% endif %}
+        </td>
+      </tr>
+      {% endfor %}
+      <tr>
+        <th scope="row">Standortbestimmung</th>
+        <td class="links">
+          {% if tests %} {% for n in tests %}
+          <span class="gruppe"
+            >Version {{ n }}:
+            <a href="{{ basis }}pdf/Standortbestimmung_{{ n }}.pdf"
+              >Schüler*innen</a
+            >
+            <a href="{{ basis }}pdf/lp/Standortbestimmung_{{ n }}_LP.pdf"
+              >Lehrperson</a
+            ></span
+          >
           {% endfor %}
           <a href="{{ basis }}tex/Standortbestimmung.tex" download>.tex</a>
-        {% else %}<span class="marke">in Vorbereitung</span>{% endif %}
-        </td></tr>
-      <tr><th scope="row">Repository</th>
-        <td class="links"><a href="{{ repository }}">{{ repository | replace("https://", "") }}</a>
-          <span class="klein">alle Quellen, Änderungen vorschlagen (siehe <a href="mitwirken.html">Mitwirken</a>)</span></td></tr>
-      <tr><th scope="row">Layout-Datei</th>
-        <td class="links"><a href="{{ basis }}tex/foerderkurs.sty" download>foerderkurs.sty</a>
-          <span class="klein">nur nötig, wenn du direkt mit dem Repository arbeiten
-          (siehe <a href="mitwirken.html">Mitwirken</a>)</span></td></tr>
+          {% else %}<span class="marke">in Vorbereitung</span>{% endif %}
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">Repository</th>
+        <td class="links">
+          <a href="{{ repository }}"
+            >{{ repository | replace("https://", "") }}</a
+          >
+          <span class="klein"
+            >alle Quellen, Änderungen vorschlagen (siehe
+            <a href="mitwirken.html">Mitwirken</a>)</span
+          >
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">Layout-Datei</th>
+        <td class="links">
+          <a href="{{ basis }}tex/foerderkurs.sty" download>foerderkurs.sty</a>
+          <span class="klein"
+            >nur nötig, wenn du direkt mit dem Repository arbeiten möchtest.
+            (siehe <a href="mitwirken.html">Mitwirken</a>)</span
+          >
+        </td>
+      </tr>
     </tbody>
   </table>
 </section>
 
 <section id="beispielkurs">
   <h2>Beispielkurs</h2>
-  <p class="hinweis">32 Wochen, eine Lektion pro Woche: 10–15 Minuten Input mit einem Modul,
-    danach Übungszeit. Die Standortbestimmungen 2 und 3 sind freiwillig; entfallen sie,
-    wird das angegebene Modul behandelt. Der Plan ist ein Vorschlag; alle Module stehen
-    auch für eine eigene Auswahl zur Verfügung.</p>
+  <p class="hinweis">
+    32 Wochen, eine Lektion pro Woche: 10–15 Minuten Input mit einem Modul,
+    danach Übungszeit. Die Standortbestimmungen 2 und 3 sind freiwillig;
+    entfallen sie, wird das angegebene Modul behandelt. Der Plan ist ein
+    Vorschlag; alle Module stehen auch für eine eigene Auswahl zur Verfügung.
+  </p>
   <div class="scroll">
-  <table class="tabelle plan">
-    <thead><tr><th scope="col">Woche</th><th scope="col">Inhalt</th><th scope="col">Gemischte Übungen</th></tr></thead>
-    <tbody>
-    {% for w in plan %}
-      <tr class="{% if w.test %}test{% endif %}">
-        <th scope="row">{{ w.woche }}{% if w.monat %}<span class="monat">{{ w.monat }}</span>{% endif %}</th>
-        <td>
-          {% if w.test %}
+    <table class="tabelle plan">
+      <thead>
+        <tr>
+          <th scope="col">Woche</th>
+          <th scope="col">Inhalt</th>
+          <th scope="col">Gemischte Übungen</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for w in plan %}
+        <tr class="{% if w.test %}test{% endif %}">
+          <th scope="row">
+            {{ w.woche }}{% if w.monat %}<span class="monat">{{ w.monat }}</span
+            >{% endif %}
+          </th>
+          <td>
+            {% if w.test %}
             <strong>Standortbestimmung {{ w.test }}</strong>
-            {% if w.alternative %}<br><span class="klein">oder</span> <span class="id">{{ w.alternative.id }}</span>
-              {% if w.alternative.lp %}<a href="{{ basis }}{{ w.alternative.lp }}">{{ w.alternative.titel }}</a>{% else %}{{ w.alternative.titel }}{% endif %}{% endif %}
-          {% endif %}
-          {% for m in w.module %}
-            {% if not loop.first %}<br>{% endif %}
+            {% if w.alternative %}<br /><span class="klein">oder</span>
+            <span class="id">{{ w.alternative.id }}</span> {% if
+            w.alternative.lp %}<a href="{{ basis }}{{ w.alternative.lp }}"
+              >{{ w.alternative.titel }}</a
+            >{% else %}{{ w.alternative.titel }}{% endif %}{% endif %} {% endif
+            %} {% for m in w.module %} {% if not loop.first %}<br />{% endif %}
             <span class="id">{{ m.id }}</span>
-            {% if m.lp %}<a href="{{ basis }}{{ m.lp }}">{{ m.titel }}</a>{% else %}{{ m.titel }}{% endif %}
-          {% endfor %}
-          {{ w.text }}
-          {% if w.hinweis %}<span class="klein">({{ w.hinweis }})</span>{% endif %}
-        </td>
-        <td class="links">
-          {% for v, name in w.mix.items() %}<a href="{{ basis }}pdf/lp/{{ name }}_LP.pdf">{{ v }}</a>{% endfor %}
-        </td>
-      </tr>
-    {% endfor %}
-    </tbody>
-  </table>
+            {% if m.lp %}<a href="{{ basis }}{{ m.lp }}">{{ m.titel }}</a>{%
+            else %}{{ m.titel }}{% endif %} {% endfor %} {{ w.text }} {% if
+            w.hinweis %}<span class="klein">({{ w.hinweis }})</span>{% endif %}
+          </td>
+          <td class="links">
+            {% for v, name in w.mix.items() %}<a
+              href="{{ basis }}pdf/lp/{{ name }}_LP.pdf"
+              >{{ v }}</a
+            >{% endfor %}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
   </div>
 </section>
 
@@ -109,17 +150,24 @@
   {% for s in straenge %}
   <h3><span class="nr">{{ s.nr }}</span> {{ s.titel }}</h3>
   <div class="scroll">
-  <table class="tabelle module">
-    <tbody>
-    {% for m in s.module %}
-      <tr><th scope="row"><span class="id">{{ m.id }}</span> {{ m.titel }}
-          {% if m.basis %}<span class="marke basis" title="Teil des Beispielkurses">Beispielkurs</span>{% endif %}
-          {% if m.kurz %}<span class="klein block">{{ m.kurz }}</span>{% endif %}</th>
-        <td class="niveau">{{ m.niveau }}</td>
-        <td class="links">{{ dl(m) }}</td></tr>
-    {% endfor %}
-    </tbody>
-  </table>
+    <table class="tabelle module">
+      <tbody>
+        {% for m in s.module %}
+        <tr>
+          <th scope="row">
+            <span class="id">{{ m.id }}</span> {{ m.titel }} {% if m.basis
+            %}<span class="marke basis" title="Teil des Beispielkurses"
+              >Beispielkurs</span
+            >{% endif %} {% if m.kurz %}<span class="klein block"
+              >{{ m.kurz }}</span
+            >{% endif %}
+          </th>
+          <td class="niveau">{{ m.niveau }}</td>
+          <td class="links">{{ dl(m) }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
   </div>
   {% endfor %}
 
@@ -127,17 +175,21 @@
   {% for g in werkzeug %}
   <h4><span class="nr">{{ g.kuerzel }}</span> {{ g.titel }}</h4>
   <div class="scroll">
-  <table class="tabelle module">
-    <tbody>
-    {% for m in g.module %}
-      <tr><th scope="row"><span class="id">{{ m.id }}</span> {{ m.titel }}
-          {% if m.basis %}<span class="marke basis">Beispielkurs</span>{% endif %}
-          {% if m.kurz %}<span class="klein block">{{ m.kurz }}</span>{% endif %}</th>
-        <td class="niveau"></td>
-        <td class="links">{{ dl(m) }}</td></tr>
-    {% endfor %}
-    </tbody>
-  </table>
+    <table class="tabelle module">
+      <tbody>
+        {% for m in g.module %}
+        <tr>
+          <th scope="row">
+            <span class="id">{{ m.id }}</span> {{ m.titel }} {% if m.basis
+            %}<span class="marke basis">Beispielkurs</span>{% endif %} {% if
+            m.kurz %}<span class="klein block">{{ m.kurz }}</span>{% endif %}
+          </th>
+          <td class="niveau"></td>
+          <td class="links">{{ dl(m) }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
   </div>
   {% endfor %}
 </section>
@@ -146,34 +198,58 @@
   <h2>Übungsblätter</h2>
   {% if felder %}
   <div class="scroll">
-  <table class="tabelle">
-    <thead><tr><th scope="col">Feld</th><th scope="col">Thema</th><th scope="col">Aufgaben</th><th scope="col">Downloads</th></tr></thead>
-    <tbody>
-    {% for f in felder %}
-      <tr><th scope="row"><span class="id">{{ f.feld }}</span></th><td>{{ f.titel }}</td>
-        <td class="zahl">{{ f.anzahl }}</td><td class="links">{{ dlname(f.name) }}</td></tr>
-    {% endfor %}
-    </tbody>
-  </table>
+    <table class="tabelle">
+      <thead>
+        <tr>
+          <th scope="col">Feld</th>
+          <th scope="col">Thema</th>
+          <th scope="col">Aufgaben</th>
+          <th scope="col">Downloads</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for f in felder %}
+        <tr>
+          <th scope="row"><span class="id">{{ f.feld }}</span></th>
+          <td>{{ f.titel }}</td>
+          <td class="zahl">{{ f.anzahl }}</td>
+          <td class="links">{{ dlname(f.name) }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
   </div>
-  {% else %}<p class="hinweis">Noch keine Übungsblätter vorhanden.</p>{% endif %}
+  {% else %}
+  <p class="hinweis">Noch keine Übungsblätter vorhanden.</p>
+  {% endif %}
 
   <h2>Gemischte Übungen</h2>
   {% if mix %}
   <div class="scroll">
-  <table class="tabelle">
-    <thead><tr><th scope="col">Woche</th><th scope="col">Version A</th><th scope="col">Version B</th></tr></thead>
-    <tbody>
-    {% for w in mix %}
-      <tr><th scope="row">{{ w.woche }}</th>
-        {% for v in ["A", "B"] %}
-          <td class="links">{% if w.versionen[v] %}{{ dlname(w.versionen[v]) }}{% endif %}</td>
+    <table class="tabelle">
+      <thead>
+        <tr>
+          <th scope="col">Woche</th>
+          <th scope="col">Version A</th>
+          <th scope="col">Version B</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for w in mix %}
+        <tr>
+          <th scope="row">{{ w.woche }}</th>
+          {% for v in ["A", "B"] %}
+          <td class="links">
+            {% if w.versionen[v] %}{{ dlname(w.versionen[v]) }}{% endif %}
+          </td>
+          {% endfor %}
+        </tr>
         {% endfor %}
-      </tr>
-    {% endfor %}
-    </tbody>
-  </table>
+      </tbody>
+    </table>
   </div>
-  {% else %}<p class="hinweis">Noch keine gemischten Übungen vorhanden.</p>{% endif %}
+  {% else %}
+  <p class="hinweis">Noch keine gemischten Übungen vorhanden.</p>
+  {% endif %}
 </section>
 {% endblock %}
